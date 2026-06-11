@@ -1,0 +1,117 @@
+timestamp_ms,participant_id,session_id,run_mode,turn_id,event_type,user_text,bot_text,response_time_ms,fto_ms,user_turn_len_ms,robot_turn_len_ms,interrupt_flag,barge_in_stop,false_cutin_flag,barge_in_success_flag,overlap_prev_turn,backchannel_overlap_flag,fallback_flag,asr_final_latency_ms,llm_latency_ms,tts_latency_ms,user_stop_speech,robot_start_speech
+1762353526122,P91e07983,P91e07983_baseline,baseline,0,session_start,,,,,,,False,0,0,0,0,0,0,,,,,
+1762353529267,P91e07983,P91e07983_baseline,baseline,1,robot_start,,,,,,,False,0,0,0,0,0,0,,,2021,,1762353529267
+1762353534818,P91e07983,P91e07983_baseline,baseline,1,robot_end,,"Hi, I am Furhat, your interviewer for this position you applied. Are you ready to begin?",,,,5543,False,0,0,0,0,0,0,,,,,
+1762353541257,P91e07983,P91e07983_baseline,baseline,1,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1762353541257,P91e07983,P91e07983_baseline,baseline,2,user_final,yes i'm ready,,,,430,,False,0,0,0,0,0,0,0,,,,
+1762353543509,P91e07983,P91e07983_baseline,baseline,2,llm_ready,,,,,,,False,0,0,0,0,0,0,,3318,,,
+1762353543961,P91e07983,P91e07983_baseline,baseline,3,robot_start,,,3710,3710,,,False,0,0,0,0,0,0,,,432,1762353540251,1762353543961
+1762353550456,P91e07983,P91e07983_baseline,baseline,3,robot_end,,"Alright, let's start with your education background. What degree do you have, and where did you study?",,,,6483,False,0,0,0,0,0,0,,,,,
+1762353558950,P91e07983,P91e07983_baseline,baseline,3,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1762353558951,P91e07983,P91e07983_baseline,baseline,4,user_final,i have background in architecture and i have a master's degree in architectural technology,,,,5170,,False,0,0,0,0,0,0,0,,,,
+1762353561081,P91e07983,P91e07983_baseline,baseline,4,llm_ready,,,,,,,False,0,0,0,0,0,0,,3132,,,
+1762353561576,P91e07983,P91e07983_baseline,baseline,5,robot_start,,,3627,3627,,,False,0,0,0,0,0,0,,,480,1762353557949,1762353561576
+1762353567891,P91e07983,P91e07983_baseline,baseline,5,robot_end,,"I see, that's interesting. What soft skills do you think are essential for project management?",,,,6301,False,0,0,0,0,0,0,,,,,
+1762353569802,P91e07983,P91e07983_baseline,baseline,5,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1762353569803,P91e07983,P91e07983_baseline,baseline,6,user_final,in tehran university,,,,472,,False,0,0,0,0,0,0,0,,,,
+1762353572800,P91e07983,P91e07983_baseline,baseline,6,llm_ready,,,,,,,False,0,0,0,0,0,0,,4109,,,
+1762353574008,P91e07983,P91e07983_baseline,baseline,7,robot_start,,,5214,5214,,,False,0,0,0,0,0,0,,,1199,1762353568794,1762353574008
+1762353579511,P91e07983,P91e07983_baseline,baseline,7,robot_end,,Thanks for sharing that. What soft skills do you think are essential for project management?,,,,5496,False,0,0,0,0,0,0,,,,,
+1762353585741,P91e07983,P91e07983_baseline,baseline,7,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1762353596591,P91e07983,P91e07983_baseline,baseline,8,user_final,it's important to communicate with people it's important to have the ability to lead a group of people and also i think it's important to manage the situation when something unexpected happens,,,,,,False,0,0,0,0,0,0,,,,,
+1762353599072,P91e07983,P91e07983_baseline,baseline,8,llm_ready,,,,,,,False,0,0,0,0,0,0,,2481,,,
+1762353599600,P91e07983,P91e07983_baseline,baseline,9,robot_start,,,3009,3009,,,False,0,0,0,0,0,0,,,513,,1762353599600
+1762353605407,P91e07983,P91e07983_baseline,baseline,9,robot_end,,"Sounds good, those are valuable skills. Can you describe a project you have worked on?",,,,5796,False,0,0,0,0,0,0,,,,,
+1762353614807,P91e07983,P91e07983_baseline,baseline,9,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1762353623318,P91e07983,P91e07983_baseline,baseline,10,user_final,we have some projects for example a kind of business we develop a business model for electric vehicles in berlin,,,,10824,,False,0,0,0,0,0,0,0,,,,
+1762353625193,P91e07983,P91e07983_baseline,baseline,10,llm_ready,,,,,,,False,0,0,0,0,0,0,,1876,,,
+1762353625647,P91e07983,P91e07983_baseline,baseline,11,robot_start,,,2330,2330,,,False,0,0,0,0,0,0,,,442,1762353623317,1762353625647
+1762353630150,P91e07983,P91e07983_baseline,baseline,11,robot_end,,"Okay, that sounds interesting. What was your role in that project?",,,,4487,False,0,0,0,0,0,0,,,,,
+1762353636388,P91e07983,P91e07983_baseline,baseline,11,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1762353638561,P91e07983,P91e07983_baseline,baseline,12,user_final,actually i've done the financial projection for that project,,,,3879,,False,0,0,0,0,0,0,1721,,,,
+1762353640921,P91e07983,P91e07983_baseline,baseline,12,llm_ready,,,,,,,False,0,0,0,0,0,0,,2360,,,
+1762353641395,P91e07983,P91e07983_baseline,baseline,13,robot_start,,,4555,4555,,,False,0,0,0,0,0,0,,,463,1762353636840,1762353641395
+1762353646904,P91e07983,P91e07983_baseline,baseline,13,robot_end,,"Alright, thanks for sharing your role. How do you handle change control in a project?",,,,5500,False,0,0,0,0,0,0,,,,,
+1762353660425,P91e07983,P91e07983_baseline,baseline,13,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1762353661307,P91e07983,P91e07983_baseline,baseline,14,user_final,can you describe it a bit more i don't know what do you mean from handle change control,,,,,,False,0,0,0,0,0,0,,,,,
+1762353662788,P91e07983,P91e07983_baseline,baseline,14,llm_ready,,,,,,,False,0,0,0,0,0,0,,1482,,,
+1762353663370,P91e07983,P91e07983_baseline,baseline,15,robot_start,,,2064,2064,,,False,0,0,0,0,0,0,,,569,,1762353663370
+1762353671108,P91e07983,P91e07983_baseline,baseline,15,robot_end,,"Sure, change control is about managing changes to project scope, schedule, or costs. Shall we continue?",,,,7731,False,0,0,0,0,0,0,,,,,
+1762353676725,P91e07983,P91e07983_baseline,baseline,15,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1762353688137,P91e07983,P91e07983_baseline,baseline,16,user_final,yeah actually we have different scenarios in our theme and finally actually we come with each other to have one,,,,13256,,False,0,0,0,0,0,0,226,,,,
+1762353689442,P91e07983,P91e07983_baseline,baseline,16,llm_ready,,,,,,,False,0,0,0,0,0,0,,1305,,,
+1762353690049,P91e07983,P91e07983_baseline,baseline,17,robot_start,,,2138,2138,,,False,0,0,0,0,0,0,,,592,1762353687911,1762353690049
+1762353696730,P91e07983,P91e07983_baseline,baseline,17,robot_end,,"Interesting, collaboration is key in that process. How do you typically approach teamwork in projects?",,,,6675,False,0,0,0,0,0,0,,,,,
+1762353700540,P91e07983,P91e07983_baseline,baseline,17,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1762353725597,P91e07983,P91e07983_baseline,baseline,18,user_final,actually it was so difficult because we came from different background and it was difficult to communicate at the beginning but we share our responsibility and everyone wanted to have one or two take the responsibility of one part of the project and in this way i think we have many challenges but we could deal with that,,,,,,False,0,0,0,0,0,0,,,,,
+1762353727045,P91e07983,P91e07983_baseline,baseline,18,llm_ready,,,,,,,False,0,0,0,0,0,0,,1448,,,
+1762353727568,P91e07983,P91e07983_baseline,baseline,19,robot_start,,,1971,1971,,,False,0,0,0,0,0,0,,,511,,1762353727568
+1762353734641,P91e07983,P91e07983_baseline,baseline,19,robot_end,,"Okay, that sounds like a valuable experience . How do you ensure effective communication within your project team?",,,,7064,False,0,0,0,0,0,0,,,,,
+1762353741036,P91e07983,P91e07983_baseline,baseline,19,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1762353767679,P91e07983,P91e07983_baseline,baseline,20,user_final,actually i think it was important that we have some timelines and it was important to ask people to share their documents in a platform so we could see each other and how we work the results that everyone has could be shown for the other members,,,,,,False,0,0,0,0,0,0,,,,,
+1762353768993,P91e07983,P91e07983_baseline,baseline,20,llm_ready,,,,,,,False,0,0,0,0,0,0,,1314,,,
+1762353769503,P91e07983,P91e07983_baseline,baseline,21,robot_start,,,1824,1824,,,False,0,0,0,0,0,0,,,500,,1762353769503
+1762353776133,P91e07983,P91e07983_baseline,baseline,21,robot_end,,"Sounds good, using a shared platform helps. Can you explain the project lifecycle stages?",,,,6615,False,0,0,0,0,0,0,,,,,
+1762353785504,P91e07983,P91e07983_baseline,baseline,21,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1762353785504,P91e07983,P91e07983_baseline,baseline,22,user_final,what do you mean exactly from the lifecycle stages,,,,3167,,False,0,0,0,0,0,0,0,,,,
+1762353787561,P91e07983,P91e07983_baseline,baseline,22,llm_ready,,,,,,,False,0,0,0,0,0,0,,3146,,,
+1762353788032,P91e07983,P91e07983_baseline,baseline,23,robot_start,,,3534,3534,,,False,0,0,0,0,0,0,,,464,1762353784498,1762353788032
+1762353797484,P91e07983,P91e07983_baseline,baseline,23,robot_end,,"Sure, the project lifecycle stages include initiation, planning, execution, monitoring, and closure. Shall we continue?",,,,9438,False,0,0,0,0,0,0,,,,,
+1762353803206,P91e07983,P91e07983_baseline,baseline,23,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1762353820390,P91e07983,P91e07983_baseline,baseline,24,user_final,i understand it actually what we've done was academic projects so we don't have the execution card it was important to develop a business plan and then we presented in for our classmates,,,,19542,,False,0,0,0,0,0,0,103,,,,
+1762353821739,P91e07983,P91e07983_baseline,baseline,24,llm_ready,,,,,,,False,0,0,0,0,0,0,,1349,,,
+1762353822237,P91e07983,P91e07983_baseline,baseline,25,robot_start,,,1950,1950,,,False,0,0,0,0,0,0,,,482,1762353820287,1762353822237
+1762353828851,P91e07983,P91e07983_baseline,baseline,25,robot_end,,"Okay, thanks for clarifying that. How do you manage the project triangle of scope, time, and cost?",,,,6601,False,0,0,0,0,0,0,,,,,
+1762353835175,P91e07983,P91e07983_baseline,baseline,25,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1762353859592,P91e07983,P91e07983_baseline,baseline,26,user_final,actually about the time first of all we defined pilot project so we started calculating how much the project would cost for a city and then in future we can extend it in a more scale,,,,25381,,False,0,0,0,0,0,0,576,,,,
+1762353865721,P91e07983,P91e07983_baseline,baseline,26,llm_ready,,,,,,,False,0,0,0,0,0,0,,6130,,,
+1762353866221,P91e07983,P91e07983_baseline,baseline,27,robot_start,,,7206,7206,,,False,0,0,0,0,0,0,,,492,1762353859015,1762353866221
+1762353871719,P91e07983,P91e07983_baseline,baseline,27,robot_end,,"Alright, I appreciate that. How do you set and track milestones in your projects?",,,,5488,False,0,0,0,0,0,0,,,,,
+1762353882537,P91e07983,P91e07983_baseline,baseline,27,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1762353893379,P91e07983,P91e07983_baseline,baseline,28,user_final,actually because it wasn't an execution i mean we don't have the execution part so it was more about business model and developing the business model,,,,,,False,0,0,0,0,0,0,,,,,
+1762353894532,P91e07983,P91e07983_baseline,baseline,28,llm_ready,,,,,,,False,0,0,0,0,0,0,,1153,,,
+1762353895021,P91e07983,P91e07983_baseline,baseline,29,robot_start,,,1642,1642,,,False,0,0,0,0,0,0,,,478,,1762353895021
+1762353899408,P91e07983,P91e07983_baseline,baseline,29,robot_end,,I see. Can you tell me about your experience working in a team?,,,,4378,False,0,0,0,0,0,0,,,,,
+1762353907349,P91e07983,P91e07983_baseline,baseline,29,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1762353907349,P91e07983,P91e07983_baseline,baseline,30,user_final,it was very challenging for us because we came from different cultures,,,,3491,,False,0,0,0,0,0,0,0,,,,
+1762353909004,P91e07983,P91e07983_baseline,baseline,30,llm_ready,,,,,,,False,0,0,0,0,0,0,,2660,,,
+1762353909468,P91e07983,P91e07983_baseline,baseline,31,robot_start,,,3124,3124,,,False,0,0,0,0,0,0,,,457,1762353906344,1762353909468
+1762353916770,P91e07983,P91e07983_baseline,baseline,31,robot_end,,"Interesting, dealing with diverse cultures can be tough. How do you ensure effective communication within a project team?",,,,7286,False,0,0,0,0,0,0,,,,,
+1762353920360,P91e07983,P91e07983_baseline,baseline,31,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1762353945387,P91e07983,P91e07983_baseline,baseline,32,user_final,and it was very difficult because in a real project in a company people have authorities and responsibilities but here it was an academic project so there were no leader for the team so it was a bit challenging for us then we decided to pick a person as a leader and i think the things came better when we make this decision,,,,26954,,False,0,0,0,0,0,0,0,,,,
+1762353946734,P91e07983,P91e07983_baseline,baseline,32,llm_ready,,,,,,,False,0,0,0,0,0,0,,1347,,,
+1762353947224,P91e07983,P91e07983_baseline,baseline,33,robot_start,,,1837,1837,,,False,0,0,0,0,0,0,,,479,1762353945387,1762353947224
+1762353951664,P91e07983,P91e07983_baseline,baseline,33,robot_end,,Sounds good. What do you understand about the project lifecycle?,,,,4435,False,0,0,0,0,0,0,,,,,
+1762353960077,P91e07983,P91e07983_baseline,baseline,33,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1762353987492,P91e07983,P91e07983_baseline,baseline,34,user_final,actually the first part was about the business plan so we decided how the company would earn money and then we've done some calculation about the cost projection financial projection and how the company can return the investment and then we consider the pilot project a small city near berlin,,,,28301,,False,0,0,0,0,0,0,1108,,,,
+1762353988984,P91e07983,P91e07983_baseline,baseline,34,llm_ready,,,,,,,False,0,0,0,0,0,0,,1492,,,
+1762353989519,P91e07983,P91e07983_baseline,baseline,35,robot_start,,,3135,3135,,,False,0,0,0,0,0,0,,,518,1762353986384,1762353989519
+1762353995256,P91e07983,P91e07983_baseline,baseline,35,robot_end,,"Okay, thanks for sharing. Can you explain the project triangle and its components?",,,,5729,False,0,0,0,0,0,0,,,,,
+1762354007198,P91e07983,P91e07983_baseline,baseline,35,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1762354013171,P91e07983,P91e07983_baseline,baseline,36,user_final,i'm not real sure about the project triangle i think i don't know the theory behind it can you explain it a bit more,,,,9156,,False,0,0,0,0,0,0,286,,,,
+1762354014554,P91e07983,P91e07983_baseline,baseline,36,llm_ready,,,,,,,False,0,0,0,0,0,0,,1383,,,
+1762354015035,P91e07983,P91e07983_baseline,baseline,37,robot_start,,,2150,2150,,,False,0,0,0,0,0,0,,,470,1762354012885,1762354015035
+1762354021270,P91e07983,P91e07983_baseline,baseline,37,robot_end,,"Sure, the project triangle involves scope, time, and cost. Shall we continue?",,,,6228,False,0,0,0,0,0,0,,,,,
+1762354028858,P91e07983,P91e07983_baseline,baseline,37,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1762354048568,P91e07983,P91e07983_baseline,baseline,38,user_final,oh what we've done was first of all we defined a pilot project so we somehow make the scale smaller so we could done the cost projection in this way and also we decided at time to apply that business plan,,,,,,False,0,0,0,0,0,0,,,,,
+1762354049878,P91e07983,P91e07983_baseline,baseline,38,llm_ready,,,,,,,False,0,0,0,0,0,0,,1311,,,
+1762354050384,P91e07983,P91e07983_baseline,baseline,39,robot_start,,,1817,1817,,,False,0,0,0,0,0,0,,,495,,1762354050384
+1762354056442,P91e07983,P91e07983_baseline,baseline,39,robot_end,,"I see, that's a practical approach. How do you typically track project milestones?",,,,6044,False,0,0,0,0,0,0,,,,,
+1762354068179,P91e07983,P91e07983_baseline,baseline,39,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1762354076773,P91e07983,P91e07983_baseline,baseline,40,user_final,i don't have many experience in this area because most of the project that i've done was academic project in academy and i don't know exactly how to track the project,,,,,,False,0,0,0,0,0,0,,,,,
+1762354078280,P91e07983,P91e07983_baseline,baseline,40,llm_ready,,,,,,,False,0,0,0,0,0,0,,1507,,,
+1762354078769,P91e07983,P91e07983_baseline,baseline,41,robot_start,,,1996,1996,,,False,0,0,0,0,0,0,,,478,,1762354078769
+1762354084400,P91e07983,P91e07983_baseline,baseline,41,robot_end,,Thanks for your honesty. What soft skills do you believe are important for a project manager?,,,,5623,False,0,0,0,0,0,0,,,,,
+1762354091644,P91e07983,P91e07983_baseline,baseline,41,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1762354108782,P91e07983,P91e07983_baseline,baseline,42,user_final,actually the communication with other people i mean people you could communicate people from different cultures and also the ability to lead a team and also to control your control in this situation,,,,20358,,False,0,0,0,0,0,0,267,,,,
+1762354110233,P91e07983,P91e07983_baseline,baseline,42,llm_ready,,,,,,,False,0,0,0,0,0,0,,1451,,,
+1762354110705,P91e07983,P91e07983_baseline,baseline,43,robot_start,,,2190,2190,,,False,0,0,0,0,0,0,,,465,1762354108515,1762354110705
+1762354116273,P91e07983,P91e07983_baseline,baseline,43,robot_end,,"Interesting, those are valuable skills. Can you describe a project you've worked on?",,,,5558,False,0,0,0,0,0,0,,,,,
+1762354128222,P91e07983,P91e07983_baseline,baseline,43,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1762354128223,P91e07983,P91e07983_baseline,baseline,44,user_final,actually i answered this question do you need any more information about it,,,,3532,,False,0,0,0,0,0,0,268,,,,
+1762354129326,P91e07983,P91e07983_baseline,baseline,44,llm_ready,,,,,,,False,0,0,0,0,0,0,,1843,,,
+1762354129815,P91e07983,P91e07983_baseline,baseline,45,robot_start,,,2600,2600,,,False,0,0,0,0,0,0,,,480,1762354127215,1762354129815
+1762354134696,P91e07983,P91e07983_baseline,baseline,45,robot_end,,"No, that's fine. How do you handle change control in a project?",,,,4874,False,0,0,0,0,0,0,,,,,
+1762354135356,P91e07983,P91e07983_baseline,baseline,46,robot_start,,,8141,8141,,,False,0,0,0,0,0,0,,,651,1762354127215,1762354135356
+1762354138870,P91e07983,P91e07983_baseline,baseline,46,robot_end,,Thank you for your time. This concludes our interview.,,,,3508,False,0,0,0,0,0,0,,,,,
+1762354138870,P91e07983,P91e07983_baseline,baseline,46,session_end,,Thank you for your time. This concludes our interview.,,,,,False,0,0,0,0,0,0,,,,,

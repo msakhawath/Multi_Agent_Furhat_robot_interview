@@ -1,0 +1,28 @@
+# ── Core runtime ──────────────────────────────────────────────────
+assemblyai>=0.20.0
+openai>=1.30.0
+sounddevice>=0.4.6
+numpy>=1.24.0
+requests>=2.28.0
+python-dotenv>=1.0.0
+
+# ── Furhat robot ──────────────────────────────────────────────────
+furhat-remote-api>=1.0.0
+
+# ── LangGraph multi-agent pipeline ────────────────────────────────
+langgraph>=0.1.0
+langchain-core>=0.2.0
+
+# ── ML / NLP ──────────────────────────────────────────────────────
+torch>=2.0.0
+transformers>=4.35.0
+tokenizers>=0.14.0
+sentence-transformers>=2.2.2
+onnxruntime>=1.16.0
+einops>=0.7.0
+scipy>=1.10.0
+
+# ── Streamlit showcase app ────────────────────────────────────────
+streamlit>=1.32.0
+pandas>=2.0.0
+plotly>=5.18.0

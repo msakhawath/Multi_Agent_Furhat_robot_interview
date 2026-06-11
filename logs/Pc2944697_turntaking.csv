@@ -1,0 +1,8 @@
+timestamp_ms,participant_id,session_id,run_mode,turn_id,event_type,user_text,bot_text,response_time_ms,fto_ms,user_turn_len_ms,robot_turn_len_ms,interrupt_flag,barge_in_stop,false_cutin_flag,barge_in_success_flag,overlap_prev_turn,backchannel_overlap_flag,fallback_flag,asr_final_latency_ms,llm_latency_ms,tts_latency_ms,user_stop_speech,robot_start_speech
+1765799825722,Pc2944697,Pc2944697_turntaking,turntaking,1,robot_start,,"Hi, I am Furhat, your interviewer for this position you applied. Are you ready to begin?",412,412,,,False,0,0,0,0,0,0,,,399,1765799825308,1765799825720
+1765799830915,Pc2944697,Pc2944697_turntaking,turntaking,1,robot_end,,,,,,5195,False,0,0,0,0,0,0,,,,,
+1765799833949,Pc2944697,Pc2944697_turntaking,turntaking,2,user_final,hi yes i'm ready to begin,,,,1347,,False,0,0,0,0,0,0,,,,,
+1765799835198,Pc2944697,Pc2944697_turntaking,turntaking,2,llm_ready,,,,,,,False,0,0,0,0,0,0,,1283,,,
+1765799835641,Pc2944697,Pc2944697_turntaking,turntaking,3,robot_start,,"Alright, Can you tell me about your education background?",1416,1416,,,False,0,0,0,0,0,0,,,441,1765799834225,1765799835641
+1765799837903,Pc2944697,Pc2944697_turntaking,turntaking,3,barge_in_cut,,,,,,,True,1,0,0,0,0,0,,,,,
+1765799837904,Pc2944697,Pc2944697_turntaking,turntaking,3,barge_in_success,,,,,,,False,0,0,1,0,0,0,,,,,

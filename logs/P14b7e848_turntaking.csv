@@ -1,0 +1,33 @@
+timestamp_ms,participant_id,session_id,run_mode,turn_id,event_type,user_text,bot_text,response_time_ms,fto_ms,user_turn_len_ms,robot_turn_len_ms,interrupt_flag,barge_in_stop,false_cutin_flag,barge_in_success_flag,overlap_prev_turn,backchannel_overlap_flag,fallback_flag,asr_final_latency_ms,llm_latency_ms,tts_latency_ms,user_stop_speech,robot_start_speech
+1765798695339,P14b7e848,P14b7e848_turntaking,turntaking,1,robot_start,,"Hi, I am Furhat, your interviewer for this position you applied. Are you ready to begin?",757,757,,,False,0,0,0,0,0,0,,,662,1765798694580,1765798695337
+1765798702149,P14b7e848,P14b7e848_turntaking,turntaking,1,robot_end,,,,,,6811,False,0,0,0,0,0,0,,,,,
+1765798706120,P14b7e848,P14b7e848_turntaking,turntaking,2,user_final,oh yes i'm ready to begin,,,,2153,,False,0,0,0,0,0,0,,,,,
+1765798707954,P14b7e848,P14b7e848_turntaking,turntaking,2,llm_ready,,,,,,,False,0,0,0,0,0,0,,1887,,,
+1765798708321,P14b7e848,P14b7e848_turntaking,turntaking,3,robot_start,,"Alright, Can you tell me about your education background?",1447,1447,,,False,0,0,0,0,0,0,,,367,1765798706874,1765798708321
+1765798709375,P14b7e848,P14b7e848_turntaking,turntaking,3,backchannel_overlap,,,,,,,False,0,0,0,0,1,0,,,,,
+1765798710445,P14b7e848,P14b7e848_turntaking,turntaking,3,backchannel_overlap,,,,,,,False,0,0,0,0,1,0,,,,,
+1765798711265,P14b7e848,P14b7e848_turntaking,turntaking,3,robot_end,,,,,,2944,False,0,0,0,0,0,0,,,,,
+1765798715720,P14b7e848,P14b7e848_turntaking,turntaking,4,user_final,yes i have listed him peter engineering,,,,2516,,False,0,0,0,0,0,0,,,,,
+1765798718135,P14b7e848,P14b7e848_turntaking,turntaking,4,llm_ready,,,,,,,False,0,0,0,0,0,0,,2463,,,
+1765798720553,P14b7e848,P14b7e848_turntaking,turntaking,5,user_final,i have a studied computer engineering,,,,2178,,False,0,0,0,0,0,0,-41,,,,
+1765798722488,P14b7e848,P14b7e848_turntaking,turntaking,5,llm_ready,,,,,,,False,0,0,0,0,0,0,,1978,,,
+1765798723193,P14b7e848,P14b7e848_turntaking,turntaking,6,robot_start,,"Thanks for sharing, What related work experience do you have?",2642,2642,,,False,0,0,0,0,0,0,,,704,1765798720551,1765798723193
+1765798724694,P14b7e848,P14b7e848_turntaking,turntaking,6,backchannel_overlap,,,,,,,False,0,0,0,0,1,0,,,,,
+1765798726615,P14b7e848,P14b7e848_turntaking,turntaking,6,robot_end,,,,,,3422,False,0,0,0,0,0,0,,,,,
+1765798733146,P14b7e848,P14b7e848_turntaking,turntaking,6,llm_ready,,,,,,,False,0,0,0,0,0,0,,12636,,,
+1765798733944,P14b7e848,P14b7e848_turntaking,turntaking,7,user_final,during my study i have worked for a company,,,,3893,,False,0,0,0,0,0,0,13352,,,,
+1765798735085,P14b7e848,P14b7e848_turntaking,turntaking,7,llm_ready,,,,,,,False,0,0,0,0,0,0,,1182,,,
+1765798735894,P14b7e848,P14b7e848_turntaking,turntaking,8,robot_start,,"I see, can you elaborate on that experience?",15341,15341,,,False,0,0,0,0,0,0,,,807,1765798720551,1765798735892
+1765798737090,P14b7e848,P14b7e848_turntaking,turntaking,8,backchannel_overlap,,,,,,,False,0,0,0,0,1,0,,,,,
+1765798738129,P14b7e848,P14b7e848_turntaking,turntaking,8,barge_in_cut,,,,,,,True,1,0,0,0,0,0,,,,,
+1765798738132,P14b7e848,P14b7e848_turntaking,turntaking,8,barge_in_success,,,,,,,False,0,0,1,0,0,0,,,,,
+1765798739948,P14b7e848,P14b7e848_turntaking,turntaking,9,user_final,direct,,,,,,False,0,0,0,0,0,0,19373,,,,
+1765798741662,P14b7e848,P14b7e848_turntaking,turntaking,9,llm_ready,,,,,,,False,0,0,0,0,0,0,,1738,,,
+1765798742183,P14b7e848,P14b7e848_turntaking,turntaking,10,robot_start,,"Okay, What was your role in that company?",21629,21629,,,False,0,0,0,0,0,0,,,518,1765798720551,1765798742180
+1765798744153,P14b7e848,P14b7e848_turntaking,turntaking,10,backchannel_overlap,,,,,,,False,0,0,0,0,1,0,,,,,
+1765798745393,P14b7e848,P14b7e848_turntaking,turntaking,10,robot_end,,,,,,3213,False,0,0,0,0,0,0,,,,,
+1765798754349,P14b7e848,P14b7e848_turntaking,turntaking,11,user_final,no you asked me how rate your experience what do you mean,,,,13245,,False,0,0,0,0,0,0,,,,,
+1765798756348,P14b7e848,P14b7e848_turntaking,turntaking,11,llm_ready,,,,,,,False,0,0,0,0,0,0,,2034,,,
+1765798756873,P14b7e848,P14b7e848_turntaking,turntaking,12,robot_start,,I apologize for the confusion. What was your role in that company?,2202,2202,,,False,0,0,0,0,0,0,,,525,1765798754671,1765798756873
+1765798758244,P14b7e848,P14b7e848_turntaking,turntaking,12,backchannel_overlap,,,,,,,False,0,0,0,0,1,0,,,,,
+1765798761121,P14b7e848,P14b7e848_turntaking,turntaking,12,robot_end,,,,,,4248,False,0,0,0,0,0,0,,,,,

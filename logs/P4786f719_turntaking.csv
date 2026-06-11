@@ -1,0 +1,31 @@
+timestamp_ms,participant_id,session_id,run_mode,turn_id,event_type,user_text,bot_text,response_time_ms,fto_ms,user_turn_len_ms,robot_turn_len_ms,interrupt_flag,barge_in_stop,false_cutin_flag,barge_in_success_flag,overlap_prev_turn,backchannel_overlap_flag,fallback_flag,asr_final_latency_ms,llm_latency_ms,tts_latency_ms,user_stop_speech,robot_start_speech
+1765798218154,P4786f719,P4786f719_turntaking,turntaking,1,robot_start,,"Hi, I am Furhat, your interviewer for this position you applied. Are you ready to begin?",624,624,,,False,0,0,0,0,0,0,,,605,1765798217528,1765798218152
+1765798223430,P4786f719,P4786f719_turntaking,turntaking,1,robot_end,,,,,,5278,False,0,0,0,0,0,0,,,,,
+1765798228012,P4786f719,P4786f719_turntaking,turntaking,2,user_final,hi yes i'm ready to begin,,,,2315,,False,0,0,0,0,0,0,,,,,
+1765798229863,P4786f719,P4786f719_turntaking,turntaking,2,llm_ready,,,,,,,False,0,0,0,0,0,0,,1935,,,
+1765798230310,P4786f719,P4786f719_turntaking,turntaking,3,robot_start,,"Alright, Can you tell me about your education?",1780,1780,,,False,0,0,0,0,0,0,,,446,1765798228529,1765798230309
+1765798231522,P4786f719,P4786f719_turntaking,turntaking,3,backchannel_overlap,,,,,,,False,0,0,0,0,1,0,,,,,
+1765798232909,P4786f719,P4786f719_turntaking,turntaking,3,robot_end,,,,,,2600,False,0,0,0,0,0,0,,,,,
+1765798238339,P4786f719,P4786f719_turntaking,turntaking,4,user_final,yes i have a studied computer engineering,,,,2718,,False,0,0,0,0,0,0,,,,,
+1765798239864,P4786f719,P4786f719_turntaking,turntaking,4,llm_ready,,,,,,,False,0,0,0,0,0,0,,1599,,,
+1765798240472,P4786f719,P4786f719_turntaking,turntaking,5,robot_start,,"Okay, What degree did you obtain and where?",1692,1692,,,False,0,0,0,0,0,0,,,606,1765798238778,1765798240470
+1765798242108,P4786f719,P4786f719_turntaking,turntaking,5,backchannel_overlap,,,,,,,False,0,0,0,0,1,0,,,,,
+1765798243555,P4786f719,P4786f719_turntaking,turntaking,5,robot_end,,,,,,3085,False,0,0,0,0,0,0,,,,,
+1765798248860,P4786f719,P4786f719_turntaking,turntaking,6,user_final,i have a master's degree from berlin,,,,2872,,False,0,0,0,0,0,0,,,,,
+1765798250636,P4786f719,P4786f719_turntaking,turntaking,6,llm_ready,,,,,,,False,0,0,0,0,0,0,,1828,,,
+1765798251030,P4786f719,P4786f719_turntaking,turntaking,7,robot_start,,"Sounds good, What specific skills did you learn during your studies?",1776,1776,,,False,0,0,0,0,0,0,,,393,1765798249253,1765798251029
+1765798255329,P4786f719,P4786f719_turntaking,turntaking,7,robot_end,,,,,,4300,False,0,0,0,0,0,0,,,,,
+1765798259617,P4786f719,P4786f719_turntaking,turntaking,8,user_final,which kind of skills do you mean,,,,2048,,False,0,0,0,0,0,0,471,,,,
+1765798261646,P4786f719,P4786f719_turntaking,turntaking,8,llm_ready,,,,,,,False,0,0,0,0,0,0,,2063,,,
+1765798262094,P4786f719,P4786f719_turntaking,turntaking,9,robot_start,,I meant technical skills relevant to project management. Can you share any specific hard skills?,2978,2978,,,False,0,0,0,0,0,0,,,444,1765798259112,1765798262090
+1765798268070,P4786f719,P4786f719_turntaking,turntaking,9,backchannel_overlap,,,,,,,False,0,0,0,0,1,0,,,,,
+1765798268115,P4786f719,P4786f719_turntaking,turntaking,9,robot_end,,,,,,6025,False,0,0,0,0,0,0,,,,,
+1765798274449,P4786f719,P4786f719_turntaking,turntaking,10,user_final,yes i'm familiar with project management tools and also models,,,,4213,,False,0,0,0,0,0,0,,,,,
+1765798276408,P4786f719,P4786f719_turntaking,turntaking,10,llm_ready,,,,,,,False,0,0,0,0,0,0,,1997,,,
+1765798277025,P4786f719,P4786f719_turntaking,turntaking,11,robot_start,,"Interesting, Which project management tools are you familiar with?",2199,2199,,,False,0,0,0,0,0,0,,,614,1765798274824,1765798277023
+1765798279610,P4786f719,P4786f719_turntaking,turntaking,11,backchannel_overlap,,,,,,,False,0,0,0,0,1,0,,,,,
+1765798280838,P4786f719,P4786f719_turntaking,turntaking,11,robot_end,,,,,,3815,False,0,0,0,0,0,0,,,,,
+1765798284882,P4786f719,P4786f719_turntaking,turntaking,12,user_final,i'm familiar with jira,,,,1306,,False,0,0,0,0,0,0,,,,,
+1765798286738,P4786f719,P4786f719_turntaking,turntaking,12,llm_ready,,,,,,,False,0,0,0,0,0,0,,1885,,,
+1765798287264,P4786f719,P4786f719_turntaking,turntaking,13,robot_start,,"Okay, Have you used any other tools besides Jira?",2128,2128,,,False,0,0,0,0,0,0,,,524,1765798285135,1765798287263
+1765798290644,P4786f719,P4786f719_turntaking,turntaking,13,robot_end,,,,,,3380,False,0,0,0,0,0,0,,,,,

@@ -1,0 +1,64 @@
+timestamp_ms,participant_id,session_id,run_mode,turn_id,event_type,user_text,bot_text,response_time_ms,fto_ms,user_turn_len_ms,robot_turn_len_ms,interrupt_flag,barge_in_stop,false_cutin_flag,barge_in_success_flag,overlap_prev_turn,backchannel_overlap_flag,fallback_flag,asr_final_latency_ms,llm_latency_ms,tts_latency_ms,user_stop_speech,robot_start_speech
+1765799881533,P54022c82,P54022c82_turntaking,turntaking,1,robot_start,,"Hi, I am Furhat, your interviewer for this position you applied. Are you ready to begin?",452,452,,,False,0,0,0,0,0,0,,,436,1765799881079,1765799881531
+1765799886708,P54022c82,P54022c82_turntaking,turntaking,1,robot_end,,,,,,5177,False,0,0,0,0,0,0,,,,,
+1765799890787,P54022c82,P54022c82_turntaking,turntaking,2,user_final,yes i'm ready to begin,,,,1460,,False,0,0,0,0,0,0,9204,,,,
+1765799892936,P54022c82,P54022c82_turntaking,turntaking,2,llm_ready,,,,,,,False,0,0,0,0,0,0,,2199,,,
+1765799893584,P54022c82,P54022c82_turntaking,turntaking,3,robot_start,,"Alright, Can you tell me about your education background?",12051,12051,,,False,0,0,0,0,0,0,,,648,1765799881533,1765799893584
+1765799894524,P54022c82,P54022c82_turntaking,turntaking,3,backchannel_overlap,,,,,,,False,0,0,0,0,1,0,,,,,
+1765799896453,P54022c82,P54022c82_turntaking,turntaking,3,robot_end,,,,,,2869,False,0,0,0,0,0,0,,,,,
+1765799901846,P54022c82,P54022c82_turntaking,turntaking,4,user_final,yes i have studied computer engineering and project management,,,,3885,,False,0,0,0,0,0,0,1751,,,,
+1765799903152,P54022c82,P54022c82_turntaking,turntaking,4,llm_ready,,,,,,,False,0,0,0,0,0,0,,1359,,,
+1765799903607,P54022c82,P54022c82_turntaking,turntaking,5,robot_start,,"Sounds good, What specific skills did you gain from it?",3564,3564,,,False,0,0,0,0,0,0,,,453,1765799900042,1765799903606
+1765799906734,P54022c82,P54022c82_turntaking,turntaking,5,robot_end,,,,,,3128,False,0,0,0,0,0,0,,,,,
+1765799914319,P54022c82,P54022c82_turntaking,turntaking,5,llm_ready,,,,,,,False,0,0,0,0,0,0,,12526,,,
+1765799915907,P54022c82,P54022c82_turntaking,turntaking,6,user_final,again programming skus and project management skills i'm familiar with project management models,,,,5951,,False,0,0,0,0,0,0,-31,,,,
+1765799916766,P54022c82,P54022c82_turntaking,turntaking,6,llm_ready,,,,,,,False,0,0,0,0,0,0,,890,,,
+1765799917428,P54022c82,P54022c82_turntaking,turntaking,7,robot_start,,"I see, Do you have any related work experience?",1520,1520,,,False,0,0,0,0,0,0,,,661,1765799915907,1765799917427
+1765799920694,P54022c82,P54022c82_turntaking,turntaking,7,robot_end,,,,,,3267,False,0,0,0,0,0,0,,,,,
+1765799926669,P54022c82,P54022c82_turntaking,turntaking,8,user_final,yes during my study i have already worked for a company,,,,3781,,False,0,0,0,0,0,0,,,,,
+1765799927896,P54022c82,P54022c82_turntaking,turntaking,8,llm_ready,,,,,,,False,0,0,0,0,0,0,,1266,,,
+1765799928300,P54022c82,P54022c82_turntaking,turntaking,9,robot_start,,"Okay, What roles did you perform in that job?",1323,1323,,,False,0,0,0,0,0,0,,,403,1765799926976,1765799928299
+1765799931498,P54022c82,P54022c82_turntaking,turntaking,9,robot_end,,,,,,3199,False,0,0,0,0,0,0,,,,,
+1765799937529,P54022c82,P54022c82_turntaking,turntaking,10,user_final,i worked there as data engineer and software developer,,,,3952,,False,0,0,0,0,0,0,,,,,
+1765799938846,P54022c82,P54022c82_turntaking,turntaking,10,llm_ready,,,,,,,False,0,0,0,0,0,0,,1376,,,
+1765799939269,P54022c82,P54022c82_turntaking,turntaking,11,robot_start,,"Interesting, How does that experience relate to project management?",1407,1407,,,False,0,0,0,0,0,0,,,422,1765799937861,1765799939268
+1765799943178,P54022c82,P54022c82_turntaking,turntaking,11,robot_end,,,,,,3910,False,0,0,0,0,0,0,,,,,
+1765799948709,P54022c82,P54022c82_turntaking,turntaking,12,user_final,i use the we used actually agile,,,,2847,,False,0,0,0,0,0,0,52,,,,
+1765799949477,P54022c82,P54022c82_turntaking,turntaking,12,llm_ready,,,,,,,False,0,0,0,0,0,0,,802,,,
+1765799950179,P54022c82,P54022c82_turntaking,turntaking,13,robot_start,,Could you please repeat that? I didn't catch it clearly.,1556,1556,,,False,0,0,0,0,0,0,,,702,1765799948623,1765799950179
+1765799953560,P54022c82,P54022c82_turntaking,turntaking,13,robot_end,,,,,,3381,False,0,0,0,0,0,0,,,,,
+1765799960762,P54022c82,P54022c82_turntaking,turntaking,14,user_final,i said we use during my work we use agile for projects,,,,4952,,False,0,0,0,0,0,0,-36,,,,
+1765799962625,P54022c82,P54022c82_turntaking,turntaking,14,llm_ready,,,,,,,False,0,0,0,0,0,0,,1900,,,
+1765799963046,P54022c82,P54022c82_turntaking,turntaking,15,robot_start,,"Thanks for clarifying, What do you understand about the Agile model?",2285,2285,,,False,0,0,0,0,0,0,,,421,1765799960761,1765799963046
+1765799965962,P54022c82,P54022c82_turntaking,turntaking,15,backchannel_overlap,,,,,,,False,0,0,0,0,1,0,,,,,
+1765799966358,P54022c82,P54022c82_turntaking,turntaking,15,robot_end,,,,,,3312,False,0,0,0,0,0,0,,,,,
+1765799973453,P54022c82,P54022c82_turntaking,turntaking,16,user_final,i know that it's iterative and consists of three different phases,,,,11334,,False,0,0,0,0,0,0,,,,,
+1765799974716,P54022c82,P54022c82_turntaking,turntaking,16,llm_ready,,,,,,,False,0,0,0,0,0,0,,1362,,,
+1765799975691,P54022c82,P54022c82_turntaking,turntaking,17,robot_start,,"Okay, Can you elaborate on its key principles?",1915,1915,,,False,0,0,0,0,0,0,,,975,1765799973776,1765799975691
+1765799978778,P54022c82,P54022c82_turntaking,turntaking,17,robot_end,,,,,,3087,False,0,0,0,0,0,0,,,,,
+1765799986321,P54022c82,P54022c82_turntaking,turntaking,18,user_final,could you please tell me more about that what do you mean exactly,,,,3546,,False,0,0,0,0,0,0,,,,,
+1765799988467,P54022c82,P54022c82_turntaking,turntaking,18,llm_ready,,,,,,,False,0,0,0,0,0,0,,2179,,,
+1765799988871,P54022c82,P54022c82_turntaking,turntaking,19,robot_start,,I can't provide that information. Could you share your understanding instead? Shall we continue?,2246,2246,,,False,0,0,0,0,0,0,,,403,1765799986624,1765799988870
+1765799992329,P54022c82,P54022c82_turntaking,turntaking,19,barge_in_cut,,,,,,,True,1,0,0,0,0,0,,,,,
+1765799992330,P54022c82,P54022c82_turntaking,turntaking,19,barge_in_success,,,,,,,False,0,0,1,0,0,0,,,,,
+1765799998956,P54022c82,P54022c82_turntaking,turntaking,20,user_final,you may ask you please repeat your question and clarify your question for me,,,,4941,,False,0,0,0,0,0,0,990,,,,
+1765800000476,P54022c82,P54022c82_turntaking,turntaking,20,llm_ready,,,,,,,False,0,0,0,0,0,0,,1547,,,
+1765800001023,P54022c82,P54022c82_turntaking,turntaking,21,robot_start,,"Sure, What are the key principles of Agile methodology? Can you explain them briefly?",3083,3083,,,False,0,0,0,0,0,0,,,546,1765799997939,1765800001022
+1765800006562,P54022c82,P54022c82_turntaking,turntaking,21,robot_end,,,,,,5540,False,0,0,0,0,0,0,,,,,
+1765800009681,P54022c82,P54022c82_turntaking,turntaking,22,user_final,no i'm not familiar with that,,,,1711,,False,0,0,0,0,0,0,11681,,,,
+1765800011374,P54022c82,P54022c82_turntaking,turntaking,22,llm_ready,,,,,,,False,0,0,0,0,0,0,,1754,,,
+1765800012059,P54022c82,P54022c82_turntaking,turntaking,23,robot_start,,"Alright, let's move on. How do you monitor risks and issues in projects?",14119,14119,,,False,0,0,0,0,0,0,,,683,1765799997939,1765800012058
+1765800017049,P54022c82,P54022c82_turntaking,turntaking,23,robot_end,,,,,,4991,False,0,0,0,0,0,0,,,,,
+1765800019965,P54022c82,P54022c82_turntaking,turntaking,24,user_final,i don't know,,,,616,,False,0,0,0,0,0,0,,,,,
+1765800021933,P54022c82,P54022c82_turntaking,turntaking,24,llm_ready,,,,,,,False,0,0,0,0,0,0,,2076,,,
+1765800022729,P54022c82,P54022c82_turntaking,turntaking,25,robot_start,,"Okay, How do you define the project lifecycle stages?",2411,2411,,,False,0,0,0,0,0,0,,,796,1765800020318,1765800022729
+1765800024414,P54022c82,P54022c82_turntaking,turntaking,25,backchannel_overlap,,,,,,,False,0,0,0,0,1,0,,,,,
+1765800026327,P54022c82,P54022c82_turntaking,turntaking,25,robot_end,,,,,,3598,False,0,0,0,0,0,0,,,,,
+1765800052425,P54022c82,P54022c82_turntaking,turntaking,26,robot_start,,are you there ? shall we continue?,32107,32107,,,False,0,0,0,0,0,0,,,494,1765800020318,1765800052425
+1765800054826,P54022c82,P54022c82_turntaking,turntaking,26,robot_end,,,,,,2401,False,0,0,0,0,0,0,,,,,
+1765800082342,P54022c82,P54022c82_turntaking,turntaking,27,robot_start,,are you there ? shall we continue?,62024,62024,,,False,0,0,0,0,0,0,,,412,1765800020318,1765800082342
+1765800084610,P54022c82,P54022c82_turntaking,turntaking,27,robot_end,,,,,,2268,False,0,0,0,0,0,0,,,,,
+1765800112436,P54022c82,P54022c82_turntaking,turntaking,28,robot_start,,are you there ? shall we continue?,92118,92118,,,False,0,0,0,0,0,0,,,492,1765800020318,1765800112436
+1765800114719,P54022c82,P54022c82_turntaking,turntaking,28,robot_end,,,,,,2283,False,0,0,0,0,0,0,,,,,
+1765800142462,P54022c82,P54022c82_turntaking,turntaking,29,robot_start,,are you there ? shall we continue?,122143,122143,,,False,0,0,0,0,0,0,,,505,1765800020318,1765800142461
+1765800144689,P54022c82,P54022c82_turntaking,turntaking,29,robot_end,,,,,,2228,False,0,0,0,0,0,0,,,,,

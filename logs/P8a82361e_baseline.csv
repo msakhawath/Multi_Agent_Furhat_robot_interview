@@ -1,0 +1,14 @@
+timestamp_ms,participant_id,session_id,run_mode,turn_id,event_type,user_text,bot_text,response_time_ms,fto_ms,user_turn_len_ms,robot_turn_len_ms,interrupt_flag,barge_in_stop,false_cutin_flag,barge_in_success_flag,overlap_prev_turn,backchannel_overlap_flag,fallback_flag,asr_final_latency_ms,llm_latency_ms,tts_latency_ms,user_stop_speech,robot_start_speech
+1770900536818,P8a82361e,P8a82361e_baseline,baseline,0,session_start,,,,,,,False,0,0,0,0,0,0,,,,,
+1770900539639,P8a82361e,P8a82361e_baseline,baseline,1,robot_start,,,,,,,False,0,0,0,0,0,0,,,1714,,1770900539639
+1770900544836,P8a82361e,P8a82361e_baseline,baseline,1,robot_end,,"Hi, I am Furhat, your interviewer for this position you applied. Are you ready to begin?",,,,5182,False,0,0,0,0,0,0,,,,,
+1770900550565,P8a82361e,P8a82361e_baseline,baseline,1,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1770900550565,P8a82361e,P8a82361e_baseline,baseline,2,user_final,oh yes i'm ready to begin,,,,822,,False,0,0,0,0,0,0,0,,,,
+1770900551986,P8a82361e,P8a82361e_baseline,baseline,2,llm_ready,,,,,,,False,0,0,0,0,0,0,,2488,,,
+1770900552841,P8a82361e,P8a82361e_baseline,baseline,3,robot_start,,,3281,3281,,,False,0,0,0,0,0,0,,,841,1770900549560,1770900552841
+1770900555162,P8a82361e,P8a82361e_baseline,baseline,3,robot_end,,"Alright, Can you tell me about your education?",,,,2309,False,0,0,0,0,0,0,,,,,
+1770900559819,P8a82361e,P8a82361e_baseline,baseline,3,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1770900559820,P8a82361e,P8a82361e_baseline,baseline,4,user_final,yes i have a studied computer engineering,,,,1520,,False,0,0,0,0,0,0,0,,,,
+1770900562520,P8a82361e,P8a82361e_baseline,baseline,4,llm_ready,,,,,,,False,0,0,0,0,0,0,,3766,,,
+1770900563156,P8a82361e,P8a82361e_baseline,baseline,5,robot_start,,,4340,4340,,,False,0,0,0,0,0,0,,,621,1770900558816,1770900563156
+1770900566977,P8a82361e,P8a82361e_baseline,baseline,5,robot_end,,"Sounds good, What related work experience do you have?",,,,3807,False,0,0,0,0,0,0,,,,,

@@ -1,0 +1,36 @@
+# ─── Secrets & environment ────────────────────────────────────────
+.env
+.env.local
+.env.*
+
+# ─── Python ───────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# ─── Large model / binary files (too big for GitHub) ──────────────
+*.pt
+*.pth
+*.onnx
+*.bin
+*.zip
+Trained_TurnGPT/
+onnx/
+Voices/
+temp_audio/
+
+# ─── External library repos (clone separately — see README) ───────
+VoiceActivityProjection/
+TurnGPT/
+
+# ─── IDE / OS ─────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# ─── Streamlit secrets ────────────────────────────────────────────
+.streamlit/secrets.toml

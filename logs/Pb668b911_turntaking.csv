@@ -1,0 +1,41 @@
+timestamp_ms,participant_id,session_id,run_mode,turn_id,event_type,user_text,bot_text,response_time_ms,fto_ms,user_turn_len_ms,robot_turn_len_ms,interrupt_flag,barge_in_stop,false_cutin_flag,barge_in_success_flag,overlap_prev_turn,backchannel_overlap_flag,fallback_flag,asr_final_latency_ms,llm_latency_ms,tts_latency_ms,user_stop_speech,robot_start_speech
+1765797327980,Pb668b911,Pb668b911_turntaking,turntaking,1,robot_start,,"Hi, I am Furhat, your interviewer for this position you applied. Are you ready to begin?",555,555,,,False,0,0,0,0,0,0,,,542,1765797327420,1765797327975
+1765797333140,Pb668b911,Pb668b911_turntaking,turntaking,1,robot_end,,,,,,5165,False,0,0,0,0,0,0,,,,,
+1765797338821,Pb668b911,Pb668b911_turntaking,turntaking,2,user_final,hi yes i'm ready to begin,,,,1631,,False,0,0,0,0,0,0,,,,,
+1765797340245,Pb668b911,Pb668b911_turntaking,turntaking,2,llm_ready,,,,,,,False,0,0,0,0,0,0,,1461,,,
+1765797340673,Pb668b911,Pb668b911_turntaking,turntaking,3,robot_start,,"Alright, Can you tell me about your education background?",1456,1456,,,False,0,0,0,0,0,0,,,427,1765797339216,1765797340672
+1765797341584,Pb668b911,Pb668b911_turntaking,turntaking,3,backchannel_overlap,,,,,,,False,0,0,0,0,1,0,,,,,
+1765797343562,Pb668b911,Pb668b911_turntaking,turntaking,3,robot_end,,,,,,2890,False,0,0,0,0,0,0,,,,,
+1765797349281,Pb668b911,Pb668b911_turntaking,turntaking,4,user_final,yes i have a study to the computer science and data science,,,,3888,,False,0,0,0,0,0,0,10031,,,,
+1765797350539,Pb668b911,Pb668b911_turntaking,turntaking,4,llm_ready,,,,,,,False,0,0,0,0,0,0,,1292,,,
+1765797351056,Pb668b911,Pb668b911_turntaking,turntaking,5,robot_start,,"Sounds good, What specific project management courses did you take?",11837,11837,,,False,0,0,0,0,0,0,,,514,1765797339216,1765797351053
+1765797355761,Pb668b911,Pb668b911_turntaking,turntaking,5,robot_end,,,,,,4708,False,0,0,0,0,0,0,,,,,
+1765797362777,Pb668b911,Pb668b911_turntaking,turntaking,5,llm_ready,,,,,,,False,0,0,0,0,0,0,,13530,,,
+1765797364332,Pb668b911,Pb668b911_turntaking,turntaking,6,user_final,during my bachelor i had a course about project management,,,,5297,,False,0,0,0,0,0,0,4378,,,,
+1765797364982,Pb668b911,Pb668b911_turntaking,turntaking,6,llm_ready,,,,,,,False,0,0,0,0,0,0,,686,,,
+1765797365457,Pb668b911,Pb668b911_turntaking,turntaking,7,robot_start,,"Okay, What skills did you learn from that course?",5539,5539,,,False,0,0,0,0,0,0,,,474,1765797359917,1765797365456
+1765797368611,Pb668b911,Pb668b911_turntaking,turntaking,7,robot_end,,,,,,3155,False,0,0,0,0,0,0,,,,,
+1765797374096,Pb668b911,Pb668b911_turntaking,turntaking,7,llm_ready,,,,,,,False,0,0,0,0,0,0,,9801,,,
+1765797375819,Pb668b911,Pb668b911_turntaking,turntaking,7,llm_ready,,,,,,,False,0,0,0,0,0,0,,11524,,,
+1765797377533,Pb668b911,Pb668b911_turntaking,turntaking,8,user_final,there were a lot of skills i got familiar with waterfall agile,,,,6107,,False,0,0,0,0,0,0,-36,,,,
+1765797378912,Pb668b911,Pb668b911_turntaking,turntaking,8,llm_ready,,,,,,,False,0,0,0,0,0,0,,1418,,,
+1765797380624,Pb668b911,Pb668b911_turntaking,turntaking,9,user_final,risk management this kind of things,,,,1461,,False,0,0,0,0,0,0,3054,,,,
+1765797382807,Pb668b911,Pb668b911_turntaking,turntaking,9,llm_ready,,,,,,,False,0,0,0,0,0,0,,2223,,,
+1765797383323,Pb668b911,Pb668b911_turntaking,turntaking,10,robot_start,,"Interesting, Can you explain the Waterfall model briefly?",5792,5792,,,False,0,0,0,0,0,0,,,515,1765797377530,1765797383322
+1765797386956,Pb668b911,Pb668b911_turntaking,turntaking,10,backchannel_overlap,,,,,,,False,0,0,0,0,1,0,,,,,
+1765797387052,Pb668b911,Pb668b911_turntaking,turntaking,10,robot_end,,,,,,3730,False,0,0,0,0,0,0,,,,,
+1765797392968,Pb668b911,Pb668b911_turntaking,turntaking,10,llm_ready,,,,,,,False,0,0,0,0,0,0,,12384,,,
+1765797393517,Pb668b911,Pb668b911_turntaking,turntaking,11,robot_start,,I need you to explain the Waterfall model briefly. Can you do that?,1821,1821,,,False,0,0,0,0,0,0,,,549,1765797391696,1765797393517
+1765797397834,Pb668b911,Pb668b911_turntaking,turntaking,11,robot_end,,,,,,4317,False,0,0,0,0,0,0,,,,,
+1765797404015,Pb668b911,Pb668b911_turntaking,turntaking,12,user_final,what do you mean i have to,,,,14188,,False,0,0,0,0,0,0,12285,,,,
+1765797405897,Pb668b911,Pb668b911_turntaking,turntaking,12,llm_ready,,,,,,,False,0,0,0,0,0,0,,1916,,,
+1765797406373,Pb668b911,Pb668b911_turntaking,turntaking,13,robot_start,,I need you to explain the Waterfall model briefly. Can you do that?,14673,14673,,,False,0,0,0,0,0,0,,,470,1765797391696,1765797406369
+1765797406770,Pb668b911,Pb668b911_turntaking,turntaking,13,backchannel_overlap,,,,,,,False,0,0,0,0,1,0,,,,,
+1765797407305,Pb668b911,Pb668b911_turntaking,turntaking,13,backchannel_overlap,,,,,,,False,0,0,0,0,1,0,,,,,
+1765797410280,Pb668b911,Pb668b911_turntaking,turntaking,13,robot_end,,,,,,3911,False,0,0,0,0,0,0,,,,,
+1765797410967,Pb668b911,Pb668b911_turntaking,turntaking,14,user_final,explain what briefly,,,,5361,,False,0,0,0,0,0,0,19241,,,,
+1765797412768,Pb668b911,Pb668b911_turntaking,turntaking,14,llm_ready,,,,,,,False,0,0,0,0,0,0,,1831,,,
+1765797413381,Pb668b911,Pb668b911_turntaking,turntaking,15,robot_start,,Please describe the Waterfall model in your own words. Can you provide a brief explanation?,21683,21683,,,False,0,0,0,0,0,0,,,610,1765797391696,1765797413379
+1765797414073,Pb668b911,Pb668b911_turntaking,turntaking,15,backchannel_overlap,,,,,,,False,0,0,0,0,1,0,,,,,
+1765797418474,Pb668b911,Pb668b911_turntaking,turntaking,15,backchannel_overlap,,,,,,,False,0,0,0,0,1,0,,,,,
+1765797419153,Pb668b911,Pb668b911_turntaking,turntaking,15,robot_end,,,,,,5774,False,0,0,0,0,0,0,,,,,

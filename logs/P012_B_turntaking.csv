@@ -1,0 +1,252 @@
+timestamp_ms,participant_id,session_id,run_mode,turn_id,event_type,user_text,bot_text,response_time_ms,fto_ms,user_turn_len_ms,robot_turn_len_ms,interrupt_flag,barge_in_stop,false_cutin_flag,barge_in_success_flag,overlap_prev_turn,backchannel_overlap_flag,fallback_flag,asr_final_latency_ms,llm_latency_ms,tts_latency_ms,user_stop_speech,robot_start_speech
+1763302203150,P5e2719dc,P5e2719dc_turntaking,turntaking,1,robot_start,,"Hi, I am Furhat, your interviewer for this position you applied. Are you ready to begin?",482,482,,,False,0,0,0,0,0,0,,,467,1763302202667,1763302203149
+1763302208780,P5e2719dc,P5e2719dc_turntaking,turntaking,1,robot_end,,,,,,5631,False,0,0,0,0,0,0,,,,,
+1763302212732,P5e2719dc,P5e2719dc_turntaking,turntaking,2,user_final,hey yes i'm ready to begin,,,,1333,,False,0,0,0,0,0,0,739,,,,
+1763302213482,P5e2719dc,P5e2719dc_turntaking,turntaking,2,llm_ready,,,,,,,False,0,0,0,0,0,0,,768,,,
+1763302213894,P5e2719dc,P5e2719dc_turntaking,turntaking,3,robot_start,,Great! Let's start with your education background. What degree do you hold?,1919,1919,,,False,0,0,0,0,0,0,,,412,1763302211975,1763302213894
+1763302219150,P5e2719dc,P5e2719dc_turntaking,turntaking,3,robot_end,,,,,,5256,False,0,0,0,0,0,0,,,,,
+1763302221621,P5e2719dc,P5e2719dc_turntaking,turntaking,4,user_final,i have master,,,,578,,False,0,0,0,0,0,0,,,,,
+1763302222982,P5e2719dc,P5e2719dc_turntaking,turntaking,4,llm_ready,,,,,,,False,0,0,0,0,0,0,,1380,,,
+1763302223517,P5e2719dc,P5e2719dc_turntaking,turntaking,5,robot_start,,"I see, What skills do you consider your strongest soft skills?",1702,1702,,,False,0,0,0,0,0,0,,,534,1763302221814,1763302223516
+1763302227412,P5e2719dc,P5e2719dc_turntaking,turntaking,5,robot_end,,,,,,3896,False,0,0,0,0,0,0,,,,,
+1763302231218,P5e2719dc,P5e2719dc_turntaking,turntaking,6,user_final,what do you mind,,,,937,,False,0,0,0,0,0,0,385,,,,
+1763302231580,P5e2719dc,P5e2719dc_turntaking,turntaking,7,user_final,mean,,,,,,False,0,0,0,0,0,0,749,,,,
+1763302232798,P5e2719dc,P5e2719dc_turntaking,turntaking,7,llm_ready,,,,,,,False,0,0,0,0,0,0,,1234,,,
+1763302233170,P5e2719dc,P5e2719dc_turntaking,turntaking,8,robot_start,,I mean skills like teamwork or communication. What skills do you consider your strongest soft skills?,2353,2353,,,False,0,0,0,0,0,0,,,370,1763302230815,1763302233168
+1763302239201,P5e2719dc,P5e2719dc_turntaking,turntaking,8,robot_end,,,,,,6033,False,0,0,0,0,0,0,,,,,
+1763302241671,P5e2719dc,P5e2719dc_turntaking,turntaking,9,user_final,teamwork,,,,,,False,0,0,0,0,0,0,10842,,,,
+1763302242972,P5e2719dc,P5e2719dc_turntaking,turntaking,9,llm_ready,,,,,,,False,0,0,0,0,0,0,,1315,,,
+1763302243550,P5e2719dc,P5e2719dc_turntaking,turntaking,10,robot_start,,"Sounds good, can you describe a project you managed?",12735,12735,,,False,0,0,0,0,0,0,,,578,1763302230815,1763302243550
+1763302246896,P5e2719dc,P5e2719dc_turntaking,turntaking,10,robot_end,,,,,,3346,False,0,0,0,0,0,0,,,,,
+1763302251620,P5e2719dc,P5e2719dc_turntaking,turntaking,10,llm_ready,,,,,,,False,0,0,0,0,0,0,,9963,,,
+1763302251865,P5e2719dc,P5e2719dc_turntaking,turntaking,11,user_final,i project,,,,1384,,False,0,0,0,0,0,0,1182,,,,
+1763302253239,P5e2719dc,P5e2719dc_turntaking,turntaking,11,llm_ready,,,,,,,False,0,0,0,0,0,0,,1391,,,
+1763302255562,P5e2719dc,P5e2719dc_turntaking,turntaking,12,user_final,one project,,,,677,,False,0,0,0,0,0,0,476,,,,
+1763302256704,P5e2719dc,P5e2719dc_turntaking,turntaking,12,llm_ready,,,,,,,False,0,0,0,0,0,0,,1157,,,
+1763302262053,P5e2719dc,P5e2719dc_turntaking,turntaking,12,llm_ready,,,,,,,False,0,0,0,0,0,0,,6506,,,
+1763302265042,P5e2719dc,P5e2719dc_turntaking,turntaking,12,llm_ready,,,,,,,False,0,0,0,0,0,0,,9494,,,
+1763302265575,P5e2719dc,P5e2719dc_turntaking,turntaking,13,user_final,is that we have a product and i am between our customer on our developer,,,,8273,,False,0,0,0,0,0,0,,,,,
+1763302266418,P5e2719dc,P5e2719dc_turntaking,turntaking,13,llm_ready,,,,,,,False,0,0,0,0,0,0,,866,,,
+1763302267230,P5e2719dc,P5e2719dc_turntaking,turntaking,14,robot_start,,"I see, how did you handle change control in that project?",1453,1453,,,False,0,0,0,0,0,0,,,812,1763302265777,1763302267230
+1763302270948,P5e2719dc,P5e2719dc_turntaking,turntaking,14,robot_end,,,,,,3718,False,0,0,0,0,0,0,,,,,
+1763302273628,P5e2719dc,P5e2719dc_turntaking,turntaking,15,user_final,what do you mean,,,,451,,False,0,0,0,0,0,0,,,,,
+1763302275113,P5e2719dc,P5e2719dc_turntaking,turntaking,15,llm_ready,,,,,,,False,0,0,0,0,0,0,,1507,,,
+1763302275567,P5e2719dc,P5e2719dc_turntaking,turntaking,16,robot_start,,Change control manages project scope changes. How did you handle change control in that project?,1751,1751,,,False,0,0,0,0,0,0,,,454,1763302273816,1763302275567
+1763302281780,P5e2719dc,P5e2719dc_turntaking,turntaking,16,robot_end,,,,,,6213,False,0,0,0,0,0,0,,,,,
+1763302287079,P5e2719dc,P5e2719dc_turntaking,turntaking,16,llm_ready,,,,,,,False,0,0,0,0,0,0,,13473,,,
+1763302287150,P5e2719dc,P5e2719dc_turntaking,turntaking,17,user_final,i understand i don't understand this question,,,,2887,,False,0,0,0,0,0,0,,,,,
+1763302288423,P5e2719dc,P5e2719dc_turntaking,turntaking,17,llm_ready,,,,,,,False,0,0,0,0,0,0,,1302,,,
+1763302288956,P5e2719dc,P5e2719dc_turntaking,turntaking,18,robot_start,,Change control is about managing project changes. How did you handle change control in that project?,1603,1603,,,False,0,0,0,0,0,0,,,532,1763302287352,1763302288955
+1763302295082,P5e2719dc,P5e2719dc_turntaking,turntaking,18,robot_end,,,,,,6127,False,0,0,0,0,0,0,,,,,
+1763302298162,P5e2719dc,P5e2719dc_turntaking,turntaking,19,user_final,i handle that,,,,1091,,False,0,0,0,0,0,0,653,,,,
+1763302299573,P5e2719dc,P5e2719dc_turntaking,turntaking,19,llm_ready,,,,,,,False,0,0,0,0,0,0,,1434,,,
+1763302299958,P5e2719dc,P5e2719dc_turntaking,turntaking,20,robot_start,,"Alright, how do you approach teamwork in projects?",2471,2471,,,False,0,0,0,0,0,0,,,384,1763302297486,1763302299957
+1763302303085,P5e2719dc,P5e2719dc_turntaking,turntaking,20,robot_end,,,,,,3128,False,0,0,0,0,0,0,,,,,
+1763302308654,P5e2719dc,P5e2719dc_turntaking,turntaking,20,llm_ready,,,,,,,False,0,0,0,0,0,0,,10515,,,
+1763302310362,P5e2719dc,P5e2719dc_turntaking,turntaking,21,user_final,be it our meeting,,,,2971,,False,0,0,0,0,0,0,756,,,,
+1763302311999,P5e2719dc,P5e2719dc_turntaking,turntaking,21,llm_ready,,,,,,,False,0,0,0,0,0,0,,1659,,,
+1763302312402,P5e2719dc,P5e2719dc_turntaking,turntaking,22,robot_start,,"Okay, how do you approach teamwork in projects?",2817,2817,,,False,0,0,0,0,0,0,,,402,1763302309584,1763302312401
+1763302315923,P5e2719dc,P5e2719dc_turntaking,turntaking,22,robot_end,,,,,,3522,False,0,0,0,0,0,0,,,,,
+1763302318513,P5e2719dc,P5e2719dc_turntaking,turntaking,23,user_final,what do you mean,,,,480,,False,0,0,0,0,0,0,,,,,
+1763302320202,P5e2719dc,P5e2719dc_turntaking,turntaking,23,llm_ready,,,,,,,False,0,0,0,0,0,0,,1713,,,
+1763302320929,P5e2719dc,P5e2719dc_turntaking,turntaking,24,robot_start,,Teamwork involves collaborating effectively with others. How do you approach teamwork in projects?,2241,2241,,,False,0,0,0,0,0,0,,,725,1763302318686,1763302320927
+1763302322247,P5e2719dc,P5e2719dc_turntaking,turntaking,24,barge_in_cut,,,,,,,True,1,0,0,0,0,0,,,,,
+1763302322248,P5e2719dc,P5e2719dc_turntaking,turntaking,24,barge_in_success,,,,,,,False,0,0,1,0,0,0,,,,,
+1763302326007,P5e2719dc,P5e2719dc_turntaking,turntaking,25,user_final,give me an example,,,,728,,False,0,0,0,0,0,0,,,,,
+1763302327670,P5e2719dc,P5e2719dc_turntaking,turntaking,25,llm_ready,,,,,,,False,0,0,0,0,0,0,,1687,,,
+1763302328203,P5e2719dc,P5e2719dc_turntaking,turntaking,26,robot_start,,"I see, teamwork means working well together. How do you approach teamwork in projects?",1983,1983,,,False,0,0,0,0,0,0,,,533,1763302326220,1763302328203
+1763302333990,P5e2719dc,P5e2719dc_turntaking,turntaking,26,robot_end,,,,,,5787,False,0,0,0,0,0,0,,,,,
+1763302336816,P5e2719dc,P5e2719dc_turntaking,turntaking,27,user_final,we working together,,,,557,,False,0,0,0,0,0,0,194,,,,
+1763302337924,P5e2719dc,P5e2719dc_turntaking,turntaking,27,llm_ready,,,,,,,False,0,0,0,0,0,0,,1131,,,
+1763302338386,P5e2719dc,P5e2719dc_turntaking,turntaking,28,robot_start,,"Okay, how do you approach teamwork in projects?",1787,1787,,,False,0,0,0,0,0,0,,,462,1763302336599,1763302338386
+1763302341354,P5e2719dc,P5e2719dc_turntaking,turntaking,28,robot_end,,,,,,2968,False,0,0,0,0,0,0,,,,,
+1763302344442,P5e2719dc,P5e2719dc_turntaking,turntaking,29,user_final,can you,,,,298,,False,0,0,0,0,0,0,7819,,,,
+1763302345821,P5e2719dc,P5e2719dc_turntaking,turntaking,29,llm_ready,,,,,,,False,0,0,0,0,0,0,,1403,,,
+1763302346462,P5e2719dc,P5e2719dc_turntaking,turntaking,30,user_final,give an example,,,,426,,False,0,0,0,0,0,0,,,,,
+1763302347741,P5e2719dc,P5e2719dc_turntaking,turntaking,30,llm_ready,,,,,,,False,0,0,0,0,0,0,,1302,,,
+1763302348282,P5e2719dc,P5e2719dc_turntaking,turntaking,31,robot_start,,"I understand, teamwork is about collaboration. How do you approach teamwork in projects?",1613,1613,,,False,0,0,0,0,0,0,,,541,1763302346669,1763302348282
+1763302353979,P5e2719dc,P5e2719dc_turntaking,turntaking,31,robot_end,,,,,,5697,False,0,0,0,0,0,0,,,,,
+1763302357979,P5e2719dc,P5e2719dc_turntaking,turntaking,32,user_final,can you change the topic,,,,1893,,False,0,0,0,0,0,0,,,,,
+1763302359541,P5e2719dc,P5e2719dc_turntaking,turntaking,32,llm_ready,,,,,,,False,0,0,0,0,0,0,,1585,,,
+1763302359969,P5e2719dc,P5e2719dc_turntaking,turntaking,33,robot_start,,"Sure, what is your experience with change control?",1780,1780,,,False,0,0,0,0,0,0,,,428,1763302358189,1763302359969
+1763302363169,P5e2719dc,P5e2719dc_turntaking,turntaking,33,robot_end,,,,,,3200,False,0,0,0,0,0,0,,,,,
+1763302367581,P5e2719dc,P5e2719dc_turntaking,turntaking,34,user_final,i have not any experience with change control,,,,2109,,False,0,0,0,0,0,0,,,,,
+1763302368828,P5e2719dc,P5e2719dc_turntaking,turntaking,34,llm_ready,,,,,,,False,0,0,0,0,0,0,,1288,,,
+1763302369197,P5e2719dc,P5e2719dc_turntaking,turntaking,35,robot_start,,"That's alright, let's move on. What is your educational background?",1411,1411,,,False,0,0,0,0,0,0,,,367,1763302367785,1763302369196
+1763302373696,P5e2719dc,P5e2719dc_turntaking,turntaking,35,robot_end,,,,,,4500,False,0,0,0,0,0,0,,,,,
+1763302378448,P5e2719dc,P5e2719dc_turntaking,turntaking,35,llm_ready,,,,,,,False,0,0,0,0,0,0,,10908,,,
+1763302379767,P5e2719dc,P5e2719dc_turntaking,turntaking,35,llm_ready,,,,,,,False,0,0,0,0,0,0,,12227,,,
+1763302381869,P5e2719dc,P5e2719dc_turntaking,turntaking,36,user_final,i studied technology oriented management,,,,4625,,False,0,0,0,0,0,0,1108,,,,
+1763302382048,P5e2719dc,P5e2719dc_turntaking,turntaking,36,llm_ready,,,,,,,False,0,0,0,0,0,0,,202,,,
+1763302382492,P5e2719dc,P5e2719dc_turntaking,turntaking,37,robot_start,,"I see, technology is quite relevant. What soft skills do you possess?",1753,1753,,,False,0,0,0,0,0,0,,,443,1763302380738,1763302382491
+1763302387652,P5e2719dc,P5e2719dc_turntaking,turntaking,37,robot_end,,,,,,5161,False,0,0,0,0,0,0,,,,,
+1763302393097,P5e2719dc,P5e2719dc_turntaking,turntaking,38,user_final,consulting,,,,,,False,0,0,0,0,0,0,12345,,,,
+1763302394185,P5e2719dc,P5e2719dc_turntaking,turntaking,38,llm_ready,,,,,,,False,0,0,0,0,0,0,,1102,,,
+1763302394638,P5e2719dc,P5e2719dc_turntaking,turntaking,39,robot_start,,"Consulting is valuable, but what soft skills?",13898,13898,,,False,0,0,0,0,0,0,,,451,1763302380738,1763302394636
+1763302395423,P5e2719dc,P5e2719dc_turntaking,turntaking,39,backchannel_overlap,,,,,,,False,0,0,0,0,1,0,,,,,
+1763302396132,P5e2719dc,P5e2719dc_turntaking,turntaking,39,backchannel_overlap,,,,,,,False,0,0,0,0,1,0,,,,,
+1763302397766,P5e2719dc,P5e2719dc_turntaking,turntaking,39,robot_end,,,,,,3130,False,0,0,0,0,0,0,,,,,
+1763302401479,P5e2719dc,P5e2719dc_turntaking,turntaking,39,llm_ready,,,,,,,False,0,0,0,0,0,0,,8396,,,
+1763302401958,P5e2719dc,P5e2719dc_turntaking,turntaking,40,robot_start,,I manage teams and projects effectively. How do you approach teamwork in projects?,2021,2021,,,False,0,0,0,0,0,0,,,479,1763302399937,1763302401958
+1763302407155,P5e2719dc,P5e2719dc_turntaking,turntaking,40,robot_end,,,,,,5197,False,0,0,0,0,0,0,,,,,
+1763302407650,P5e2719dc,P5e2719dc_turntaking,turntaking,41,user_final,what do you mean,,,,8056,,False,0,0,0,0,0,0,7695,,,,
+1763302408846,P5e2719dc,P5e2719dc_turntaking,turntaking,41,llm_ready,,,,,,,False,0,0,0,0,0,0,,1214,,,
+1763302409257,P5e2719dc,P5e2719dc_turntaking,turntaking,42,robot_start,,How do you work with others on projects? What is your approach to teamwork?,9317,9317,,,False,0,0,0,0,0,0,,,408,1763302399937,1763302409254
+1763302413400,P5e2719dc,P5e2719dc_turntaking,turntaking,42,robot_end,,,,,,4146,False,0,0,0,0,0,0,,,,,
+1763302418269,P5e2719dc,P5e2719dc_turntaking,turntaking,43,user_final,i write ticket,,,,1313,,False,0,0,0,0,0,0,595,,,,
+1763302419421,P5e2719dc,P5e2719dc_turntaking,turntaking,43,llm_ready,,,,,,,False,0,0,0,0,0,0,,1170,,,
+1763302419801,P5e2719dc,P5e2719dc_turntaking,turntaking,44,robot_start,,"Okay, How do you handle change control in projects?",2145,2145,,,False,0,0,0,0,0,0,,,380,1763302417656,1763302419801
+1763302423151,P5e2719dc,P5e2719dc_turntaking,turntaking,44,robot_end,,,,,,3350,False,0,0,0,0,0,0,,,,,
+1763302429326,P5e2719dc,P5e2719dc_turntaking,turntaking,45,user_final,why you do you ask me in one hundred change control i have any experience,,,,3886,,False,0,0,0,0,0,0,11653,,,,
+1763302429481,P5e2719dc,P5e2719dc_turntaking,turntaking,45,llm_ready,,,,,,,False,0,0,0,0,0,0,,172,,,
+1763302429871,P5e2719dc,P5e2719dc_turntaking,turntaking,46,robot_start,,I meant to ask about managing changes in projects. How do you handle change control in projects?,12214,12214,,,False,0,0,0,0,0,0,,,389,1763302417656,1763302429870
+1763302430319,P5e2719dc,P5e2719dc_turntaking,turntaking,46,backchannel_overlap,,,,,,,False,0,0,0,0,1,0,,,,,
+1763302435804,P5e2719dc,P5e2719dc_turntaking,turntaking,46,robot_end,,,,,,5934,False,0,0,0,0,0,0,,,,,
+1763302439264,P5e2719dc,P5e2719dc_turntaking,turntaking,47,user_final,i have no experience about it,,,,1581,,False,0,0,0,0,0,0,21589,,,,
+1763302440121,P5e2719dc,P5e2719dc_turntaking,turntaking,47,llm_ready,,,,,,,False,0,0,0,0,0,0,,876,,,
+1763302440558,P5e2719dc,P5e2719dc_turntaking,turntaking,48,robot_start,,That's understandable. What project management models are you familiar with?,22901,22901,,,False,0,0,0,0,0,0,,,436,1763302417656,1763302440557
+1763302445221,P5e2719dc,P5e2719dc_turntaking,turntaking,48,robot_end,,,,,,4664,False,0,0,0,0,0,0,,,,,
+1763302447778,P5e2719dc,P5e2719dc_turntaking,turntaking,49,user_final,zero,,,,,,False,0,0,0,0,0,0,30106,,,,
+1763302448897,P5e2719dc,P5e2719dc_turntaking,turntaking,49,llm_ready,,,,,,,False,0,0,0,0,0,0,,1135,,,
+1763302449299,P5e2719dc,P5e2719dc_turntaking,turntaking,50,robot_start,,"I see, let's move on. How do you communicate project updates to stakeholders?",31642,31642,,,False,0,0,0,0,0,0,,,401,1763302417656,1763302449298
+1763302454987,P5e2719dc,P5e2719dc_turntaking,turntaking,50,robot_end,,,,,,5689,False,0,0,0,0,0,0,,,,,
+1763302458787,P5e2719dc,P5e2719dc_turntaking,turntaking,51,user_final,read comment,,,,681,,False,0,0,0,0,0,0,472,,,,
+1763302459862,P5e2719dc,P5e2719dc_turntaking,turntaking,51,llm_ready,,,,,,,False,0,0,0,0,0,0,,1092,,,
+1763302460234,P5e2719dc,P5e2719dc_turntaking,turntaking,52,robot_start,,I apologize for that. How do you communicate project updates to stakeholders?,1935,1935,,,False,0,0,0,0,0,0,,,371,1763302458298,1763302460233
+1763302465353,P5e2719dc,P5e2719dc_turntaking,turntaking,52,robot_end,,,,,,5120,False,0,0,0,0,0,0,,,,,
+1763302468726,P5e2719dc,P5e2719dc_turntaking,turntaking,53,user_final,with meeting,,,,474,,False,0,0,0,0,0,0,10409,,,,
+1763302470105,P5e2719dc,P5e2719dc_turntaking,turntaking,53,llm_ready,,,,,,,False,0,0,0,0,0,0,,1398,,,
+1763302470612,P5e2719dc,P5e2719dc_turntaking,turntaking,54,robot_start,,Thanks for sharing. How do you approach teamwork in projects?,12314,12314,,,False,0,0,0,0,0,0,,,507,1763302458298,1763302470612
+1763302474491,P5e2719dc,P5e2719dc_turntaking,turntaking,54,robot_end,,,,,,3879,False,0,0,0,0,0,0,,,,,
+1763302479864,P5e2719dc,P5e2719dc_turntaking,turntaking,55,user_final,can you change the topic,,,,1475,,False,0,0,0,0,0,0,-24,,,,
+1763302481128,P5e2719dc,P5e2719dc_turntaking,turntaking,55,llm_ready,,,,,,,False,0,0,0,0,0,0,,1289,,,
+1763302481571,P5e2719dc,P5e2719dc_turntaking,turntaking,56,robot_start,,"Sure, how do you approach teamwork in projects?",1707,1707,,,False,0,0,0,0,0,0,,,442,1763302479863,1763302481570
+1763302484573,P5e2719dc,P5e2719dc_turntaking,turntaking,56,robot_end,,,,,,3003,False,0,0,0,0,0,0,,,,,
+1763302490026,P5e2719dc,P5e2719dc_turntaking,turntaking,56,llm_ready,,,,,,,False,0,0,0,0,0,0,,10187,,,
+1763302491376,P5e2719dc,P5e2719dc_turntaking,turntaking,56,llm_ready,,,,,,,False,0,0,0,0,0,0,,11537,,,
+1763302491972,P5e2719dc,P5e2719dc_turntaking,turntaking,57,user_final,you have already asked me this question i cannot experience,,,,4248,,False,0,0,0,0,0,0,,,,,
+1763302494587,P5e2719dc,P5e2719dc_turntaking,turntaking,58,user_final,i have one,,,,846,,False,0,0,0,0,0,0,638,,,,
+1763302495913,P5e2719dc,P5e2719dc_turntaking,turntaking,58,llm_ready,,,,,,,False,0,0,0,0,0,0,,1347,,,
+1763302496418,P5e2719dc,P5e2719dc_turntaking,turntaking,59,robot_start,,"I see, could you please share your experience?",2489,2489,,,False,0,0,0,0,0,0,,,504,1763302493928,1763302496417
+1763302499086,P5e2719dc,P5e2719dc_turntaking,turntaking,59,robot_end,,,,,,2669,False,0,0,0,0,0,0,,,,,
+1763302502068,P5e2719dc,P5e2719dc_turntaking,turntaking,60,user_final,i have no experience,,,,1075,,False,0,0,0,0,0,0,718,,,,
+1763302503229,P5e2719dc,P5e2719dc_turntaking,turntaking,60,llm_ready,,,,,,,False,0,0,0,0,0,0,,1180,,,
+1763302503725,P5e2719dc,P5e2719dc_turntaking,turntaking,61,robot_start,,That's okay. How do you handle communication in teams?,2394,2394,,,False,0,0,0,0,0,0,,,496,1763302501331,1763302503725
+1763302507484,P5e2719dc,P5e2719dc_turntaking,turntaking,61,robot_end,,,,,,3759,False,0,0,0,0,0,0,,,,,
+1763302513745,P5e2719dc,P5e2719dc_turntaking,turntaking,62,user_final,with regular meeting,,,,1298,,False,0,0,0,0,0,0,919,,,,
+1763302514901,P5e2719dc,P5e2719dc_turntaking,turntaking,62,llm_ready,,,,,,,False,0,0,0,0,0,0,,1174,,,
+1763302515450,P5e2719dc,P5e2719dc_turntaking,turntaking,63,robot_start,,"Okay, how familiar are you with project lifecycles?",2640,2640,,,False,0,0,0,0,0,0,,,547,1763302512808,1763302515448
+1763302518962,P5e2719dc,P5e2719dc_turntaking,turntaking,63,robot_end,,,,,,3514,False,0,0,0,0,0,0,,,,,
+1763302524000,P5e2719dc,P5e2719dc_turntaking,turntaking,63,llm_ready,,,,,,,False,0,0,0,0,0,0,,10273,,,
+1763302525241,P5e2719dc,P5e2719dc_turntaking,turntaking,63,llm_ready,,,,,,,False,0,0,0,0,0,0,,11514,,,
+1763302528368,P5e2719dc,P5e2719dc_turntaking,turntaking,63,llm_ready,,,,,,,False,0,0,0,0,0,0,,14641,,,
+1763302530684,P5e2719dc,P5e2719dc_turntaking,turntaking,64,user_final,as far as i know project life cycle consists of initiative define planning delivering controlling,,,,9644,,False,0,0,0,0,0,0,968,,,,
+1763302532255,P5e2719dc,P5e2719dc_turntaking,turntaking,64,llm_ready,,,,,,,False,0,0,0,0,0,0,,1590,,,
+1763302532694,P5e2719dc,P5e2719dc_turntaking,turntaking,65,robot_start,,"Interesting, how do you manage project milestones?",2996,2996,,,False,0,0,0,0,0,0,,,438,1763302529697,1763302532693
+1763302535890,P5e2719dc,P5e2719dc_turntaking,turntaking,65,robot_end,,,,,,3197,False,0,0,0,0,0,0,,,,,
+1763302541680,P5e2719dc,P5e2719dc_turntaking,turntaking,65,llm_ready,,,,,,,False,0,0,0,0,0,0,,11015,,,
+1763302543842,P5e2719dc,P5e2719dc_turntaking,turntaking,66,user_final,actually managing model install i don't have any idea but i know what my install is,,,,4996,,False,0,0,0,0,0,0,860,,,,
+1763302544111,P5e2719dc,P5e2719dc_turntaking,turntaking,66,llm_ready,,,,,,,False,0,0,0,0,0,0,,282,,,
+1763302544538,P5e2719dc,P5e2719dc_turntaking,turntaking,67,robot_start,,Thanks for sharing. How do you identify project stakeholders?,1569,1569,,,False,0,0,0,0,0,0,,,427,1763302542969,1763302544538
+1763302548746,P5e2719dc,P5e2719dc_turntaking,turntaking,67,robot_end,,,,,,4208,False,0,0,0,0,0,0,,,,,
+1763302553098,P5e2719dc,P5e2719dc_turntaking,turntaking,67,llm_ready,,,,,,,False,0,0,0,0,0,0,,9269,,,
+1763302556870,P5e2719dc,P5e2719dc_turntaking,turntaking,68,user_final,actually it depends on their tasks there are many different stakeholders,,,,5592,,False,0,0,0,0,0,0,,,,,
+1763302557045,P5e2719dc,P5e2719dc_turntaking,turntaking,68,llm_ready,,,,,,,False,0,0,0,0,0,0,,195,,,
+1763302560555,P5e2719dc,P5e2719dc_turntaking,turntaking,69,user_final,for example technical,,,,2929,,False,0,0,0,0,0,0,657,,,,
+1763302561742,P5e2719dc,P5e2719dc_turntaking,turntaking,69,llm_ready,,,,,,,False,0,0,0,0,0,0,,1204,,,
+1763302562150,P5e2719dc,P5e2719dc_turntaking,turntaking,70,robot_start,,"I see, how do you approach project scheduling?",2269,2269,,,False,0,0,0,0,0,0,,,408,1763302559881,1763302562150
+1763302565225,P5e2719dc,P5e2719dc_turntaking,turntaking,70,robot_end,,,,,,3075,False,0,0,0,0,0,0,,,,,
+1763302569724,P5e2719dc,P5e2719dc_turntaking,turntaking,71,user_final,could you please give me an example for project scheduling,,,,2275,,False,0,0,0,0,0,0,-15,,,,
+1763302570327,P5e2719dc,P5e2719dc_turntaking,turntaking,71,llm_ready,,,,,,,False,0,0,0,0,0,0,,619,,,
+1763302570727,P5e2719dc,P5e2719dc_turntaking,turntaking,72,robot_start,,"Sure, scheduling involves setting timelines for tasks. How do you approach project estimation?",1004,1004,,,False,0,0,0,0,0,0,,,400,1763302569723,1763302570727
+1763302572652,P5e2719dc,P5e2719dc_turntaking,turntaking,72,barge_in_cut,,,,,,,True,1,0,0,0,0,0,,,,,
+1763302572652,P5e2719dc,P5e2719dc_turntaking,turntaking,72,barge_in_success,,,,,,,False,0,0,1,0,0,0,,,,,
+1763302575188,P5e2719dc,P5e2719dc_turntaking,turntaking,73,user_final,can,,,,,,False,0,0,0,0,0,0,5451,,,,
+1763302576190,P5e2719dc,P5e2719dc_turntaking,turntaking,74,user_final,be,,,,,,False,0,0,0,0,0,0,6451,,,,
+1763302577203,P5e2719dc,P5e2719dc_turntaking,turntaking,74,llm_ready,,,,,,,False,0,0,0,0,0,0,,1029,,,
+1763302577706,P5e2719dc,P5e2719dc_turntaking,turntaking,75,robot_start,,"I understand, how do you manage project risks?",7981,7981,,,False,0,0,0,0,0,0,,,501,1763302569723,1763302577704
+1763302577917,P5e2719dc,P5e2719dc_turntaking,turntaking,75,backchannel_overlap,,,,,,,False,0,0,0,0,1,0,,,,,
+1763302578570,P5e2719dc,P5e2719dc_turntaking,turntaking,75,barge_in_cut,,,,,,,True,1,0,0,0,0,0,,,,,
+1763302578571,P5e2719dc,P5e2719dc_turntaking,turntaking,75,barge_in_success,,,,,,,False,0,0,1,0,0,0,,,,,
+1763302585698,P5e2719dc,P5e2719dc_turntaking,turntaking,76,user_final,can we expect germany i cannot do good in english,,,,2773,,False,0,0,0,0,0,0,,,,,
+1763302585860,P5e2719dc,P5e2719dc_turntaking,turntaking,76,llm_ready,,,,,,,False,0,0,0,0,0,0,,181,,,
+1763302589503,P5e2719dc,P5e2719dc_turntaking,turntaking,76,llm_ready,,,,,,,False,0,0,0,0,0,0,,3824,,,
+1763302589921,P5e2719dc,P5e2719dc_turntaking,turntaking,77,robot_start,,"Yes, English is required for this role. How do you ensure quality in projects?",4034,4034,,,False,0,0,0,0,0,0,,,418,1763302585887,1763302589921
+1763302595202,P5e2719dc,P5e2719dc_turntaking,turntaking,77,robot_end,,,,,,5281,False,0,0,0,0,0,0,,,,,
+1763302598683,P5e2719dc,P5e2719dc_turntaking,turntaking,77,llm_ready,,,,,,,False,0,0,0,0,0,0,,13004,,,
+1763302599753,P5e2719dc,P5e2719dc_turntaking,turntaking,78,user_final,our can be now speak german,,,,2783,,False,0,0,0,0,0,0,,,,,
+1763302601338,P5e2719dc,P5e2719dc_turntaking,turntaking,78,llm_ready,,,,,,,False,0,0,0,0,0,0,,1611,,,
+1763302601815,P5e2719dc,P5e2719dc_turntaking,turntaking,79,robot_start,,"I appreciate your preference, but English is necessary. What project management models are you familiar with?",1834,1834,,,False,0,0,0,0,0,0,,,475,1763302599980,1763302601814
+1763302608580,P5e2719dc,P5e2719dc_turntaking,turntaking,79,robot_end,,,,,,6766,False,0,0,0,0,0,0,,,,,
+1763302614057,P5e2719dc,P5e2719dc_turntaking,turntaking,79,llm_ready,,,,,,,False,0,0,0,0,0,0,,14330,,,
+1763302614779,P5e2719dc,P5e2719dc_turntaking,turntaking,80,user_final,i know it's necessary but we can do it now of germany,,,,4299,,False,0,0,0,0,0,0,,,,,
+1763302615928,P5e2719dc,P5e2719dc_turntaking,turntaking,80,llm_ready,,,,,,,False,0,0,0,0,0,0,,1175,,,
+1763302616341,P5e2719dc,P5e2719dc_turntaking,turntaking,81,robot_start,,"I understand your request, but we must continue in English. Can you describe your approach to stakeholder management?",1335,1335,,,False,0,0,0,0,0,0,,,413,1763302615006,1763302616341
+1763302620750,P5e2719dc,P5e2719dc_turntaking,turntaking,81,barge_in_cut,,,,,,,True,1,0,0,0,0,0,,,,,
+1763302620750,P5e2719dc,P5e2719dc_turntaking,turntaking,81,barge_in_success,,,,,,,False,0,0,1,0,0,0,,,,,
+1763302626262,P5e2719dc,P5e2719dc_turntaking,turntaking,82,user_final,why,,,,,,False,0,0,0,0,0,0,11240,,,,
+1763302627496,P5e2719dc,P5e2719dc_turntaking,turntaking,82,llm_ready,,,,,,,False,0,0,0,0,0,0,,1250,,,
+1763302627914,P5e2719dc,P5e2719dc_turntaking,turntaking,83,robot_start,,It's part of our interview process. How do you handle project scheduling?,12907,12907,,,False,0,0,0,0,0,0,,,417,1763302615006,1763302627913
+1763302632293,P5e2719dc,P5e2719dc_turntaking,turntaking,83,robot_end,,,,,,4380,False,0,0,0,0,0,0,,,,,
+1763302637263,P5e2719dc,P5e2719dc_turntaking,turntaking,84,user_final,okay but you can do it now i'm germany,,,,2767,,False,0,0,0,0,0,0,163,,,,
+1763302638894,P5e2719dc,P5e2719dc_turntaking,turntaking,84,llm_ready,,,,,,,False,0,0,0,0,0,0,,1650,,,
+1763302639018,P5e2719dc,P5e2719dc_turntaking,turntaking,85,user_final,i say that,,,,963,,False,0,0,0,0,0,0,1920,,,,
+1763302640257,P5e2719dc,P5e2719dc_turntaking,turntaking,85,llm_ready,,,,,,,False,0,0,0,0,0,0,,1256,,,
+1763302640654,P5e2719dc,P5e2719dc_turntaking,turntaking,86,robot_start,,I understand your point. Let's continue with scheduling. How do you handle project scheduling?,3571,3571,,,False,0,0,0,0,0,0,,,395,1763302637081,1763302640652
+1763302644930,P5e2719dc,P5e2719dc_turntaking,turntaking,86,barge_in_cut,,,,,,,True,1,0,0,0,0,0,,,,,
+1763302644931,P5e2719dc,P5e2719dc_turntaking,turntaking,86,barge_in_success,,,,,,,False,0,0,1,0,0,0,,,,,
+1763302647321,P5e2719dc,P5e2719dc_turntaking,turntaking,87,user_final,continue of german,,,,560,,False,0,0,0,0,0,0,,,,,
+1763302648683,P5e2719dc,P5e2719dc_turntaking,turntaking,87,llm_ready,,,,,,,False,0,0,0,0,0,0,,1383,,,
+1763302649059,P5e2719dc,P5e2719dc_turntaking,turntaking,88,robot_start,,"I appreciate your input, but we need to continue in English. What is your approach to project estimation?",1540,1540,,,False,0,0,0,0,0,0,,,375,1763302647518,1763302649058
+1763302653562,P5e2719dc,P5e2719dc_turntaking,turntaking,88,barge_in_cut,,,,,,,True,1,0,0,0,0,0,,,,,
+1763302653563,P5e2719dc,P5e2719dc_turntaking,turntaking,88,barge_in_success,,,,,,,False,0,0,1,0,0,0,,,,,
+1763302661148,P5e2719dc,P5e2719dc_turntaking,turntaking,89,user_final,take this force,,,,577,,False,0,0,0,0,0,0,13605,,,,
+1763302662907,P5e2719dc,P5e2719dc_turntaking,turntaking,89,llm_ready,,,,,,,False,0,0,0,0,0,0,,1784,,,
+1763302663350,P5e2719dc,P5e2719dc_turntaking,turntaking,90,robot_start,,I see you're feeling strongly about this. What is your approach to project estimation?,15832,15832,,,False,0,0,0,0,0,0,,,442,1763302647518,1763302663350
+1763302668413,P5e2719dc,P5e2719dc_turntaking,turntaking,90,robot_end,,,,,,5063,False,0,0,0,0,0,0,,,,,
+1763302674268,P5e2719dc,P5e2719dc_turntaking,turntaking,91,user_final,i will now speak of germany,,,,2979,,False,0,0,0,0,0,0,,,,,
+1763302675582,P5e2719dc,P5e2719dc_turntaking,turntaking,91,llm_ready,,,,,,,False,0,0,0,0,0,0,,1332,,,
+1763302675968,P5e2719dc,P5e2719dc_turntaking,turntaking,92,robot_start,,I understand your preference. Let's focus on project risk. How do you identify project risks?,1462,1462,,,False,0,0,0,0,0,0,,,386,1763302674506,1763302675968
+1763302682568,P5e2719dc,P5e2719dc_turntaking,turntaking,92,robot_end,,,,,,6600,False,0,0,0,0,0,0,,,,,
+1763302687390,P5e2719dc,P5e2719dc_turntaking,turntaking,92,llm_ready,,,,,,,False,0,0,0,0,0,0,,13140,,,
+1763302689792,P5e2719dc,P5e2719dc_turntaking,turntaking,93,user_final,i have,,,,4108,,False,0,0,0,0,0,0,15274,,,,
+1763302691113,P5e2719dc,P5e2719dc_turntaking,turntaking,93,llm_ready,,,,,,,False,0,0,0,0,0,0,,1333,,,
+1763302691570,P5e2719dc,P5e2719dc_turntaking,turntaking,94,robot_start,,"Alright, let's move on to quality. How do you ensure project quality?",17063,17063,,,False,0,0,0,0,0,0,,,456,1763302674506,1763302691569
+1763302696726,P5e2719dc,P5e2719dc_turntaking,turntaking,94,robot_end,,,,,,5157,False,0,0,0,0,0,0,,,,,
+1763302699530,P5e2719dc,P5e2719dc_turntaking,turntaking,95,user_final,n't i tested,,,,393,,False,0,0,0,0,0,0,,,,,
+1763302701104,P5e2719dc,P5e2719dc_turntaking,turntaking,95,llm_ready,,,,,,,False,0,0,0,0,0,0,,1597,,,
+1763302701538,P5e2719dc,P5e2719dc_turntaking,turntaking,96,robot_start,,"I understand, but let's discuss project management models. Which models are you familiar with?",1814,1814,,,False,0,0,0,0,0,0,,,433,1763302699723,1763302701537
+1763302706597,P5e2719dc,P5e2719dc_turntaking,turntaking,96,barge_in_cut,,,,,,,True,1,0,0,0,0,0,,,,,
+1763302706597,P5e2719dc,P5e2719dc_turntaking,turntaking,96,barge_in_success,,,,,,,False,0,0,1,0,0,0,,,,,
+1763302709551,P5e2719dc,P5e2719dc_turntaking,turntaking,97,user_final,i test it,,,,983,,False,0,0,0,0,0,0,775,,,,
+1763302710472,P5e2719dc,P5e2719dc_turntaking,turntaking,97,llm_ready,,,,,,,False,0,0,0,0,0,0,,938,,,
+1763302717081,P5e2719dc,P5e2719dc_turntaking,turntaking,97,llm_ready,,,,,,,False,0,0,0,0,0,0,,7547,,,
+1763302719129,P5e2719dc,P5e2719dc_turntaking,turntaking,98,user_final,and i show what is the requiring phone or our customer,,,,5744,,False,0,0,0,0,0,0,,,,,
+1763302720251,P5e2719dc,P5e2719dc_turntaking,turntaking,98,llm_ready,,,,,,,False,0,0,0,0,0,0,,1145,,,
+1763302723932,P5e2719dc,P5e2719dc_turntaking,turntaking,99,user_final,on i see that if it work,,,,3496,,False,0,0,0,0,0,0,583,,,,
+1763302725685,P5e2719dc,P5e2719dc_turntaking,turntaking,99,llm_ready,,,,,,,False,0,0,0,0,0,0,,1770,,,
+1763302727820,P5e2719dc,P5e2719dc_turntaking,turntaking,100,user_final,if we work right,,,,2284,,False,0,0,0,0,0,0,4470,,,,
+1763302729361,P5e2719dc,P5e2719dc_turntaking,turntaking,100,llm_ready,,,,,,,False,0,0,0,0,0,0,,1559,,,
+1763302729765,P5e2719dc,P5e2719dc_turntaking,turntaking,101,robot_start,,"I appreciate your input, but let's focus on risk. How do you identify project risks?",6433,6433,,,False,0,0,0,0,0,0,,,403,1763302723332,1763302729765
+1763302735526,P5e2719dc,P5e2719dc_turntaking,turntaking,101,robot_end,,,,,,5761,False,0,0,0,0,0,0,,,,,
+1763302740916,P5e2719dc,P5e2719dc_turntaking,turntaking,102,user_final,i have not understand what do you mean,,,,2131,,False,0,0,0,0,0,0,1920,,,,
+1763302742591,P5e2719dc,P5e2719dc_turntaking,turntaking,102,llm_ready,,,,,,,False,0,0,0,0,0,0,,1703,,,
+1763302742971,P5e2719dc,P5e2719dc_turntaking,turntaking,103,robot_start,,"I mean, how do you find project risks? Can you explain your approach to quality management?",4001,4001,,,False,0,0,0,0,0,0,,,378,1763302738968,1763302742969
+1763302748786,P5e2719dc,P5e2719dc_turntaking,turntaking,103,robot_end,,,,,,5817,False,0,0,0,0,0,0,,,,,
+1763302751996,P5e2719dc,P5e2719dc_turntaking,turntaking,104,user_final,can you give me for example,,,,1104,,False,0,0,0,0,0,0,-24,,,,
+1763302754121,P5e2719dc,P5e2719dc_turntaking,turntaking,104,llm_ready,,,,,,,False,0,0,0,0,0,0,,2149,,,
+1763302754564,P5e2719dc,P5e2719dc_turntaking,turntaking,105,robot_start,,"Sure! For example, risks could be budget overruns. How do you ensure quality in your projects?",2567,2567,,,False,0,0,0,0,0,0,,,442,1763302751996,1763302754563
+1763302761254,P5e2719dc,P5e2719dc_turntaking,turntaking,105,robot_end,,,,,,6691,False,0,0,0,0,0,0,,,,,
+1763302764424,P5e2719dc,P5e2719dc_turntaking,turntaking,106,user_final,can you give me another example,,,,1614,,False,0,0,0,0,0,0,,,,,
+1763302766216,P5e2719dc,P5e2719dc_turntaking,turntaking,106,llm_ready,,,,,,,False,0,0,0,0,0,0,,1811,,,
+1763302766647,P5e2719dc,P5e2719dc_turntaking,turntaking,107,robot_start,,Another example is missed deadlines affecting deliverables. How do you prioritize stakeholder communication?,2013,2013,,,False,0,0,0,0,0,0,,,429,1763302764632,1763302766645
+1763302773139,P5e2719dc,P5e2719dc_turntaking,turntaking,107,robot_end,,,,,,6494,False,0,0,0,0,0,0,,,,,
+1763302779247,P5e2719dc,P5e2719dc_turntaking,turntaking,108,user_final,what do you mean,,,,484,,False,0,0,0,0,0,0,,,,,
+1763302780683,P5e2719dc,P5e2719dc_turntaking,turntaking,108,llm_ready,,,,,,,False,0,0,0,0,0,0,,1458,,,
+1763302781064,P5e2719dc,P5e2719dc_turntaking,turntaking,109,robot_start,,"I mean, how do you manage communication with stakeholders? What’s your approach to scheduling projects?",1639,1639,,,False,0,0,0,0,0,0,,,381,1763302779425,1763302781064
+1763302787455,P5e2719dc,P5e2719dc_turntaking,turntaking,109,robot_end,,,,,,6391,False,0,0,0,0,0,0,,,,,
+1763302794872,P5e2719dc,P5e2719dc_turntaking,turntaking,110,user_final,i write with i speak with,,,,4390,,False,0,0,0,0,0,0,15427,,,,
+1763302795035,P5e2719dc,P5e2719dc_turntaking,turntaking,110,llm_ready,,,,,,,False,0,0,0,0,0,0,,183,,,
+1763302795418,P5e2719dc,P5e2719dc_turntaking,turntaking,111,robot_start,,"I understand, you prefer to communicate verbally. How do you approach project estimation?",15993,15993,,,False,0,0,0,0,0,0,,,383,1763302779425,1763302795418
+1763302801239,P5e2719dc,P5e2719dc_turntaking,turntaking,111,robot_end,,,,,,5821,False,0,0,0,0,0,0,,,,,
+1763302803551,P5e2719dc,P5e2719dc_turntaking,turntaking,112,robot_start,,Thank you for your time. This concludes our interview.,24123,24123,,,False,0,0,0,0,0,0,,,519,1763302779425,1763302803548

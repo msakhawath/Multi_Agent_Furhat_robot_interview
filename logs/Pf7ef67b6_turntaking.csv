@@ -1,0 +1,25 @@
+timestamp_ms,participant_id,session_id,run_mode,turn_id,event_type,user_text,bot_text,response_time_ms,fto_ms,user_turn_len_ms,robot_turn_len_ms,interrupt_flag,barge_in_stop,false_cutin_flag,barge_in_success_flag,overlap_prev_turn,backchannel_overlap_flag,fallback_flag,asr_final_latency_ms,llm_latency_ms,tts_latency_ms,user_stop_speech,robot_start_speech
+1765797044942,Pf7ef67b6,Pf7ef67b6_turntaking,turntaking,1,robot_start,,"Hi, I am Furhat, your interviewer for this position you applied. Are you ready to begin?",1398,1398,,,False,0,0,0,0,0,0,,,1381,1765797043543,1765797044941
+1765797050751,Pf7ef67b6,Pf7ef67b6_turntaking,turntaking,1,robot_end,,,,,,5810,False,0,0,0,0,0,0,,,,,
+1765797054538,Pf7ef67b6,Pf7ef67b6_turntaking,turntaking,2,user_final,oh yes i'm ready to begin,,,,1152,,False,0,0,0,0,0,0,9573,,,,
+1765797056537,Pf7ef67b6,Pf7ef67b6_turntaking,turntaking,2,llm_ready,,,,,,,False,0,0,0,0,0,0,,2021,,,
+1765797057021,Pf7ef67b6,Pf7ef67b6_turntaking,turntaking,3,robot_start,,"Alright, Can you tell me about your education background?",12077,12077,,,False,0,0,0,0,0,0,,,483,1765797044943,1765797057020
+1765797060719,Pf7ef67b6,Pf7ef67b6_turntaking,turntaking,3,robot_end,,,,,,3699,False,0,0,0,0,0,0,,,,,
+1765797064430,Pf7ef67b6,Pf7ef67b6_turntaking,turntaking,4,user_final,yeah i absolutely did sense,,,,1648,,False,0,0,0,0,0,0,19463,,,,
+1765797066929,Pf7ef67b6,Pf7ef67b6_turntaking,turntaking,4,llm_ready,,,,,,,False,0,0,0,0,0,0,,2523,,,
+1765797067466,Pf7ef67b6,Pf7ef67b6_turntaking,turntaking,5,robot_start,,"I see, could you please repeat your education background?",22521,22521,,,False,0,0,0,0,0,0,,,535,1765797044943,1765797067464
+1765797068013,Pf7ef67b6,Pf7ef67b6_turntaking,turntaking,5,backchannel_overlap,,,,,,,False,0,0,0,0,1,0,,,,,
+1765797071155,Pf7ef67b6,Pf7ef67b6_turntaking,turntaking,5,robot_end,,,,,,3691,False,0,0,0,0,0,0,,,,,
+1765797076429,Pf7ef67b6,Pf7ef67b6_turntaking,turntaking,6,user_final,yes i have studied computer science,,,,1981,,False,0,0,0,0,0,0,318,,,,
+1765797078853,Pf7ef67b6,Pf7ef67b6_turntaking,turntaking,6,llm_ready,,,,,,,False,0,0,0,0,0,0,,2447,,,
+1765797079238,Pf7ef67b6,Pf7ef67b6_turntaking,turntaking,7,robot_start,,"Okay, What degree did you earn and where?",3149,3149,,,False,0,0,0,0,0,0,,,384,1765797076088,1765797079237
+1765797082193,Pf7ef67b6,Pf7ef67b6_turntaking,turntaking,7,robot_end,,,,,,2956,False,0,0,0,0,0,0,,,,,
+1765797087383,Pf7ef67b6,Pf7ef67b6_turntaking,turntaking,8,user_final,i have a master degree,,,,926,,False,0,0,0,0,0,0,,,,,
+1765797088655,Pf7ef67b6,Pf7ef67b6_turntaking,turntaking,9,user_final,from berlin,,,,448,,False,0,0,0,0,0,0,71,,,,
+1765797090099,Pf7ef67b6,Pf7ef67b6_turntaking,turntaking,9,llm_ready,,,,,,,False,0,0,0,0,0,0,,1464,,,
+1765797090607,Pf7ef67b6,Pf7ef67b6_turntaking,turntaking,10,robot_start,,"Sounds good, Did you have any related work experience?",2042,2042,,,False,0,0,0,0,0,0,,,507,1765797088564,1765797090606
+1765797094379,Pf7ef67b6,Pf7ef67b6_turntaking,turntaking,10,robot_end,,,,,,3773,False,0,0,0,0,0,0,,,,,
+1765797099103,Pf7ef67b6,Pf7ef67b6_turntaking,turntaking,11,user_final,guess i have already worked for a company,,,,2049,,False,0,0,0,0,0,0,10516,,,,
+1765797099717,Pf7ef67b6,Pf7ef67b6_turntaking,turntaking,11,llm_ready,,,,,,,False,0,0,0,0,0,0,,637,,,
+1765797100234,Pf7ef67b6,Pf7ef67b6_turntaking,turntaking,12,robot_start,,"Okay, Can you specify the type of work?",11669,11669,,,False,0,0,0,0,0,0,,,515,1765797088564,1765797100233
+1765797102999,Pf7ef67b6,Pf7ef67b6_turntaking,turntaking,12,robot_end,,,,,,2766,False,0,0,0,0,0,0,,,,,

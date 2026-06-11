@@ -1,0 +1,19 @@
+agent,topic,violations,original,fixed
+interviewer,education and academic background,[],Great! Tell me about your educational background and how it’s shaped your interest in data science |||,Great! Tell me about your educational background and how it’s shaped your interest in data science |||
+interviewer,programming skills and tools,[],Great! Can you describe a programming language you’re particularly comfortable with and why you find it useful for data science projects |||,Great! Can you describe a programming language you’re particularly comfortable with and why you find it useful for data science projects |||
+prober,programming skills and tools,[],"Okay, tell me about a time you had to collaborate with others on a project, focusing on your role and how you ensured everyone was aligned.
+
+|||","Okay, tell me about a time you had to collaborate with others on a project, focusing on your role and how you ensured everyone was aligned.
+
+|||"
+interviewer,machine learning and modelling experience,['MISSING_SEP'],"Okay, great! Could you briefly walk me through a machine learning model you’ve used, explaining the process from data preparation to model evaluation?","Okay, great! Could you briefly walk me through a machine learning model you’ve used, explaining the process from data preparation to model evaluation? |||"
+interviewer,data wrangling and preprocessing,[],Great! Could you briefly describe a process you’ve used to handle missing data in a dataset? |||,Great! Could you briefly describe a process you’ve used to handle missing data in a dataset? |||
+prober,data wrangling and preprocessing,[],"Situation: Our dataset contains a lot of missing values.
+Task: I need to understand the data’s quality and prepare it for analysis.
+Action: I’ll first identify and handle missing values using imputation techniques.
+Result: The data’s completeness improved, allowing for more accurate analysis. |||","Situation: Our dataset contains a lot of missing values.
+Task: I need to understand the data’s quality and prepare it for analysis.
+Action: I’ll first identify and handle missing values using imputation techniques.
+Result: The data’s completeness improved, allowing for more accurate analysis. |||"
+interviewer,model evaluation and metrics,[],"Great! Could you briefly explain what different evaluation metrics are used to assess the performance of a model, and how you might choose one or two to focus on? |||","Great! Could you briefly explain what different evaluation metrics are used to assess the performance of a model, and how you might choose one or two to focus on? |||"
+feedback,model evaluation and metrics,['MISSING_SEP'],Thank you so much for your time today. We will review your responses and be in touch shortly.,Thank you so much for your time today. We will review your responses and be in touch shortly. |||

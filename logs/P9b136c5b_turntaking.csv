@@ -1,0 +1,12 @@
+timestamp_ms,participant_id,session_id,run_mode,turn_id,event_type,user_text,bot_text,response_time_ms,fto_ms,user_turn_len_ms,robot_turn_len_ms,interrupt_flag,barge_in_stop,false_cutin_flag,barge_in_success_flag,overlap_prev_turn,backchannel_overlap_flag,fallback_flag,asr_final_latency_ms,llm_latency_ms,tts_latency_ms,user_stop_speech,robot_start_speech
+1765117637085,P9b136c5b,P9b136c5b_turntaking,turntaking,1,robot_start,,"Hi, I am Furhat, your interviewer for this position you applied. Are you ready to begin?",1437,1437,,,False,0,0,0,0,0,0,,,1407,1765117635648,1765117637085
+1765117637909,P9b136c5b,P9b136c5b_turntaking,turntaking,1,backchannel_overlap,,,,,,,False,0,0,0,0,1,0,,,,,
+1765117642682,P9b136c5b,P9b136c5b_turntaking,turntaking,1,robot_end,,,,,,5597,False,0,0,0,0,0,0,,,,,
+1765117648586,P9b136c5b,P9b136c5b_turntaking,turntaking,2,user_final,yes thank you for your invitation yes i'm ready to begin,,,,2709,,False,0,0,0,0,0,0,22,,,,
+1765117649924,P9b136c5b,P9b136c5b_turntaking,turntaking,2,llm_ready,,,,,,,False,0,0,0,0,0,0,,1350,,,
+1765117651191,P9b136c5b,P9b136c5b_turntaking,turntaking,3,robot_start,,"Alright, Can you tell me about your education?",2638,2638,,,False,0,0,0,0,0,0,,,1266,1765117648552,1765117651190
+1765117653749,P9b136c5b,P9b136c5b_turntaking,turntaking,3,robot_end,,,,,,2559,False,0,0,0,0,0,0,,,,,
+1765117658802,P9b136c5b,P9b136c5b_turntaking,turntaking,4,user_final,i have obtained a master degree in data science,,,,2800,,False,0,0,0,0,0,0,77,,,,
+1765117659351,P9b136c5b,P9b136c5b_turntaking,turntaking,4,llm_ready,,,,,,,False,0,0,0,0,0,0,,562,,,
+1765117659726,P9b136c5b,P9b136c5b_turntaking,turntaking,5,robot_start,,"Alright, Can you tell me about your education?",1014,1014,,,False,0,0,0,0,0,0,,,375,1765117658712,1765117659726
+1765117662248,P9b136c5b,P9b136c5b_turntaking,turntaking,5,robot_end,,,,,,2522,False,0,0,0,0,0,0,,,,,

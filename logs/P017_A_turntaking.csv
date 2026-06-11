@@ -1,0 +1,124 @@
+timestamp_ms,participant_id,session_id,run_mode,turn_id,event_type,user_text,bot_text,response_time_ms,fto_ms,user_turn_len_ms,robot_turn_len_ms,interrupt_flag,barge_in_stop,false_cutin_flag,barge_in_success_flag,overlap_prev_turn,backchannel_overlap_flag,fallback_flag,asr_final_latency_ms,llm_latency_ms,tts_latency_ms,user_stop_speech,robot_start_speech
+1764859339734,Pdeff70bb,Pdeff70bb_turntaking,turntaking,1,robot_start,,"Hi, I am Furhat, your interviewer for this position you applied. Are you ready to begin?",495,495,,,False,0,0,0,0,0,0,,,435,1764859339239,1764859339734
+1764859346244,Pdeff70bb,Pdeff70bb_turntaking,turntaking,1,robot_end,,,,,,6510,False,0,0,0,0,0,0,,,,,
+1764859349871,Pdeff70bb,Pdeff70bb_turntaking,turntaking,2,user_final,hi yes i'm ready to begin,,,,849,,False,0,0,0,0,0,0,,,,,
+1764859351305,Pdeff70bb,Pdeff70bb_turntaking,turntaking,2,llm_ready,,,,,,,False,0,0,0,0,0,0,,1459,,,
+1764859352173,Pdeff70bb,Pdeff70bb_turntaking,turntaking,3,robot_start,,"Alright, let's start with your education background. What degree do you hold, and from where?",2095,2095,,,False,0,0,0,0,0,0,,,868,1764859350078,1764859352173
+1764859358058,Pdeff70bb,Pdeff70bb_turntaking,turntaking,3,robot_end,,,,,,5885,False,0,0,0,0,0,0,,,,,
+1764859362575,Pdeff70bb,Pdeff70bb_turntaking,turntaking,4,user_final,i have studied computer engineering and data science,,,,2344,,False,0,0,0,0,0,0,1143,,,,
+1764859364073,Pdeff70bb,Pdeff70bb_turntaking,turntaking,4,llm_ready,,,,,,,False,0,0,0,0,0,0,,1524,,,
+1764859364494,Pdeff70bb,Pdeff70bb_turntaking,turntaking,5,robot_start,,Thanks for sharing that information. What soft skills do you believe are essential for project management?,3087,3087,,,False,0,0,0,0,0,0,,,420,1764859361406,1764859364493
+1764859370562,Pdeff70bb,Pdeff70bb_turntaking,turntaking,5,robot_end,,,,,,6069,False,0,0,0,0,0,0,,,,,
+1764859378569,Pdeff70bb,Pdeff70bb_turntaking,turntaking,6,user_final,teamwork stress handling these kind of things,,,,1821,,False,0,0,0,0,0,0,1333,,,,
+1764859378740,Pdeff70bb,Pdeff70bb_turntaking,turntaking,6,llm_ready,,,,,,,False,0,0,0,0,0,0,,193,,,
+1764859379222,Pdeff70bb,Pdeff70bb_turntaking,turntaking,7,robot_start,,"I see, teamwork and stress management are vital. Can you describe a project you worked on?",2008,2008,,,False,0,0,0,0,0,0,,,481,1764859377214,1764859379222
+1764859384908,Pdeff70bb,Pdeff70bb_turntaking,turntaking,7,robot_end,,,,,,5686,False,0,0,0,0,0,0,,,,,
+1764859390162,Pdeff70bb,Pdeff70bb_turntaking,turntaking,8,user_final,yes i have already worked on a data science project,,,,2966,,False,0,0,0,0,0,0,2641,,,,
+1764859391234,Pdeff70bb,Pdeff70bb_turntaking,turntaking,8,llm_ready,,,,,,,False,0,0,0,0,0,0,,1089,,,
+1764859391618,Pdeff70bb,Pdeff70bb_turntaking,turntaking,9,robot_start,,"Interesting, please continue describing that project. What was your role?",4114,4114,,,False,0,0,0,0,0,0,,,384,1764859387504,1764859391618
+1764859396233,Pdeff70bb,Pdeff70bb_turntaking,turntaking,9,robot_end,,,,,,4615,False,0,0,0,0,0,0,,,,,
+1764859402497,Pdeff70bb,Pdeff70bb_turntaking,turntaking,9,llm_ready,,,,,,,False,0,0,0,0,0,0,,12352,,,
+1764859403205,Pdeff70bb,Pdeff70bb_turntaking,turntaking,10,user_final,i watch data scientists and it was a project related to recommendation system,,,,4699,,False,0,0,0,0,0,0,820,,,,
+1764859404667,Pdeff70bb,Pdeff70bb_turntaking,turntaking,11,user_final,yeah that's it,,,,383,,False,0,0,0,0,0,0,,,,,
+1764859406487,Pdeff70bb,Pdeff70bb_turntaking,turntaking,11,llm_ready,,,,,,,False,0,0,0,0,0,0,,1838,,,
+1764859406982,Pdeff70bb,Pdeff70bb_turntaking,turntaking,12,robot_start,,"Okay, How did you handle change control during that project?",2152,2152,,,False,0,0,0,0,0,0,,,495,1764859404830,1764859406982
+1764859410737,Pdeff70bb,Pdeff70bb_turntaking,turntaking,12,robot_end,,,,,,3755,False,0,0,0,0,0,0,,,,,
+1764859418890,Pdeff70bb,Pdeff70bb_turntaking,turntaking,13,user_final,i cannot answer to your question,,,,1067,,False,0,0,0,0,0,0,,,,,
+1764859421045,Pdeff70bb,Pdeff70bb_turntaking,turntaking,13,llm_ready,,,,,,,False,0,0,0,0,0,0,,2180,,,
+1764859421472,Pdeff70bb,Pdeff70bb_turntaking,turntaking,14,robot_start,,"No problem, let's move on. How do you promote teamwork within a project team?",2387,2387,,,False,0,0,0,0,0,0,,,423,1764859419082,1764859421469
+1764859423515,Pdeff70bb,Pdeff70bb_turntaking,turntaking,14,barge_in_cut,,,,,,,True,1,0,0,0,0,0,,,,,
+1764859423515,Pdeff70bb,Pdeff70bb_turntaking,turntaking,14,barge_in_success,,,,,,,False,0,0,1,0,0,0,,,,,
+1764859426390,Pdeff70bb,Pdeff70bb_turntaking,turntaking,15,user_final,could you please tell me about the company,,,,2016,,False,0,0,0,0,0,0,,,,,
+1764859427419,Pdeff70bb,Pdeff70bb_turntaking,turntaking,15,llm_ready,,,,,,,False,0,0,0,0,0,0,,1048,,,
+1764859429066,Pdeff70bb,Pdeff70bb_turntaking,turntaking,16,robot_start,,I can’t provide that information now. How do you promote teamwork within a project team?,2503,2503,,,False,0,0,0,0,0,0,,,1646,1764859426562,1764859429065
+1764859433615,Pdeff70bb,Pdeff70bb_turntaking,turntaking,16,barge_in_cut,,,,,,,True,1,0,0,0,0,0,,,,,
+1764859433616,Pdeff70bb,Pdeff70bb_turntaking,turntaking,16,barge_in_success,,,,,,,False,0,0,1,0,0,0,,,,,
+1764859436905,Pdeff70bb,Pdeff70bb_turntaking,turntaking,17,user_final,please could you please tell me about the company,,,,1608,,False,0,0,0,0,0,0,,,,,
+1764859438912,Pdeff70bb,Pdeff70bb_turntaking,turntaking,17,llm_ready,,,,,,,False,0,0,0,0,0,0,,2037,,,
+1764859439334,Pdeff70bb,Pdeff70bb_turntaking,turntaking,18,robot_start,,"Agile Co is a technology and consulting company based in Hamburg, Germany.",2226,2226,,,False,0,0,0,0,0,0,,,421,1764859437107,1764859439333
+1764859443977,Pdeff70bb,Pdeff70bb_turntaking,turntaking,18,robot_end,,,,,,4644,False,0,0,0,0,0,0,,,,,
+1764859446767,Pdeff70bb,Pdeff70bb_turntaking,turntaking,19,user_final,thank you,,,,579,,False,0,0,0,0,0,0,385,,,,
+1764859448254,Pdeff70bb,Pdeff70bb_turntaking,turntaking,19,llm_ready,,,,,,,False,0,0,0,0,0,0,,1502,,,
+1764859449015,Pdeff70bb,Pdeff70bb_turntaking,turntaking,20,user_final,for your clarification,,,,1062,,False,0,0,0,0,0,0,,,,,
+1764859450455,Pdeff70bb,Pdeff70bb_turntaking,turntaking,20,llm_ready,,,,,,,False,0,0,0,0,0,0,,1456,,,
+1764859450843,Pdeff70bb,Pdeff70bb_turntaking,turntaking,21,robot_start,,You're welcome! Shall we continue with the interview? How do you promote teamwork within a project team?,1648,1648,,,False,0,0,0,0,0,0,,,388,1764859449195,1764859450843
+1764859455359,Pdeff70bb,Pdeff70bb_turntaking,turntaking,21,backchannel_overlap,,,,,,,False,0,0,0,0,1,0,,,,,
+1764859457108,Pdeff70bb,Pdeff70bb_turntaking,turntaking,21,robot_end,,,,,,6265,False,0,0,0,0,0,0,,,,,
+1764859468869,Pdeff70bb,Pdeff70bb_turntaking,turntaking,21,llm_ready,,,,,,,False,0,0,0,0,0,0,,19870,,,
+1764859472291,Pdeff70bb,Pdeff70bb_turntaking,turntaking,22,user_final,regular meeting with other members and talking about the progress issues and this kind of thing,,,,5812,,False,0,0,0,0,0,0,23076,,,,
+1764859473155,Pdeff70bb,Pdeff70bb_turntaking,turntaking,22,llm_ready,,,,,,,False,0,0,0,0,0,0,,884,,,
+1764859473644,Pdeff70bb,Pdeff70bb_turntaking,turntaking,23,robot_start,,"That’s great, regular meetings foster collaboration and communication. How do you ensure effective communication with stakeholders?",24448,24448,,,False,0,0,0,0,0,0,,,486,1764859449195,1764859473643
+1764859481529,Pdeff70bb,Pdeff70bb_turntaking,turntaking,23,robot_end,,,,,,7886,False,0,0,0,0,0,0,,,,,
+1764859485261,Pdeff70bb,Pdeff70bb_turntaking,turntaking,24,user_final,i don't know,,,,429,,False,0,0,0,0,0,0,,,,,
+1764859487105,Pdeff70bb,Pdeff70bb_turntaking,turntaking,24,llm_ready,,,,,,,False,0,0,0,0,0,0,,1863,,,
+1764859487506,Pdeff70bb,Pdeff70bb_turntaking,turntaking,25,robot_start,,"No problem, let's move on. What do you understand about the project lifecycle?",2050,2050,,,False,0,0,0,0,0,0,,,399,1764859485455,1764859487505
+1764859492808,Pdeff70bb,Pdeff70bb_turntaking,turntaking,25,robot_end,,,,,,5303,False,0,0,0,0,0,0,,,,,
+1764859499343,Pdeff70bb,Pdeff70bb_turntaking,turntaking,25,llm_ready,,,,,,,False,0,0,0,0,0,0,,14101,,,
+1764859504317,Pdeff70bb,Pdeff70bb_turntaking,turntaking,25,llm_ready,,,,,,,False,0,0,0,0,0,0,,19075,,,
+1764859504530,Pdeff70bb,Pdeff70bb_turntaking,turntaking,26,user_final,project lifecycle consist of initialization and planning delivering implementing,,,,8211,,False,0,0,0,0,0,0,876,,,,
+1764859508325,Pdeff70bb,Pdeff70bb_turntaking,turntaking,26,llm_ready,,,,,,,False,0,0,0,0,0,0,,3813,,,
+1764859508711,Pdeff70bb,Pdeff70bb_turntaking,turntaking,27,robot_start,,That's a good overview of the project lifecycle. Can you explain the project triangle and its components?,5075,5075,,,False,0,0,0,0,0,0,,,385,1764859503636,1764859508711
+1764859514832,Pdeff70bb,Pdeff70bb_turntaking,turntaking,27,robot_end,,,,,,6121,False,0,0,0,0,0,0,,,,,
+1764859521143,Pdeff70bb,Pdeff70bb_turntaking,turntaking,28,user_final,project triangles consists of,,,,2737,,False,0,0,0,0,0,0,1838,,,,
+1764859521280,Pdeff70bb,Pdeff70bb_turntaking,turntaking,28,llm_ready,,,,,,,False,0,0,0,0,0,0,,152,,,
+1764859523008,Pdeff70bb,Pdeff70bb_turntaking,turntaking,29,robot_start,,"The project triangle consists of scope, time, and cost",3717,3717,,,False,0,0,0,0,0,0,,,1727,1764859519290,1764859523007
+1764859523972,Pdeff70bb,Pdeff70bb_turntaking,turntaking,29,barge_in_cut,,,,,,,True,1,0,0,0,0,0,,,,,
+1764859523973,Pdeff70bb,Pdeff70bb_turntaking,turntaking,29,barge_in_success,,,,,,,False,0,0,1,0,0,0,,,,,
+1764859529544,Pdeff70bb,Pdeff70bb_turntaking,turntaking,30,user_final,project triangles consists of scope time and cost,,,,2518,,False,0,0,0,0,0,0,330,,,,
+1764859531135,Pdeff70bb,Pdeff70bb_turntaking,turntaking,30,llm_ready,,,,,,,False,0,0,0,0,0,0,,1611,,,
+1764859531582,Pdeff70bb,Pdeff70bb_turntaking,turntaking,31,robot_start,,"Great, you understand the project triangle well. What are milestones in project management?",2388,2388,,,False,0,0,0,0,0,0,,,447,1764859529194,1764859531582
+1764859531968,Pdeff70bb,Pdeff70bb_turntaking,turntaking,31,backchannel_overlap,,,,,,,False,0,0,0,0,1,0,,,,,
+1764859537512,Pdeff70bb,Pdeff70bb_turntaking,turntaking,31,backchannel_overlap,,,,,,,False,0,0,0,0,1,0,,,,,
+1764859537726,Pdeff70bb,Pdeff70bb_turntaking,turntaking,31,robot_end,,,,,,6144,False,0,0,0,0,0,0,,,,,
+1764859545830,Pdeff70bb,Pdeff70bb_turntaking,turntaking,31,llm_ready,,,,,,,False,0,0,0,0,0,0,,16306,,,
+1764859545858,Pdeff70bb,Pdeff70bb_turntaking,turntaking,32,user_final,milestones are time scheduling in project management as far as i know,,,,3539,,False,0,0,0,0,0,0,,,,,
+1764859549179,Pdeff70bb,Pdeff70bb_turntaking,turntaking,32,llm_ready,,,,,,,False,0,0,0,0,0,0,,3343,,,
+1764859549625,Pdeff70bb,Pdeff70bb_turntaking,turntaking,33,robot_start,,"That's correct, milestones mark significant points in a project timeline How do you approach project scheduling?",3594,3594,,,False,0,0,0,0,0,0,,,445,1764859546031,1764859549625
+1764859556386,Pdeff70bb,Pdeff70bb_turntaking,turntaking,33,robot_end,,,,,,6761,False,0,0,0,0,0,0,,,,,
+1764859564156,Pdeff70bb,Pdeff70bb_turntaking,turntaking,34,user_final,i cannot answer to this question,,,,1461,,False,0,0,0,0,0,0,,,,,
+1764859564633,Pdeff70bb,Pdeff70bb_turntaking,turntaking,34,llm_ready,,,,,,,False,0,0,0,0,0,0,,492,,,
+1764859565136,Pdeff70bb,Pdeff70bb_turntaking,turntaking,35,robot_start,,"No problem, let's move on to estimation. How do you approach project estimation?",810,810,,,False,0,0,0,0,0,0,,,501,1764859564325,1764859565135
+1764859570772,Pdeff70bb,Pdeff70bb_turntaking,turntaking,35,robot_end,,,,,,5637,False,0,0,0,0,0,0,,,,,
+1764859575259,Pdeff70bb,Pdeff70bb_turntaking,turntaking,36,user_final,what do you mean could you please clarify,,,,1769,,False,0,0,0,0,0,0,-22,,,,
+1764859576675,Pdeff70bb,Pdeff70bb_turntaking,turntaking,36,llm_ready,,,,,,,False,0,0,0,0,0,0,,1439,,,
+1764859577033,Pdeff70bb,Pdeff70bb_turntaking,turntaking,37,robot_start,,I mean how do you estimate project timelines and resources? It's important for planning and execution.,1775,1775,,,False,0,0,0,0,0,0,,,358,1764859575258,1764859577033
+1764859583030,Pdeff70bb,Pdeff70bb_turntaking,turntaking,37,robot_end,,,,,,5997,False,0,0,0,0,0,0,,,,,
+1764859590372,Pdeff70bb,Pdeff70bb_turntaking,turntaking,37,llm_ready,,,,,,,False,0,0,0,0,0,0,,15136,,,
+1764859590863,Pdeff70bb,Pdeff70bb_turntaking,turntaking,38,robot_start,,"Okay, how do you estimate project timelines? What methods do you use for estimation?",3385,3385,,,False,0,0,0,0,0,0,,,490,1764859587477,1764859590862
+1764859592110,Pdeff70bb,Pdeff70bb_turntaking,turntaking,38,backchannel_overlap,,,,,,,False,0,0,0,0,1,0,,,,,
+1764859596660,Pdeff70bb,Pdeff70bb_turntaking,turntaking,38,robot_end,,,,,,5798,False,0,0,0,0,0,0,,,,,
+1764859600319,Pdeff70bb,Pdeff70bb_turntaking,turntaking,39,user_final,i can,,,,13599,,False,0,0,0,0,0,0,,,,,
+1764859601381,Pdeff70bb,Pdeff70bb_turntaking,turntaking,40,user_final,not answer this question,,,,898,,False,0,0,0,0,0,0,502,,,,
+1764859603287,Pdeff70bb,Pdeff70bb_turntaking,turntaking,40,llm_ready,,,,,,,False,0,0,0,0,0,0,,1928,,,
+1764859604852,Pdeff70bb,Pdeff70bb_turntaking,turntaking,41,robot_start,,"No problem, let's move on to risk management. How do you identify and manage risks in a project?",3995,3995,,,False,0,0,0,0,0,0,,,1563,1764859600857,1764859604852
+1764859611046,Pdeff70bb,Pdeff70bb_turntaking,turntaking,41,robot_end,,,,,,6194,False,0,0,0,0,0,0,,,,,
+1764859618709,Pdeff70bb,Pdeff70bb_turntaking,turntaking,42,user_final,that's it could you please give me an answer,,,,2190,,False,0,0,0,0,0,0,,,,,
+1764859620797,Pdeff70bb,Pdeff70bb_turntaking,turntaking,42,llm_ready,,,,,,,False,0,0,0,0,0,0,,2113,,,
+1764859621369,Pdeff70bb,Pdeff70bb_turntaking,turntaking,43,robot_start,,I can't provide that information now. How do you identify and manage risks in a project?,2455,2455,,,False,0,0,0,0,0,0,,,570,1764859618912,1764859621367
+1764859626830,Pdeff70bb,Pdeff70bb_turntaking,turntaking,43,robot_end,,,,,,5463,False,0,0,0,0,0,0,,,,,
+1764859631762,Pdeff70bb,Pdeff70bb_turntaking,turntaking,44,user_final,i cannot answer to this question i don't know,,,,1908,,False,0,0,0,0,0,0,1276,,,,
+1764859634113,Pdeff70bb,Pdeff70bb_turntaking,turntaking,44,llm_ready,,,,,,,False,0,0,0,0,0,0,,2373,,,
+1764859634591,Pdeff70bb,Pdeff70bb_turntaking,turntaking,45,robot_start,,"No problem, let's move on to quality management. How do you ensure quality in project deliverables?",4127,4127,,,False,0,0,0,0,0,0,,,478,1764859630464,1764859634591
+1764859641045,Pdeff70bb,Pdeff70bb_turntaking,turntaking,45,robot_end,,,,,,6454,False,0,0,0,0,0,0,,,,,
+1764859648350,Pdeff70bb,Pdeff70bb_turntaking,turntaking,45,llm_ready,,,,,,,False,0,0,0,0,0,0,,16610,,,
+1764859651175,Pdeff70bb,Pdeff70bb_turntaking,turntaking,45,llm_ready,,,,,,,False,0,0,0,0,0,0,,19435,,,
+1764859651599,Pdeff70bb,Pdeff70bb_turntaking,turntaking,46,user_final,when all goals is are reached then we can somehow deliver the project,,,,6042,,False,0,0,0,0,0,0,5836,,,,
+1764859655607,Pdeff70bb,Pdeff70bb_turntaking,turntaking,46,llm_ready,,,,,,,False,0,0,0,0,0,0,,4031,,,
+1764859656153,Pdeff70bb,Pdeff70bb_turntaking,turntaking,47,robot_start,,"That's a good approach, ensuring all goals are met. What project management models are you familiar with?",10413,10413,,,False,0,0,0,0,0,0,,,546,1764859645740,1764859656153
+1764859662440,Pdeff70bb,Pdeff70bb_turntaking,turntaking,47,robot_end,,,,,,6287,False,0,0,0,0,0,0,,,,,
+1764859667850,Pdeff70bb,Pdeff70bb_turntaking,turntaking,48,user_final,i am familiar with waterfall and agile,,,,3158,,False,0,0,0,0,0,0,41,,,,
+1764859669359,Pdeff70bb,Pdeff70bb_turntaking,turntaking,48,llm_ready,,,,,,,False,0,0,0,0,0,0,,1529,,,
+1764859670009,Pdeff70bb,Pdeff70bb_turntaking,turntaking,49,robot_start,,"Great, both Waterfall and Agile are important models How do you measure project success?",2220,2220,,,False,0,0,0,0,0,0,,,650,1764859667789,1764859670009
+1764859675381,Pdeff70bb,Pdeff70bb_turntaking,turntaking,49,robot_end,,,,,,5372,False,0,0,0,0,0,0,,,,,
+1764859690936,Pdeff70bb,Pdeff70bb_turntaking,turntaking,50,user_final,if i if the project met all goals,,,,3526,,False,0,0,0,0,0,0,788,,,,
+1764859691403,Pdeff70bb,Pdeff70bb_turntaking,turntaking,50,llm_ready,,,,,,,False,0,0,0,0,0,0,,479,,,
+1764859691894,Pdeff70bb,Pdeff70bb_turntaking,turntaking,51,robot_start,,"If the project meets its objectives and deadlines, it's successful What are your career goals in project management?",1758,1758,,,False,0,0,0,0,0,0,,,491,1764859690136,1764859691894
+1764859698230,Pdeff70bb,Pdeff70bb_turntaking,turntaking,51,robot_end,,,,,,6336,False,0,0,0,0,0,0,,,,,
+1764859708620,Pdeff70bb,Pdeff70bb_turntaking,turntaking,52,user_final,actually,,,,,,False,0,0,0,0,0,0,18471,,,,
+1764859711220,Pdeff70bb,Pdeff70bb_turntaking,turntaking,52,llm_ready,,,,,,,False,0,0,0,0,0,0,,2613,,,
+1764859711762,Pdeff70bb,Pdeff70bb_turntaking,turntaking,53,robot_start,,"That's okay, thank you for your honesty. It was great to learn about your background and thoughts on project management. I appreciate your time today and wish you the best!",21625,21625,,,False,0,0,0,0,0,0,,,540,1764859690136,1764859711761
+1764859721527,Pdeff70bb,Pdeff70bb_turntaking,turntaking,53,robot_end,,,,,,9766,False,0,0,0,0,0,0,,,,,
+1764859725604,Pdeff70bb,Pdeff70bb_turntaking,turntaking,54,user_final,thank you for your time,,,,911,,False,0,0,0,0,0,0,535,,,,
+1764859728593,Pdeff70bb,Pdeff70bb_turntaking,turntaking,54,llm_ready,,,,,,,False,0,0,0,0,0,0,,3016,,,
+1764859729110,Pdeff70bb,Pdeff70bb_turntaking,turntaking,55,robot_start,,You're welcome! I appreciate your time today as well. Good luck with your job search!,4067,4067,,,False,0,0,0,0,0,0,,,516,1764859725042,1764859729109
+1764859734636,Pdeff70bb,Pdeff70bb_turntaking,turntaking,55,robot_end,,,,,,5527,False,0,0,0,0,0,0,,,,,

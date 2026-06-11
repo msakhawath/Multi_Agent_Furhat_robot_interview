@@ -1,0 +1,254 @@
+timestamp_ms,participant_id,session_id,run_mode,turn_id,event_type,user_text,bot_text,response_time_ms,fto_ms,user_turn_len_ms,robot_turn_len_ms,interrupt_flag,barge_in_stop,false_cutin_flag,barge_in_success_flag,overlap_prev_turn,backchannel_overlap_flag,fallback_flag,asr_final_latency_ms,llm_latency_ms,tts_latency_ms,user_stop_speech,robot_start_speech
+1762427369160,P40ada6b5,P40ada6b5_turntaking,turntaking,1,robot_start,,"Hi, I am Furhat, your interviewer for this position you applied. Are you ready to begin?",445,445,,,False,0,0,0,0,0,0,,,436,1762427368715,1762427369160
+1762427374646,P40ada6b5,P40ada6b5_turntaking,turntaking,1,robot_end,,,,,,5486,False,0,0,0,0,0,0,,,,,
+1762427377507,P40ada6b5,P40ada6b5_turntaking,turntaking,2,user_final,hi yes i'm ready to begin,,,,767,,False,0,0,0,0,0,0,,,,,
+1762427378589,P40ada6b5,P40ada6b5_turntaking,turntaking,2,llm_ready,,,,,,,False,0,0,0,0,0,0,,1096,,,
+1762427379021,P40ada6b5,P40ada6b5_turntaking,turntaking,3,robot_start,,"Great, let's get started. 
+
+Alright, can you tell me about your educational background?",1360,1360,,,False,0,0,0,0,0,0,,,431,1762427377660,1762427379020
+1762427384849,P40ada6b5,P40ada6b5_turntaking,turntaking,3,robot_end,,,,,,5829,False,0,0,0,0,0,0,,,,,
+1762427390674,P40ada6b5,P40ada6b5_turntaking,turntaking,3,llm_ready,,,,,,,False,0,0,0,0,0,0,,13181,,,
+1762427392223,P40ada6b5,P40ada6b5_turntaking,turntaking,3,llm_ready,,,,,,,False,0,0,0,0,0,0,,14730,,,
+1762427393349,P40ada6b5,P40ada6b5_turntaking,turntaking,4,user_final,yes sure i finished my bachelor in electronics from pune university in india,,,,4694,,False,0,0,0,0,0,0,,,,,
+1762427393519,P40ada6b5,P40ada6b5_turntaking,turntaking,4,llm_ready,,,,,,,False,0,0,0,0,0,0,,182,,,
+1762427397861,P40ada6b5,P40ada6b5_turntaking,turntaking,4,llm_ready,,,,,,,False,0,0,0,0,0,0,,4524,,,
+1762427398203,P40ada6b5,P40ada6b5_turntaking,turntaking,5,robot_start,,"Sounds good, thank you. 
+
+I see, what soft skills do you believe are important for project management?",4715,4715,,,False,0,0,0,0,0,0,,,340,1762427393486,1762427398201
+1762427405002,P40ada6b5,P40ada6b5_turntaking,turntaking,5,robot_end,,,,,,6801,False,0,0,0,0,0,0,,,,,
+1762427411018,P40ada6b5,P40ada6b5_turntaking,turntaking,6,user_final,communication,,,,,,False,0,0,0,0,0,0,17523,,,,
+1762427412357,P40ada6b5,P40ada6b5_turntaking,turntaking,6,llm_ready,,,,,,,False,0,0,0,0,0,0,,1348,,,
+1762427412851,P40ada6b5,P40ada6b5_turntaking,turntaking,7,robot_start,,"Okay, communication is important. 
+
+Interesting, can you describe a project you have worked on?",19365,19365,,,False,0,0,0,0,0,0,,,493,1762427393486,1762427412851
+1762427419034,P40ada6b5,P40ada6b5_turntaking,turntaking,7,robot_end,,,,,,6183,False,0,0,0,0,0,0,,,,,
+1762427424372,P40ada6b5,P40ada6b5_turntaking,turntaking,7,llm_ready,,,,,,,False,0,0,0,0,0,0,,13363,,,
+1762427425986,P40ada6b5,P40ada6b5_turntaking,turntaking,7,llm_ready,,,,,,,False,0,0,0,0,0,0,,14977,,,
+1762427428476,P40ada6b5,P40ada6b5_turntaking,turntaking,7,llm_ready,,,,,,,False,0,0,0,0,0,0,,17467,,,
+1762427430152,P40ada6b5,P40ada6b5_turntaking,turntaking,7,llm_ready,,,,,,,False,0,0,0,0,0,0,,19143,,,
+1762427430277,P40ada6b5,P40ada6b5_turntaking,turntaking,8,user_final,i have already worked on a project which was using sensor to control power usage,,,,7968,,False,0,0,0,0,0,0,,,,,
+1762427434189,P40ada6b5,P40ada6b5_turntaking,turntaking,8,llm_ready,,,,,,,False,0,0,0,0,0,0,,3928,,,
+1762427434609,P40ada6b5,P40ada6b5_turntaking,turntaking,9,robot_start,,"Thanks for sharing that. 
+
+Now, how do you handle change control in a project?",4186,4186,,,False,0,0,0,0,0,0,,,418,1762427430421,1762427434607
+1762427439997,P40ada6b5,P40ada6b5_turntaking,turntaking,9,robot_end,,,,,,5390,False,0,0,0,0,0,0,,,,,
+1762427452415,P40ada6b5,P40ada6b5_turntaking,turntaking,9,llm_ready,,,,,,,False,0,0,0,0,0,0,,22154,,,
+1762427455178,P40ada6b5,P40ada6b5_turntaking,turntaking,9,llm_ready,,,,,,,False,0,0,0,0,0,0,,24917,,,
+1762427456958,P40ada6b5,P40ada6b5_turntaking,turntaking,10,user_final,first i checked how it's affect host and time then i will talk to the team and manager before i decide to change make changes,,,,9395,,False,0,0,0,0,0,0,,,,,
+1762427458515,P40ada6b5,P40ada6b5_turntaking,turntaking,10,llm_ready,,,,,,,False,0,0,0,0,0,0,,1569,,,
+1762427459002,P40ada6b5,P40ada6b5_turntaking,turntaking,11,robot_start,,"I see, that sounds methodical.
+
+Next, how do you approach teamwork in a project setting?",1871,1871,,,False,0,0,0,0,0,0,,,486,1762427457130,1762427459001
+1762427465068,P40ada6b5,P40ada6b5_turntaking,turntaking,11,robot_end,,,,,,6067,False,0,0,0,0,0,0,,,,,
+1762427473348,P40ada6b5,P40ada6b5_turntaking,turntaking,11,llm_ready,,,,,,,False,0,0,0,0,0,0,,16402,,,
+1762427475740,P40ada6b5,P40ada6b5_turntaking,turntaking,11,llm_ready,,,,,,,False,0,0,0,0,0,0,,18794,,,
+1762427478703,P40ada6b5,P40ada6b5_turntaking,turntaking,11,llm_ready,,,,,,,False,0,0,0,0,0,0,,21757,,,
+1762427480280,P40ada6b5,P40ada6b5_turntaking,turntaking,11,llm_ready,,,,,,,False,0,0,0,0,0,0,,23334,,,
+1762427481833,P40ada6b5,P40ada6b5_turntaking,turntaking,12,user_final,in my internship what i have done we were poor people working on one pass i have these reports and testing we talk every day to solve a small problems,,,,12363,,False,0,0,0,0,0,0,4528,,,,
+1762427484468,P40ada6b5,P40ada6b5_turntaking,turntaking,12,llm_ready,,,,,,,False,0,0,0,0,0,0,,2649,,,
+1762427484897,P40ada6b5,P40ada6b5_turntaking,turntaking,13,robot_start,,"Okay, daily communication is key. 
+
+What methods do you use for effective communication with your team?",7606,7606,,,False,0,0,0,0,0,0,,,429,1762427477291,1762427484897
+1762427491679,P40ada6b5,P40ada6b5_turntaking,turntaking,13,robot_end,,,,,,6782,False,0,0,0,0,0,0,,,,,
+1762427499825,P40ada6b5,P40ada6b5_turntaking,turntaking,13,llm_ready,,,,,,,False,0,0,0,0,0,0,,18006,,,
+1762427502144,P40ada6b5,P40ada6b5_turntaking,turntaking,13,llm_ready,,,,,,,False,0,0,0,0,0,0,,20325,,,
+1762427506901,P40ada6b5,P40ada6b5_turntaking,turntaking,14,user_final,we meet each other every day also and talked about the progress issues problems and solve and find a solution this kind of thing,,,,8969,,False,0,0,0,0,0,0,590,,,,
+1762427507436,P40ada6b5,P40ada6b5_turntaking,turntaking,14,llm_ready,,,,,,,False,0,0,0,0,0,0,,546,,,
+1762427507815,P40ada6b5,P40ada6b5_turntaking,turntaking,15,robot_start,,"Sounds good, regular meetings are effective. 
+
+Can you explain the project lifecycle stages?",1514,1514,,,False,0,0,0,0,0,0,,,377,1762427506300,1762427507814
+1762427514295,P40ada6b5,P40ada6b5_turntaking,turntaking,15,robot_end,,,,,,6481,False,0,0,0,0,0,0,,,,,
+1762427520215,P40ada6b5,P40ada6b5_turntaking,turntaking,15,llm_ready,,,,,,,False,0,0,0,0,0,0,,13325,,,
+1762427523008,P40ada6b5,P40ada6b5_turntaking,turntaking,15,llm_ready,,,,,,,False,0,0,0,0,0,0,,16118,,,
+1762427523097,P40ada6b5,P40ada6b5_turntaking,turntaking,16,user_final,it consists of planning executing and delivering,,,,5115,,False,0,0,0,0,0,0,330,,,,
+1762427524447,P40ada6b5,P40ada6b5_turntaking,turntaking,16,llm_ready,,,,,,,False,0,0,0,0,0,0,,1362,,,
+1762427524845,P40ada6b5,P40ada6b5_turntaking,turntaking,17,robot_start,,"Interesting, those are key stages. 
+
+How do you manage the project triangle of scope, time, and cost?",2089,2089,,,False,0,0,0,0,0,0,,,395,1762427522755,1762427524844
+1762427532030,P40ada6b5,P40ada6b5_turntaking,turntaking,17,robot_end,,,,,,7186,False,0,0,0,0,0,0,,,,,
+1762427537388,P40ada6b5,P40ada6b5_turntaking,turntaking,18,user_final,could you please repeat again,,,,694,,False,0,0,0,0,0,0,-20,,,,
+1762427538978,P40ada6b5,P40ada6b5_turntaking,turntaking,18,llm_ready,,,,,,,False,0,0,0,0,0,0,,1610,,,
+1762427539411,P40ada6b5,P40ada6b5_turntaking,turntaking,19,robot_start,,"Sure, the project triangle consists of managing scope, time, and cost effectively. 
+
+Shall we continue? 
+
+What milestones have you set in past projects?",2023,2023,,,False,0,0,0,0,0,0,,,433,1762427537388,1762427539411
+1762427550408,P40ada6b5,P40ada6b5_turntaking,turntaking,19,robot_end,,,,,,10997,False,0,0,0,0,0,0,,,,,
+1762427557826,P40ada6b5,P40ada6b5_turntaking,turntaking,20,user_final,could you please clarify your question,,,,1316,,False,0,0,0,0,0,0,,,,,
+1762427559197,P40ada6b5,P40ada6b5_turntaking,turntaking,20,llm_ready,,,,,,,False,0,0,0,0,0,0,,1394,,,
+1762427560026,P40ada6b5,P40ada6b5_turntaking,turntaking,21,robot_start,,"Milestones are key points in a project timeline that indicate progress. 
+
+Shall we continue? 
+
+How do you typically handle change control in a project?",1996,1996,,,False,0,0,0,0,0,0,,,828,1762427558029,1762427560025
+1762427567691,P40ada6b5,P40ada6b5_turntaking,turntaking,21,backchannel_overlap,,,,,,,False,0,0,0,0,1,0,,,,,
+1762427570090,P40ada6b5,P40ada6b5_turntaking,turntaking,21,robot_end,,,,,,10065,False,0,0,0,0,0,0,,,,,
+1762427579452,P40ada6b5,P40ada6b5_turntaking,turntaking,21,llm_ready,,,,,,,False,0,0,0,0,0,0,,21649,,,
+1762427580124,P40ada6b5,P40ada6b5_turntaking,turntaking,22,user_final,i have already answered to this question please go to next question next topic,,,,3933,,False,0,0,0,0,0,0,3114,,,,
+1762427583740,P40ada6b5,P40ada6b5_turntaking,turntaking,22,llm_ready,,,,,,,False,0,0,0,0,0,0,,3638,,,
+1762427584512,P40ada6b5,P40ada6b5_turntaking,turntaking,23,robot_start,,"I see, let’s move on. 
+
+How do you approach teamwork in project management?",7523,7523,,,False,0,0,0,0,0,0,,,771,1762427576988,1762427584511
+1762427589884,P40ada6b5,P40ada6b5_turntaking,turntaking,23,robot_end,,,,,,5373,False,0,0,0,0,0,0,,,,,
+1762427598644,P40ada6b5,P40ada6b5_turntaking,turntaking,24,user_final,in working is really essential and crucial in project management,,,,1899,,False,0,0,0,0,0,0,1335,,,,
+1762427599968,P40ada6b5,P40ada6b5_turntaking,turntaking,24,llm_ready,,,,,,,False,0,0,0,0,0,0,,1344,,,
+1762427600380,P40ada6b5,P40ada6b5_turntaking,turntaking,25,robot_start,,"Okay, teamwork is essential. 
+
+How do you ensure effective communication with your team?",3091,3091,,,False,0,0,0,0,0,0,,,412,1762427597289,1762427600380
+1762427606165,P40ada6b5,P40ada6b5_turntaking,turntaking,25,robot_end,,,,,,5785,False,0,0,0,0,0,0,,,,,
+1762427612258,P40ada6b5,P40ada6b5_turntaking,turntaking,26,user_final,change the topic,,,,716,,False,0,0,0,0,0,0,227,,,,
+1762427612984,P40ada6b5,P40ada6b5_turntaking,turntaking,27,user_final,please,,,,,,False,0,0,0,0,0,0,957,,,,
+1762427614299,P40ada6b5,P40ada6b5_turntaking,turntaking,27,llm_ready,,,,,,,False,0,0,0,0,0,0,,1331,,,
+1762427615249,P40ada6b5,P40ada6b5_turntaking,turntaking,28,robot_start,,"Sure, let’s switch topics. 
+
+What do you understand about the project lifecycle?",3238,3238,,,False,0,0,0,0,0,0,,,950,1762427612011,1762427615249
+1762427621147,P40ada6b5,P40ada6b5_turntaking,turntaking,28,robot_end,,,,,,5898,False,0,0,0,0,0,0,,,,,
+1762427625121,P40ada6b5,P40ada6b5_turntaking,turntaking,29,user_final,paint the topic,,,,320,,False,0,0,0,0,0,0,,,,,
+1762427626865,P40ada6b5,P40ada6b5_turntaking,turntaking,29,llm_ready,,,,,,,False,0,0,0,0,0,0,,1765,,,
+1762427627283,P40ada6b5,P40ada6b5_turntaking,turntaking,30,robot_start,,"Alright, let’s move on. 
+
+Can you explain the project triangle and its components?",1979,1979,,,False,0,0,0,0,0,0,,,417,1762427625303,1762427627282
+1762427633273,P40ada6b5,P40ada6b5_turntaking,turntaking,30,robot_end,,,,,,5991,False,0,0,0,0,0,0,,,,,
+1762427635926,P40ada6b5,P40ada6b5_turntaking,turntaking,31,user_final,next topic,,,,169,,False,0,0,0,0,0,0,,,,,
+1762427636981,P40ada6b5,P40ada6b5_turntaking,turntaking,32,user_final,next topic,,,,154,,False,0,0,0,0,0,0,,,,,
+1762427637444,P40ada6b5,P40ada6b5_turntaking,turntaking,32,llm_ready,,,,,,,False,0,0,0,0,0,0,,479,,,
+1762427637871,P40ada6b5,P40ada6b5_turntaking,turntaking,33,robot_start,,"Sounds good. 
+
+How do you approach setting milestones in a project?",857,857,,,False,0,0,0,0,0,0,,,426,1762427637013,1762427637870
+1762427642513,P40ada6b5,P40ada6b5_turntaking,turntaking,33,robot_end,,,,,,4643,False,0,0,0,0,0,0,,,,,
+1762427647977,P40ada6b5,P40ada6b5_turntaking,turntaking,33,llm_ready,,,,,,,False,0,0,0,0,0,0,,11012,,,
+1762427652228,P40ada6b5,P40ada6b5_turntaking,turntaking,33,llm_ready,,,,,,,False,0,0,0,0,0,0,,15263,,,
+1762427654689,P40ada6b5,P40ada6b5_turntaking,turntaking,33,llm_ready,,,,,,,False,0,0,0,0,0,0,,17724,,,
+1762427656843,P40ada6b5,P40ada6b5_turntaking,turntaking,34,user_final,violence homes are minor stones are tech progresses every time and using or checking progresses,,,,10644,,False,0,0,0,0,0,0,660,,,,
+1762427657818,P40ada6b5,P40ada6b5_turntaking,turntaking,34,llm_ready,,,,,,,False,0,0,0,0,0,0,,993,,,
+1762427658345,P40ada6b5,P40ada6b5_turntaking,turntaking,35,robot_start,,"I see, let’s move to another topic. 
+
+How do you typically handle communication with stakeholders?",2179,2179,,,False,0,0,0,0,0,0,,,526,1762427656165,1762427658344
+1762427664828,P40ada6b5,P40ada6b5_turntaking,turntaking,35,robot_end,,,,,,6484,False,0,0,0,0,0,0,,,,,
+1762427669693,P40ada6b5,P40ada6b5_turntaking,turntaking,36,user_final,email,,,,,,False,0,0,0,0,0,0,13514,,,,
+1762427671267,P40ada6b5,P40ada6b5_turntaking,turntaking,36,llm_ready,,,,,,,False,0,0,0,0,0,0,,1588,,,
+1762427672008,P40ada6b5,P40ada6b5_turntaking,turntaking,37,robot_start,,"Interesting, let's continue. 
+
+What is your understanding of the project lifecycle?",15843,15843,,,False,0,0,0,0,0,0,,,741,1762427656165,1762427672008
+1762427677565,P40ada6b5,P40ada6b5_turntaking,turntaking,37,robot_end,,,,,,5557,False,0,0,0,0,0,0,,,,,
+1762427681896,P40ada6b5,P40ada6b5_turntaking,turntaking,38,user_final,change the topic,,,,492,,False,0,0,0,0,0,0,,,,,
+1762427683227,P40ada6b5,P40ada6b5_turntaking,turntaking,38,llm_ready,,,,,,,False,0,0,0,0,0,0,,1349,,,
+1762427683605,P40ada6b5,P40ada6b5_turntaking,turntaking,39,robot_start,,"Okay, let's switch topics. 
+
+Can you explain the project triangle and its components?",1549,1549,,,False,0,0,0,0,0,0,,,378,1762427682056,1762427683605
+1762427689945,P40ada6b5,P40ada6b5_turntaking,turntaking,39,robot_end,,,,,,6340,False,0,0,0,0,0,0,,,,,
+1762427693177,P40ada6b5,P40ada6b5_turntaking,turntaking,40,user_final,change the topic,,,,259,,False,0,0,0,0,0,0,,,,,
+1762427694871,P40ada6b5,P40ada6b5_turntaking,turntaking,40,llm_ready,,,,,,,False,0,0,0,0,0,0,,1712,,,
+1762427695335,P40ada6b5,P40ada6b5_turntaking,turntaking,41,robot_start,,"Sure, let’s move on. 
+
+What soft skills do you think are important for project management?",2096,2096,,,False,0,0,0,0,0,0,,,464,1762427693239,1762427695335
+1762427701402,P40ada6b5,P40ada6b5_turntaking,turntaking,41,robot_end,,,,,,6067,False,0,0,0,0,0,0,,,,,
+1762427715195,P40ada6b5,P40ada6b5_turntaking,turntaking,41,llm_ready,,,,,,,False,0,0,0,0,0,0,,22036,,,
+1762427716628,P40ada6b5,P40ada6b5_turntaking,turntaking,42,user_final,communication stress handling controlling this kind of things,,,,3691,,False,0,0,0,0,0,0,,,,,
+1762427718913,P40ada6b5,P40ada6b5_turntaking,turntaking,42,llm_ready,,,,,,,False,0,0,0,0,0,0,,2302,,,
+1762427719406,P40ada6b5,P40ada6b5_turntaking,turntaking,43,robot_start,,"Thanks for sharing, let's continue. 
+
+Can you describe a project you've worked on?",2623,2623,,,False,0,0,0,0,0,0,,,493,1762427716783,1762427719406
+1762427724641,P40ada6b5,P40ada6b5_turntaking,turntaking,43,robot_end,,,,,,5235,False,0,0,0,0,0,0,,,,,
+1762427734146,P40ada6b5,P40ada6b5_turntaking,turntaking,43,llm_ready,,,,,,,False,0,0,0,0,0,0,,17535,,,
+1762427736207,P40ada6b5,P40ada6b5_turntaking,turntaking,44,user_final,yes i have already said that i have already answered this question go to the next question,,,,5218,,False,0,0,0,0,0,0,,,,,
+1762427736508,P40ada6b5,P40ada6b5_turntaking,turntaking,44,llm_ready,,,,,,,False,0,0,0,0,0,0,,325,,,
+1762427740080,P40ada6b5,P40ada6b5_turntaking,turntaking,44,llm_ready,,,,,,,False,0,0,0,0,0,0,,3897,,,
+1762427740568,P40ada6b5,P40ada6b5_turntaking,turntaking,45,robot_start,,"I understand. 
+
+How do you approach change control in a project?",4182,4182,,,False,0,0,0,0,0,0,,,487,1762427736385,1762427740567
+1762427745322,P40ada6b5,P40ada6b5_turntaking,turntaking,45,robot_end,,,,,,4755,False,0,0,0,0,0,0,,,,,
+1762427751035,P40ada6b5,P40ada6b5_turntaking,turntaking,46,user_final,i don't know,,,,327,,False,0,0,0,0,0,0,-16,,,,
+1762427752374,P40ada6b5,P40ada6b5_turntaking,turntaking,46,llm_ready,,,,,,,False,0,0,0,0,0,0,,1355,,,
+1762427752739,P40ada6b5,P40ada6b5_turntaking,turntaking,47,robot_start,,"No problem. 
+
+How do you typically work in a team setting?",1703,1703,,,False,0,0,0,0,0,0,,,362,1762427751035,1762427752738
+1762427756682,P40ada6b5,P40ada6b5_turntaking,turntaking,47,robot_end,,,,,,3944,False,0,0,0,0,0,0,,,,,
+1762427764396,P40ada6b5,P40ada6b5_turntaking,turntaking,48,user_final,next question,,,,228,,False,0,0,0,0,0,0,45,,,,
+1762427765787,P40ada6b5,P40ada6b5_turntaking,turntaking,48,llm_ready,,,,,,,False,0,0,0,0,0,0,,1404,,,
+1762427766439,P40ada6b5,P40ada6b5_turntaking,turntaking,49,robot_start,,"Sure. 
+
+What methods do you use for effective communication in projects?",2101,2101,,,False,0,0,0,0,0,0,,,652,1762427764338,1762427766439
+1762427771544,P40ada6b5,P40ada6b5_turntaking,turntaking,49,robot_end,,,,,,5105,False,0,0,0,0,0,0,,,,,
+1762427780707,P40ada6b5,P40ada6b5_turntaking,turntaking,50,user_final,next question,,,,358,,False,0,0,0,0,0,0,168,,,,
+1762427782033,P40ada6b5,P40ada6b5_turntaking,turntaking,50,llm_ready,,,,,,,False,0,0,0,0,0,0,,1341,,,
+1762427782454,P40ada6b5,P40ada6b5_turntaking,turntaking,51,robot_start,,"Okay. 
+
+Can you explain the project lifecycle stages?",1929,1929,,,False,0,0,0,0,0,0,,,420,1762427780524,1762427782453
+1762427786749,P40ada6b5,P40ada6b5_turntaking,turntaking,51,robot_end,,,,,,4296,False,0,0,0,0,0,0,,,,,
+1762427794220,P40ada6b5,P40ada6b5_turntaking,turntaking,52,user_final,next question,,,,410,,False,0,0,0,0,0,0,-15,,,,
+1762427795671,P40ada6b5,P40ada6b5_turntaking,turntaking,52,llm_ready,,,,,,,False,0,0,0,0,0,0,,1467,,,
+1762427796097,P40ada6b5,P40ada6b5_turntaking,turntaking,53,robot_start,,"Sounds good. 
+
+What do you know about the project triangle?",1878,1878,,,False,0,0,0,0,0,0,,,426,1762427794219,1762427796097
+1762427800284,P40ada6b5,P40ada6b5_turntaking,turntaking,53,robot_end,,,,,,4187,False,0,0,0,0,0,0,,,,,
+1762427805932,P40ada6b5,P40ada6b5_turntaking,turntaking,53,llm_ready,,,,,,,False,0,0,0,0,0,0,,11728,,,
+1762427807247,P40ada6b5,P40ada6b5_turntaking,turntaking,53,llm_ready,,,,,,,False,0,0,0,0,0,0,,13043,,,
+1762427807787,P40ada6b5,P40ada6b5_turntaking,turntaking,54,user_final,this consists of cost time and next question,,,,4103,,False,0,0,0,0,0,0,,,,,
+1762427808992,P40ada6b5,P40ada6b5_turntaking,turntaking,54,llm_ready,,,,,,,False,0,0,0,0,0,0,,1223,,,
+1762427809413,P40ada6b5,P40ada6b5_turntaking,turntaking,55,robot_start,,"Yes, it includes scope as well. 
+
+Shall we continue? 
+
+What milestones do you think are important in a project?",1462,1462,,,False,0,0,0,0,0,0,,,420,1762427807950,1762427809412
+1762427817407,P40ada6b5,P40ada6b5_turntaking,turntaking,55,robot_end,,,,,,7995,False,0,0,0,0,0,0,,,,,
+1762427824928,P40ada6b5,P40ada6b5_turntaking,turntaking,56,user_final,implementing an delivering,,,,649,,False,0,0,0,0,0,0,297,,,,
+1762427826020,P40ada6b5,P40ada6b5_turntaking,turntaking,56,llm_ready,,,,,,,False,0,0,0,0,0,0,,1109,,,
+1762427826356,P40ada6b5,P40ada6b5_turntaking,turntaking,57,robot_start,,"Alright. 
+
+How do you approach stakeholder management?",1742,1742,,,False,0,0,0,0,0,0,,,336,1762427824614,1762427826356
+1762427830182,P40ada6b5,P40ada6b5_turntaking,turntaking,57,robot_end,,,,,,3826,False,0,0,0,0,0,0,,,,,
+1762427845677,P40ada6b5,P40ada6b5_turntaking,turntaking,58,user_final,next question,,,,371,,False,0,0,0,0,0,0,168,,,,
+1762427847261,P40ada6b5,P40ada6b5_turntaking,turntaking,58,llm_ready,,,,,,,False,0,0,0,0,0,0,,1600,,,
+1762427847794,P40ada6b5,P40ada6b5_turntaking,turntaking,59,robot_start,,"I see. 
+
+Can you describe your experience with scheduling projects?",2300,2300,,,False,0,0,0,0,0,0,,,532,1762427845493,1762427847793
+1762427852665,P40ada6b5,P40ada6b5_turntaking,turntaking,59,robot_end,,,,,,4872,False,0,0,0,0,0,0,,,,,
+1762427860773,P40ada6b5,P40ada6b5_turntaking,turntaking,60,user_final,next question,,,,252,,False,0,0,0,0,0,0,,,,,
+1762427862032,P40ada6b5,P40ada6b5_turntaking,turntaking,60,llm_ready,,,,,,,False,0,0,0,0,0,0,,1278,,,
+1762427862395,P40ada6b5,P40ada6b5_turntaking,turntaking,61,robot_start,,"Okay. 
+
+What methods do you use for project estimation?",1500,1500,,,False,0,0,0,0,0,0,,,363,1762427860895,1762427862395
+1762427866551,P40ada6b5,P40ada6b5_turntaking,turntaking,61,robot_end,,,,,,4156,False,0,0,0,0,0,0,,,,,
+1762427881506,P40ada6b5,P40ada6b5_turntaking,turntaking,62,user_final,next question,,,,190,,False,0,0,0,0,0,0,,,,,
+1762427882922,P40ada6b5,P40ada6b5_turntaking,turntaking,62,llm_ready,,,,,,,False,0,0,0,0,0,0,,1433,,,
+1762427883235,P40ada6b5,P40ada6b5_turntaking,turntaking,63,robot_start,,"Interesting. 
+
+How do you identify and manage risks in a project?",1603,1603,,,False,0,0,0,0,0,0,,,313,1762427881632,1762427883235
+1762427887924,P40ada6b5,P40ada6b5_turntaking,turntaking,63,robot_end,,,,,,4689,False,0,0,0,0,0,0,,,,,
+1762427897472,P40ada6b5,P40ada6b5_turntaking,turntaking,64,user_final,i don't know,,,,356,,False,0,0,0,0,0,0,,,,,
+1762427899028,P40ada6b5,P40ada6b5_turntaking,turntaking,64,llm_ready,,,,,,,False,0,0,0,0,0,0,,1570,,,
+1762427899401,P40ada6b5,P40ada6b5_turntaking,turntaking,65,robot_start,,"Thanks for sharing. 
+
+What do you think is important for maintaining quality in projects?",1786,1786,,,False,0,0,0,0,0,0,,,372,1762427897614,1762427899400
+1762427905029,P40ada6b5,P40ada6b5_turntaking,turntaking,65,robot_end,,,,,,5629,False,0,0,0,0,0,0,,,,,
+1762427910280,P40ada6b5,P40ada6b5_turntaking,turntaking,66,user_final,i don't know,,,,294,,False,0,0,0,0,0,0,,,,,
+1762427911769,P40ada6b5,P40ada6b5_turntaking,turntaking,66,llm_ready,,,,,,,False,0,0,0,0,0,0,,1502,,,
+1762427912143,P40ada6b5,P40ada6b5_turntaking,turntaking,67,robot_start,,"Alright. 
+
+Can you explain what you understand about the project lifecycle?",1704,1704,,,False,0,0,0,0,0,0,,,374,1762427910439,1762427912143
+1762427917092,P40ada6b5,P40ada6b5_turntaking,turntaking,67,robot_end,,,,,,4949,False,0,0,0,0,0,0,,,,,
+1762427922428,P40ada6b5,P40ada6b5_turntaking,turntaking,68,user_final,i don't know,,,,165,,False,0,0,0,0,0,0,,,,,
+1762427923852,P40ada6b5,P40ada6b5_turntaking,turntaking,68,llm_ready,,,,,,,False,0,0,0,0,0,0,,1439,,,
+1762427924222,P40ada6b5,P40ada6b5_turntaking,turntaking,69,robot_start,,"I see.
+
+What soft skills do you believe are essential for a project manager?",1637,1637,,,False,0,0,0,0,0,0,,,369,1762427922584,1762427924221
+1762427929196,P40ada6b5,P40ada6b5_turntaking,turntaking,69,robot_end,,,,,,4975,False,0,0,0,0,0,0,,,,,
+1762427942160,P40ada6b5,P40ada6b5_turntaking,turntaking,70,user_final,i don't know,,,,421,,False,0,0,0,0,0,0,,,,,
+1762427943268,P40ada6b5,P40ada6b5_turntaking,turntaking,70,llm_ready,,,,,,,False,0,0,0,0,0,0,,1122,,,
+1762427943728,P40ada6b5,P40ada6b5_turntaking,turntaking,71,robot_start,,"Okay. 
+
+Can you describe a project you've worked on, even in school?",1534,1534,,,False,0,0,0,0,0,0,,,460,1762427942194,1762427943728
+1762427948528,P40ada6b5,P40ada6b5_turntaking,turntaking,71,robot_end,,,,,,4800,False,0,0,0,0,0,0,,,,,
+1762427953109,P40ada6b5,P40ada6b5_turntaking,turntaking,72,user_final,nobody does,,,,130,,False,0,0,0,0,0,0,,,,,
+1762427954560,P40ada6b5,P40ada6b5_turntaking,turntaking,72,llm_ready,,,,,,,False,0,0,0,0,0,0,,1463,,,
+1762427955077,P40ada6b5,P40ada6b5_turntaking,turntaking,73,user_final,any project in a school,,,,1130,,False,0,0,0,0,0,0,266,,,,
+1762427956224,P40ada6b5,P40ada6b5_turntaking,turntaking,73,llm_ready,,,,,,,False,0,0,0,0,0,0,,1164,,,
+1762427959253,P40ada6b5,P40ada6b5_turntaking,turntaking,73,llm_ready,,,,,,,False,0,0,0,0,0,0,,4193,,,
+1762427959345,P40ada6b5,P40ada6b5_turntaking,turntaking,74,user_final,and nobody remembered that things,,,,3089,,False,0,0,0,0,0,0,477,,,,
+1762427962715,P40ada6b5,P40ada6b5_turntaking,turntaking,74,llm_ready,,,,,,,False,0,0,0,0,0,0,,3386,,,
+1762427963205,P40ada6b5,P40ada6b5_turntaking,turntaking,75,robot_start,,"Interesting. 
+
+How do you approach teamwork in a group setting?",4351,4351,,,False,0,0,0,0,0,0,,,488,1762427958852,1762427963203
+1762427967264,P40ada6b5,P40ada6b5_turntaking,turntaking,75,robot_end,,,,,,4061,False,0,0,0,0,0,0,,,,,
+1762427969229,P40ada6b5,P40ada6b5_turntaking,turntaking,76,robot_start,,Thank you for your time. This concludes our interview.,10376,10376,,,False,0,0,0,0,0,0,,,478,1762427958852,1762427969228

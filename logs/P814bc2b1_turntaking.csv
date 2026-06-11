@@ -1,0 +1,29 @@
+timestamp_ms,participant_id,session_id,run_mode,turn_id,event_type,user_text,bot_text,response_time_ms,fto_ms,user_turn_len_ms,robot_turn_len_ms,interrupt_flag,barge_in_stop,false_cutin_flag,barge_in_success_flag,overlap_prev_turn,backchannel_overlap_flag,fallback_flag,asr_final_latency_ms,llm_latency_ms,tts_latency_ms,user_stop_speech,robot_start_speech
+1765797775533,P814bc2b1,P814bc2b1_turntaking,turntaking,1,robot_start,,"Hi, I am Furhat, your interviewer for this position you applied. Are you ready to begin?",519,519,,,False,0,0,0,0,0,0,,,506,1765797775014,1765797775533
+1765797780699,P814bc2b1,P814bc2b1_turntaking,turntaking,1,robot_end,,,,,,5166,False,0,0,0,0,0,0,,,,,
+1765797786374,P814bc2b1,P814bc2b1_turntaking,turntaking,2,user_final,hi yes i'm ready to begin,,,,2033,,False,0,0,0,0,0,0,,,,,
+1765797787879,P814bc2b1,P814bc2b1_turntaking,turntaking,2,llm_ready,,,,,,,False,0,0,0,0,0,0,,1585,,,
+1765797788462,P814bc2b1,P814bc2b1_turntaking,turntaking,3,robot_start,,"Alright, Can you tell me about your education?",1588,1588,,,False,0,0,0,0,0,0,,,581,1765797786872,1765797788460
+1765797790206,P814bc2b1,P814bc2b1_turntaking,turntaking,3,backchannel_overlap,,,,,,,False,0,0,0,0,1,0,,,,,
+1765797791393,P814bc2b1,P814bc2b1_turntaking,turntaking,3,robot_end,,,,,,2933,False,0,0,0,0,0,0,,,,,
+1765797798159,P814bc2b1,P814bc2b1_turntaking,turntaking,4,user_final,yes bachelor in computer science and mastering data science,,,,4063,,False,0,0,0,0,0,0,382,,,,
+1765797800015,P814bc2b1,P814bc2b1_turntaking,turntaking,4,llm_ready,,,,,,,False,0,0,0,0,0,0,,1900,,,
+1765797800456,P814bc2b1,P814bc2b1_turntaking,turntaking,5,robot_start,,"Sounds good, What related work experience do you have?",2721,2721,,,False,0,0,0,0,0,0,,,439,1765797797733,1765797800454
+1765797801999,P814bc2b1,P814bc2b1_turntaking,turntaking,5,backchannel_overlap,,,,,,,False,0,0,0,0,1,0,,,,,
+1765797804174,P814bc2b1,P814bc2b1_turntaking,turntaking,5,robot_end,,,,,,3720,False,0,0,0,0,0,0,,,,,
+1765797811067,P814bc2b1,P814bc2b1_turntaking,turntaking,6,user_final,actually work as a data engineer for a company,,,,3997,,False,0,0,0,0,0,0,745,,,,
+1765797812934,P814bc2b1,P814bc2b1_turntaking,turntaking,6,llm_ready,,,,,,,False,0,0,0,0,0,0,,1944,,,
+1765797813616,P814bc2b1,P814bc2b1_turntaking,turntaking,7,robot_start,,"Okay, What specific hard skills do you possess?",3370,3370,,,False,0,0,0,0,0,0,,,681,1765797810245,1765797813615
+1765797816739,P814bc2b1,P814bc2b1_turntaking,turntaking,7,robot_end,,,,,,3124,False,0,0,0,0,0,0,,,,,
+1765797821476,P814bc2b1,P814bc2b1_turntaking,turntaking,8,user_final,harder schools about what,,,,2016,,False,0,0,0,0,0,0,1277,,,,
+1765797822627,P814bc2b1,P814bc2b1_turntaking,turntaking,8,llm_ready,,,,,,,False,0,0,0,0,0,0,,1200,,,
+1765797825084,P814bc2b1,P814bc2b1_turntaking,turntaking,9,user_final,are the skills about what,,,,1743,,False,0,0,0,0,0,0,709,,,,
+1765797826363,P814bc2b1,P814bc2b1_turntaking,turntaking,9,llm_ready,,,,,,,False,0,0,0,0,0,0,,1400,,,
+1765797830128,P814bc2b1,P814bc2b1_turntaking,turntaking,10,user_final,and i say hard skills about what,,,,2377,,False,0,0,0,0,0,0,646,,,,
+1765797831935,P814bc2b1,P814bc2b1_turntaking,turntaking,10,llm_ready,,,,,,,False,0,0,0,0,0,0,,1870,,,
+1765797832600,P814bc2b1,P814bc2b1_turntaking,turntaking,11,robot_start,,Could you clarify your specific hard skills? I'm interested in your project management abilities.,3180,3180,,,False,0,0,0,0,0,0,,,664,1765797829419,1765797832599
+1765797838828,P814bc2b1,P814bc2b1_turntaking,turntaking,11,robot_end,,,,,,6229,False,0,0,0,0,0,0,,,,,
+1765797846403,P814bc2b1,P814bc2b1_turntaking,turntaking,12,user_final,okay i have familiar with different kind of project management models,,,,4014,,False,0,0,0,0,0,0,,,,,
+1765797848002,P814bc2b1,P814bc2b1_turntaking,turntaking,12,llm_ready,,,,,,,False,0,0,0,0,0,0,,1627,,,
+1765797848692,P814bc2b1,P814bc2b1_turntaking,turntaking,13,robot_start,,"Thanks for sharing, What internships or experiences have you had?",1940,1940,,,False,0,0,0,0,0,0,,,687,1765797846749,1765797848689
+1765797852286,P814bc2b1,P814bc2b1_turntaking,turntaking,13,robot_end,,,,,,3597,False,0,0,0,0,0,0,,,,,

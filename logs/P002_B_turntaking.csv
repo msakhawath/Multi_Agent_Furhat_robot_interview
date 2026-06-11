@@ -1,0 +1,309 @@
+timestamp_ms,participant_id,session_id,run_mode,turn_id,event_type,user_text,bot_text,response_time_ms,fto_ms,user_turn_len_ms,robot_turn_len_ms,interrupt_flag,barge_in_stop,false_cutin_flag,barge_in_success_flag,overlap_prev_turn,backchannel_overlap_flag,fallback_flag,asr_final_latency_ms,llm_latency_ms,tts_latency_ms
+1761838665411,P68db0a43,P68db0a43_turntaking,turntaking,1,robot_start,,"Hi, I am Furhat, your interviewer for this position you applied. Are you ready to begin?",639,639,,,False,0,0,0,0,0,0,,,598
+1761838671355,P68db0a43,P68db0a43_turntaking,turntaking,1,robot_end,,,,,,5947,False,0,0,0,0,0,0,,,
+1761838674921,P68db0a43,P68db0a43_turntaking,turntaking,2,user_final,i'm ready to get,,,,874,,False,0,0,0,0,0,0,1153,,
+1761838675802,P68db0a43,P68db0a43_turntaking,turntaking,2,llm_ready,,,,,,,False,0,0,0,0,0,0,,1265,
+1761838677111,P68db0a43,P68db0a43_turntaking,turntaking,3,robot_start,,"Alright, let's get started. 
+
+What is your educational background related to project management?",3352,3352,,,False,0,0,0,0,0,0,,,1307
+1761838684453,P68db0a43,P68db0a43_turntaking,turntaking,3,robot_end,,,,,,7344,False,0,0,0,0,0,0,,,
+1761838691870,P68db0a43,P68db0a43_turntaking,turntaking,4,user_final,stop playing an earring,,,,960,,False,0,0,0,0,0,0,1196,,
+1761838693255,P68db0a43,P68db0a43_turntaking,turntaking,4,llm_ready,,,,,,,False,0,0,0,0,0,0,,1374,
+1761838693735,P68db0a43,P68db0a43_turntaking,turntaking,5,robot_start,,"I’m here to conduct the interview. 
+
+What projects have you worked on during your studies?",3073,3073,,,False,0,0,0,0,0,0,,,478
+1761838699852,P68db0a43,P68db0a43_turntaking,turntaking,5,robot_end,,,,,,6119,False,0,0,0,0,0,0,,,
+1761838706013,P68db0a43,P68db0a43_turntaking,turntaking,6,user_final,i have done a recommendation,,,,2012,,False,0,0,0,0,0,0,575,,
+1761838706318,P68db0a43,P68db0a43_turntaking,turntaking,7,user_final,project,,,,,,False,0,0,0,0,0,0,877,,
+1761838708235,P68db0a43,P68db0a43_turntaking,turntaking,7,llm_ready,,,,,,,False,0,0,0,0,0,0,,1917,
+1761838708764,P68db0a43,P68db0a43_turntaking,turntaking,8,robot_start,,"Okay, can you describe what your role was in that project?",3336,3336,,,False,0,0,0,0,0,0,,,528
+1761838712903,P68db0a43,P68db0a43_turntaking,turntaking,8,robot_end,,,,,,4140,False,0,0,0,0,0,0,,,
+1761838715783,P68db0a43,P68db0a43_turntaking,turntaking,9,user_final,i will program,,,,700,,False,0,0,0,0,0,0,1116,,
+1761838717231,P68db0a43,P68db0a43_turntaking,turntaking,9,llm_ready,,,,,,,False,0,0,0,0,0,0,,1439,
+1761838719177,P68db0a43,P68db0a43_turntaking,turntaking,10,robot_start,,"I see, programming is a valuable skill. 
+
+How do you typically approach teamwork in a project setting?",4522,4522,,,False,0,0,0,0,0,0,,,1946
+1761838726845,P68db0a43,P68db0a43_turntaking,turntaking,10,robot_end,,,,,,7668,False,0,0,0,0,0,0,,,
+1761838736795,P68db0a43,P68db0a43_turntaking,turntaking,11,user_final,i don't have any information about that,,,,1289,,False,0,0,0,0,0,0,511,,
+1761838737732,P68db0a43,P68db0a43_turntaking,turntaking,11,llm_ready,,,,,,,False,0,0,0,0,0,0,,1244,
+1761838738222,P68db0a43,P68db0a43_turntaking,turntaking,12,robot_start,,"No problem. 
+
+Can you explain how you would communicate project updates to your team?",1950,1950,,,False,0,0,0,0,0,0,,,490
+1761838744523,P68db0a43,P68db0a43_turntaking,turntaking,12,robot_end,,,,,,6301,False,0,0,0,0,0,0,,,
+1761838749709,P68db0a43,P68db0a43_turntaking,turntaking,12,llm_ready,,,,,,,False,0,0,0,0,0,0,,1314,
+1761838750985,P68db0a43,P68db0a43_turntaking,turntaking,13,user_final,by the meeting every day every week meeting,,,,3096,,False,0,0,0,0,0,0,1349,,
+1761838751935,P68db0a43,P68db0a43_turntaking,turntaking,13,llm_ready,,,,,,,False,0,0,0,0,0,0,,1509,
+1761838752568,P68db0a43,P68db0a43_turntaking,turntaking,14,robot_start,,"Got it. 
+
+What do you understand about the project lifecycle?",2942,2942,,,False,0,0,0,0,0,0,,,630
+1761838757302,P68db0a43,P68db0a43_turntaking,turntaking,14,robot_end,,,,,,4737,False,0,0,0,0,0,0,,,
+1761838762256,P68db0a43,P68db0a43_turntaking,turntaking,15,user_final,i don't have any information about that,,,,1349,,False,0,0,0,0,0,0,685,,
+1761838763096,P68db0a43,P68db0a43_turntaking,turntaking,15,llm_ready,,,,,,,False,0,0,0,0,0,0,,1314,
+1761838763674,P68db0a43,P68db0a43_turntaking,turntaking,16,robot_start,,"Alright. 
+
+Can you tell me about the project triangle and its components?",2114,2114,,,False,0,0,0,0,0,0,,,578
+1761838769332,P68db0a43,P68db0a43_turntaking,turntaking,16,robot_end,,,,,,5658,False,0,0,0,0,0,0,,,
+1761838774724,P68db0a43,P68db0a43_turntaking,turntaking,17,user_final,consists of freesync kubecod prime,,,,1945,,False,0,0,0,0,0,0,947,,
+1761838776342,P68db0a43,P68db0a43_turntaking,turntaking,17,llm_ready,,,,,,,False,0,0,0,0,0,0,,1644,
+1761838776854,P68db0a43,P68db0a43_turntaking,turntaking,18,robot_start,,"Interesting. 
+
+What are some key milestones you think are important in a project?",3092,3092,,,False,0,0,0,0,0,0,,,509
+1761838782852,P68db0a43,P68db0a43_turntaking,turntaking,18,robot_end,,,,,,6001,False,0,0,0,0,0,0,,,
+1761838790802,P68db0a43,P68db0a43_turntaking,turntaking,19,user_final,i don't know about that,,,,943,,False,0,0,0,0,0,0,567,,
+1761838792002,P68db0a43,P68db0a43_turntaking,turntaking,19,llm_ready,,,,,,,False,0,0,0,0,0,0,,1193,
+1761838792502,P68db0a43,P68db0a43_turntaking,turntaking,20,robot_start,,"Okay. 
+
+How do you approach working in a team setting?",2276,2276,,,False,0,0,0,0,0,0,,,498
+1761838796837,P68db0a43,P68db0a43_turntaking,turntaking,20,robot_end,,,,,,4337,False,0,0,0,0,0,0,,,
+1761838803734,P68db0a43,P68db0a43_turntaking,turntaking,21,user_final,i don't know about that,,,,560,,False,0,0,0,0,0,0,300,,
+1761838804857,P68db0a43,P68db0a43_turntaking,turntaking,21,llm_ready,,,,,,,False,0,0,0,0,0,0,,1123,
+1761838805340,P68db0a43,P68db0a43_turntaking,turntaking,22,robot_start,,"I see. 
+
+Can you describe how you would communicate project updates to stakeholders?",1915,1915,,,False,0,0,0,0,0,0,,,478
+1761838811844,P68db0a43,P68db0a43_turntaking,turntaking,22,robot_end,,,,,,6509,False,0,0,0,0,0,0,,,
+1761838817682,P68db0a43,P68db0a43_turntaking,turntaking,23,user_final,yeah inhale project management,,,,1213,,False,0,0,0,0,0,0,559,,
+1761838819044,P68db0a43,P68db0a43_turntaking,turntaking,23,llm_ready,,,,,,,False,0,0,0,0,0,0,,1356,
+1761838820862,P68db0a43,P68db0a43_turntaking,turntaking,24,user_final,you can which is iterative,,,,3047,,False,0,0,0,0,0,0,541,,
+1761838822260,P68db0a43,P68db0a43_turntaking,turntaking,24,llm_ready,,,,,,,False,0,0,0,0,0,0,,1385,
+1761838826882,P68db0a43,P68db0a43_turntaking,turntaking,25,user_final,you can have there any test to the big older,,,,5422,,False,0,0,0,0,0,0,849,,
+1761838828314,P68db0a43,P68db0a43_turntaking,turntaking,25,llm_ready,,,,,,,False,0,0,0,0,0,0,,1582,
+1761838828804,P68db0a43,P68db0a43_turntaking,turntaking,26,robot_start,,"Thanks for sharing your thoughts. 
+
+What do you understand about the project lifecycle?",2783,2783,,,False,0,0,0,0,0,0,,,488
+1761838835004,P68db0a43,P68db0a43_turntaking,turntaking,26,robot_end,,,,,,6202,False,0,0,0,0,0,0,,,
+1761838838445,P68db0a43,P68db0a43_turntaking,turntaking,27,user_final,you are asking me this question twice,,,,1726,,False,0,0,0,0,0,0,579,,
+1761838839588,P68db0a43,P68db0a43_turntaking,turntaking,27,llm_ready,,,,,,,False,0,0,0,0,0,0,,1481,
+1761838840158,P68db0a43,P68db0a43_turntaking,turntaking,28,robot_start,,"Yes, I am. 
+
+Can you explain what the project triangle is?",2304,2304,,,False,0,0,0,0,0,0,,,569
+1761838845730,P68db0a43,P68db0a43_turntaking,turntaking,28,robot_end,,,,,,5573,False,0,0,0,0,0,0,,,
+1761838848265,P68db0a43,P68db0a43_turntaking,turntaking,29,user_final,it is also repetitive,,,,878,,False,0,0,0,0,0,0,645,,
+1761838849816,P68db0a43,P68db0a43_turntaking,turntaking,29,llm_ready,,,,,,,False,0,0,0,0,0,0,,1540,
+1761838850450,P68db0a43,P68db0a43_turntaking,turntaking,30,robot_start,,"I understand. 
+
+Let's move on. 
+
+What milestones do you think are important in a project?",2844,2844,,,False,0,0,0,0,0,0,,,633
+1761838856664,P68db0a43,P68db0a43_turntaking,turntaking,30,barge_in_cut,,,,,,,True,1,0,0,0,0,0,,,
+1761838856664,P68db0a43,P68db0a43_turntaking,turntaking,30,barge_in_success,,,,,,,False,0,0,1,0,0,0,,,
+1761838858617,P68db0a43,P68db0a43_turntaking,turntaking,31,user_final,also repetitive,,,,527,,False,0,0,0,0,0,0,889,,
+1761838860331,P68db0a43,P68db0a43_turntaking,turntaking,32,user_final,it is also repetitive,,,,815,,False,0,0,0,0,0,0,815,,
+1761838861182,P68db0a43,P68db0a43_turntaking,turntaking,32,llm_ready,,,,,,,False,0,0,0,0,0,0,,2565,
+1761838861652,P68db0a43,P68db0a43_turntaking,turntaking,33,robot_start,,"I see. 
+
+Let’s try a different topic. 
+
+How do you approach teamwork in a project setting?",2146,2146,,,False,0,0,0,0,0,0,,,468
+1761838869217,P68db0a43,P68db0a43_turntaking,turntaking,33,robot_end,,,,,,7567,False,0,0,0,0,0,0,,,
+1761838872339,P68db0a43,P68db0a43_turntaking,turntaking,34,user_final,i don't know you tell me,,,,1464,,False,0,0,0,0,0,0,753,,
+1761838873555,P68db0a43,P68db0a43_turntaking,turntaking,34,llm_ready,,,,,,,False,0,0,0,0,0,0,,1566,
+1761838874104,P68db0a43,P68db0a43_turntaking,turntaking,35,robot_start,,"Okay. 
+
+What methods do you use to communicate with your team during a project?",2537,2537,,,False,0,0,0,0,0,0,,,549
+1761838880065,P68db0a43,P68db0a43_turntaking,turntaking,35,robot_end,,,,,,5961,False,0,0,0,0,0,0,,,
+1761838883577,P68db0a43,P68db0a43_turntaking,turntaking,36,user_final,i don't know,,,,342,,False,0,0,0,0,0,0,499,,
+1761838885433,P68db0a43,P68db0a43_turntaking,turntaking,37,user_final,which please tell me,,,,472,,False,0,0,0,0,0,0,958,,
+1761838886690,P68db0a43,P68db0a43_turntaking,turntaking,37,llm_ready,,,,,,,False,0,0,0,0,0,0,,1278,
+1761838887220,P68db0a43,P68db0a43_turntaking,turntaking,38,robot_start,,"I understand. 
+
+Let’s shift gears. 
+
+Can you explain the project lifecycle stages?",2754,2754,,,False,0,0,0,0,0,0,,,525
+1761838894831,P68db0a43,P68db0a43_turntaking,turntaking,38,robot_end,,,,,,7616,False,0,0,0,0,0,0,,,
+1761838899771,P68db0a43,P68db0a43_turntaking,turntaking,39,user_final,no i don't know about that,,,,652,,False,0,0,0,0,0,0,402,,
+1761838901091,P68db0a43,P68db0a43_turntaking,turntaking,39,llm_ready,,,,,,,False,0,0,0,0,0,0,,1378,
+1761838901882,P68db0a43,P68db0a43_turntaking,turntaking,40,robot_start,,"Alright. 
+
+How do you understand the project triangle of scope, time, and cost?",2531,2531,,,False,0,0,0,0,0,0,,,791
+1761838908951,P68db0a43,P68db0a43_turntaking,turntaking,40,robot_end,,,,,,7069,False,0,0,0,0,0,0,,,
+1761838913008,P68db0a43,P68db0a43_turntaking,turntaking,41,user_final,i don't know about that,,,,522,,False,0,0,0,0,0,0,719,,
+1761838914430,P68db0a43,P68db0a43_turntaking,turntaking,41,llm_ready,,,,,,,False,0,0,0,0,0,0,,1422,
+1761838915112,P68db0a43,P68db0a43_turntaking,turntaking,42,robot_start,,"I see. 
+
+Can you tell me about a project you've worked on, even if it was in school?",2839,2839,,,False,0,0,0,0,0,0,,,682
+1761838921401,P68db0a43,P68db0a43_turntaking,turntaking,42,robot_end,,,,,,6289,False,0,0,0,0,0,0,,,
+1761838924583,P68db0a43,P68db0a43_turntaking,turntaking,43,user_final,i told you before,,,,642,,False,0,0,0,0,0,0,351,,
+1761838926476,P68db0a43,P68db0a43_turntaking,turntaking,43,llm_ready,,,,,,,False,0,0,0,0,0,0,,1884,
+1761838927538,P68db0a43,P68db0a43_turntaking,turntaking,44,user_final,don recommendation symptom project,,,,1177,,False,0,0,0,0,0,0,661,,
+1761838929152,P68db0a43,P68db0a43_turntaking,turntaking,44,llm_ready,,,,,,,False,0,0,0,0,0,0,,1704,
+1761838929741,P68db0a43,P68db0a43_turntaking,turntaking,45,robot_start,,"Okay. 
+
+Let's move on. 
+
+How do you approach teamwork in a project setting?",2873,2873,,,False,0,0,0,0,0,0,,,586
+1761838936461,P68db0a43,P68db0a43_turntaking,turntaking,45,robot_end,,,,,,6723,False,0,0,0,0,0,0,,,
+1761838944782,P68db0a43,P68db0a43_turntaking,turntaking,46,user_final,i don't know about that,,,,504,,False,0,0,0,0,0,0,753,,
+1761838946449,P68db0a43,P68db0a43_turntaking,turntaking,46,llm_ready,,,,,,,False,0,0,0,0,0,0,,1667,
+1761838946999,P68db0a43,P68db0a43_turntaking,turntaking,47,robot_start,,"Interesting. 
+
+What methods do you think are important for effective communication in a project?",2982,2982,,,False,0,0,0,0,0,0,,,547
+1761838953727,P68db0a43,P68db0a43_turntaking,turntaking,47,robot_end,,,,,,6731,False,0,0,0,0,0,0,,,
+1761838956357,P68db0a43,P68db0a43_turntaking,turntaking,48,user_final,i don't know about that,,,,534,,False,0,0,0,0,0,0,786,,
+1761838958206,P68db0a43,P68db0a43_turntaking,turntaking,48,llm_ready,,,,,,,False,0,0,0,0,0,0,,1848,
+1761838958851,P68db0a43,P68db0a43_turntaking,turntaking,49,robot_start,,"Thanks for sharing. 
+
+Can you explain what the project lifecycle is?",3295,3295,,,False,0,0,0,0,0,0,,,643
+1761838964455,P68db0a43,P68db0a43_turntaking,turntaking,49,robot_end,,,,,,5606,False,0,0,0,0,0,0,,,
+1761838967041,P68db0a43,P68db0a43_turntaking,turntaking,50,user_final,you are asking me twice,,,,751,,False,0,0,0,0,0,0,593,,
+1761838968923,P68db0a43,P68db0a43_turntaking,turntaking,50,llm_ready,,,,,,,False,0,0,0,0,0,0,,1869,
+1761838969432,P68db0a43,P68db0a43_turntaking,turntaking,51,robot_start,,"I understand. 
+
+Let’s shift topics. 
+
+What do you know about the project triangle?",3003,3003,,,False,0,0,0,0,0,0,,,508
+1761838976631,P68db0a43,P68db0a43_turntaking,turntaking,51,robot_end,,,,,,7200,False,0,0,0,0,0,0,,,
+1761838978851,P68db0a43,P68db0a43_turntaking,turntaking,52,user_final,i don't,,,,133,,False,0,0,0,0,0,0,12408,,
+1761838979819,P68db0a43,P68db0a43_turntaking,turntaking,53,user_final,know about that,,,,515,,False,0,0,0,0,0,0,831,,
+1761838981944,P68db0a43,P68db0a43_turntaking,turntaking,53,llm_ready,,,,,,,False,0,0,0,0,0,0,,2113,
+1761838982407,P68db0a43,P68db0a43_turntaking,turntaking,54,robot_start,,"Okay. 
+
+How would you approach working with a team on a project?",3432,3432,,,False,0,0,0,0,0,0,,,461
+1761838986064,P68db0a43,P68db0a43_turntaking,turntaking,54,barge_in_cut,,,,,,,True,1,0,0,0,0,0,,,
+1761838986064,P68db0a43,P68db0a43_turntaking,turntaking,54,barge_in_success,,,,,,,False,0,0,1,0,0,0,,,
+1761838991947,P68db0a43,P68db0a43_turntaking,turntaking,54,llm_ready,,,,,,,False,0,0,0,0,0,0,,1682,
+1761838992029,P68db0a43,P68db0a43_turntaking,turntaking,55,user_final,you are asking me question,,,,2283,,False,0,0,0,0,0,0,735,,
+1761838995865,P68db0a43,P68db0a43_turntaking,turntaking,55,llm_ready,,,,,,,False,0,0,0,0,0,0,,1595,
+1761838996443,P68db0a43,P68db0a43_turntaking,turntaking,56,robot_start,,"I see your point. 
+
+Let’s move on. 
+
+Can you tell me about a project you have worked on?",5161,5161,,,False,0,0,0,0,0,0,,,577
+1761839003895,P68db0a43,P68db0a43_turntaking,turntaking,56,robot_end,,,,,,7452,False,0,0,0,0,0,0,,,
+1761839007257,P68db0a43,P68db0a43_turntaking,turntaking,57,user_final,move on,,,,131,,False,0,0,0,0,0,0,892,,
+1761839008553,P68db0a43,P68db0a43_turntaking,turntaking,57,llm_ready,,,,,,,False,0,0,0,0,0,0,,1287,
+1761839009049,P68db0a43,P68db0a43_turntaking,turntaking,58,robot_start,,"Sure. 
+
+What role does communication play in project management?",2697,2697,,,False,0,0,0,0,0,0,,,492
+1761839014095,P68db0a43,P68db0a43_turntaking,turntaking,58,robot_end,,,,,,5050,False,0,0,0,0,0,0,,,
+1761839018019,P68db0a43,P68db0a43_turntaking,turntaking,59,user_final,it's really cool,,,,703,,False,0,0,0,0,0,0,795,,
+1761839019403,P68db0a43,P68db0a43_turntaking,turntaking,59,llm_ready,,,,,,,False,0,0,0,0,0,0,,1375,
+1761839019859,P68db0a43,P68db0a43_turntaking,turntaking,60,robot_start,,"Interesting. 
+
+Can you explain the project lifecycle and its phases?",2651,2651,,,False,0,0,0,0,0,0,,,456
+1761839025156,P68db0a43,P68db0a43_turntaking,turntaking,60,robot_end,,,,,,5297,False,0,0,0,0,0,0,,,
+1761839028831,P68db0a43,P68db0a43_turntaking,turntaking,61,user_final,move on,,,,129,,False,0,0,0,0,0,0,601,,
+1761839030777,P68db0a43,P68db0a43_turntaking,turntaking,61,llm_ready,,,,,,,False,0,0,0,0,0,0,,1946,
+1761839031287,P68db0a43,P68db0a43_turntaking,turntaking,62,robot_start,,"Alright. 
+
+How do you understand the project triangle of scope, time, and cost?",3067,3067,,,False,0,0,0,0,0,0,,,510
+1761839038101,P68db0a43,P68db0a43_turntaking,turntaking,62,robot_end,,,,,,6814,False,0,0,0,0,0,0,,,
+1761839047999,P68db0a43,P68db0a43_turntaking,turntaking,63,user_final,to another topic,,,,365,,False,0,0,0,0,0,0,710,,
+1761839049390,P68db0a43,P68db0a43_turntaking,turntaking,63,llm_ready,,,,,,,False,0,0,0,0,0,0,,1381,
+1761839049976,P68db0a43,P68db0a43_turntaking,turntaking,64,robot_start,,"Okay. 
+
+What are milestones, and why are they important in project management?",2700,2700,,,False,0,0,0,0,0,0,,,585
+1761839056246,P68db0a43,P68db0a43_turntaking,turntaking,64,robot_end,,,,,,6271,False,0,0,0,0,0,0,,,
+1761839059580,P68db0a43,P68db0a43_turntaking,turntaking,65,user_final,finishing task,,,,162,,False,0,0,0,0,0,0,647,,
+1761839060531,P68db0a43,P68db0a43_turntaking,turntaking,66,user_final,and,,,,,,False,0,0,0,0,0,0,1591,,
+1761839061664,P68db0a43,P68db0a43_turntaking,turntaking,66,llm_ready,,,,,,,False,0,0,0,0,0,0,,1133,
+1761839062263,P68db0a43,P68db0a43_turntaking,turntaking,67,robot_start,,"I see. 
+
+How do you approach working in a team on a project?",1505,1505,,,False,0,0,0,0,0,0,,,595
+1761839067060,P68db0a43,P68db0a43_turntaking,turntaking,67,robot_end,,,,,,4801,False,0,0,0,0,0,0,,,
+1761839075841,P68db0a43,P68db0a43_turntaking,turntaking,68,user_final,i don't know,,,,248,,False,0,0,0,0,0,0,862,,
+1761839077499,P68db0a43,P68db0a43_turntaking,turntaking,68,llm_ready,,,,,,,False,0,0,0,0,0,0,,1658,
+1761839078084,P68db0a43,P68db0a43_turntaking,turntaking,69,robot_start,,"Sounds good. 
+
+Can you explain the importance of communication in project management?",3115,3115,,,False,0,0,0,0,0,0,,,582
+1761839084429,P68db0a43,P68db0a43_turntaking,turntaking,69,robot_end,,,,,,6348,False,0,0,0,0,0,0,,,
+1761839087334,P68db0a43,P68db0a43_turntaking,turntaking,70,user_final,move on,,,,126,,False,0,0,0,0,0,0,670,,
+1761839089217,P68db0a43,P68db0a43_turntaking,turntaking,70,llm_ready,,,,,,,False,0,0,0,0,0,0,,1883,
+1761839089729,P68db0a43,P68db0a43_turntaking,turntaking,71,robot_start,,"Alright. 
+
+What do you know about the project lifecycle?",3073,3073,,,False,0,0,0,0,0,0,,,506
+1761839094230,P68db0a43,P68db0a43_turntaking,turntaking,71,robot_end,,,,,,4507,False,0,0,0,0,0,0,,,
+1761839097688,P68db0a43,P68db0a43_turntaking,turntaking,72,user_final,i don't know,,,,409,,False,0,0,0,0,0,0,502,,
+1761839099038,P68db0a43,P68db0a43_turntaking,turntaking,72,llm_ready,,,,,,,False,0,0,0,0,0,0,,1348,
+1761839099559,P68db0a43,P68db0a43_turntaking,turntaking,73,robot_start,,"Okay. 
+
+How would you define the project triangle and its components?",2386,2386,,,False,0,0,0,0,0,0,,,518
+1761839104999,P68db0a43,P68db0a43_turntaking,turntaking,73,robot_end,,,,,,5443,False,0,0,0,0,0,0,,,
+1761839109058,P68db0a43,P68db0a43_turntaking,turntaking,74,user_final,i don't know,,,,470,,False,0,0,0,0,0,0,531,,
+1761839110329,P68db0a43,P68db0a43_turntaking,turntaking,74,llm_ready,,,,,,,False,0,0,0,0,0,0,,1271,
+1761839110855,P68db0a43,P68db0a43_turntaking,turntaking,75,robot_start,,"Interesting. 
+
+Can you tell me about your experience with setting milestones in a project?",2343,2343,,,False,0,0,0,0,0,0,,,526
+1761839117300,P68db0a43,P68db0a43_turntaking,turntaking,75,robot_end,,,,,,6445,False,0,0,0,0,0,0,,,
+1761839122618,P68db0a43,P68db0a43_turntaking,turntaking,75,llm_ready,,,,,,,False,0,0,0,0,0,0,,1896,
+1761839125100,P68db0a43,P68db0a43_turntaking,turntaking,76,user_final,you already think the questions please move to another topic,,,,4485,,False,0,0,0,0,0,0,608,,
+1761839125392,P68db0a43,P68db0a43_turntaking,turntaking,76,llm_ready,,,,,,,False,0,0,0,0,0,0,,1282,
+1761839125992,P68db0a43,P68db0a43_turntaking,turntaking,77,robot_start,,"I see. 
+
+What role do you believe stakeholders play in project management?",1510,1510,,,False,0,0,0,0,0,0,,,600
+1761839131563,P68db0a43,P68db0a43_turntaking,turntaking,77,robot_end,,,,,,5571,False,0,0,0,0,0,0,,,
+1761839133760,P68db0a43,P68db0a43_turntaking,turntaking,78,user_final,they are really crucial,,,,446,,False,0,0,0,0,0,0,676,,
+1761839134985,P68db0a43,P68db0a43_turntaking,turntaking,78,llm_ready,,,,,,,False,0,0,0,0,0,0,,1220,
+1761839135591,P68db0a43,P68db0a43_turntaking,turntaking,79,robot_start,,"Sounds good. 
+
+How do you approach scheduling tasks in a project?",2517,2517,,,False,0,0,0,0,0,0,,,603
+1761839140734,P68db0a43,P68db0a43_turntaking,turntaking,79,robot_end,,,,,,5146,False,0,0,0,0,0,0,,,
+1761839149445,P68db0a43,P68db0a43_turntaking,turntaking,80,user_final,i don't know,,,,247,,False,0,0,0,0,0,0,405,,
+1761839150835,P68db0a43,P68db0a43_turntaking,turntaking,80,llm_ready,,,,,,,False,0,0,0,0,0,0,,1390,
+1761839151642,P68db0a43,P68db0a43_turntaking,turntaking,81,robot_start,,"Thanks for sharing. 
+
+Can you explain your understanding of risk management in projects?",2605,2605,,,False,0,0,0,0,0,0,,,800
+1761839158136,P68db0a43,P68db0a43_turntaking,turntaking,81,robot_end,,,,,,6501,False,0,0,0,0,0,0,,,
+1761839160406,P68db0a43,P68db0a43_turntaking,turntaking,82,user_final,i don't know,,,,251,,False,0,0,0,0,0,0,939,,
+1761839161542,P68db0a43,P68db0a43_turntaking,turntaking,82,llm_ready,,,,,,,False,0,0,0,0,0,0,,1136,
+1761839162044,P68db0a43,P68db0a43_turntaking,turntaking,83,robot_start,,"Okay. 
+
+What project management models are you familiar with?",2589,2589,,,False,0,0,0,0,0,0,,,499
+1761839166973,P68db0a43,P68db0a43_turntaking,turntaking,83,robot_end,,,,,,4932,False,0,0,0,0,0,0,,,
+1761839179148,P68db0a43,P68db0a43_turntaking,turntaking,84,user_final,wonderful,,,,,,False,0,0,0,0,0,0,985,,
+1761839180915,P68db0a43,P68db0a43_turntaking,turntaking,84,llm_ready,,,,,,,False,0,0,0,0,0,0,,1767,
+1761839181419,P68db0a43,P68db0a43_turntaking,turntaking,85,robot_start,,"Interesting. 
+
+Can you describe a project you worked on during your studies?",3259,3259,,,False,0,0,0,0,0,0,,,504
+1761839187183,P68db0a43,P68db0a43_turntaking,turntaking,85,robot_end,,,,,,5764,False,0,0,0,0,0,0,,,
+1761839190407,P68db0a43,P68db0a43_turntaking,turntaking,86,user_final,you're repeating this question,,,,929,,False,0,0,0,0,0,0,929,,
+1761839191940,P68db0a43,P68db0a43_turntaking,turntaking,86,llm_ready,,,,,,,False,0,0,0,0,0,0,,1978,
+1761839192448,P68db0a43,P68db0a43_turntaking,turntaking,87,robot_start,,"I apologize for that. 
+
+Let's move on. 
+
+How do you prioritize tasks when working on a project?",2980,2980,,,False,0,0,0,0,0,0,,,508
+1761839198973,P68db0a43,P68db0a43_turntaking,turntaking,87,barge_in_cut,,,,,,,True,1,0,0,0,0,0,,,
+1761839198973,P68db0a43,P68db0a43_turntaking,turntaking,87,barge_in_success,,,,,,,False,0,0,1,0,0,0,,,
+1761839202084,P68db0a43,P68db0a43_turntaking,turntaking,88,user_final,you may ask a question,,,,1568,,False,0,0,0,0,0,0,1247,,
+1761839204091,P68db0a43,P68db0a43_turntaking,turntaking,88,llm_ready,,,,,,,False,0,0,0,0,0,0,,1992,
+1761839204696,P68db0a43,P68db0a43_turntaking,turntaking,89,robot_start,,"Sure. 
+
+What do you think are the key components of effective communication in a project?",3867,3867,,,False,0,0,0,0,0,0,,,603
+1761839207600,P68db0a43,P68db0a43_turntaking,turntaking,89,barge_in_cut,,,,,,,True,1,0,0,0,0,0,,,
+1761839207602,P68db0a43,P68db0a43_turntaking,turntaking,89,barge_in_success,,,,,,,False,0,0,1,0,0,0,,,
+1761839211358,P68db0a43,P68db0a43_turntaking,turntaking,90,user_final,no i said,,,,962,,False,0,0,0,0,0,0,1186,,
+1761839212760,P68db0a43,P68db0a43_turntaking,turntaking,90,llm_ready,,,,,,,False,0,0,0,0,0,0,,1394,
+1761839214562,P68db0a43,P68db0a43_turntaking,turntaking,91,user_final,may i ask you a question,,,,1358,,False,0,0,0,0,0,0,546,,
+1761839215335,P68db0a43,P68db0a43_turntaking,turntaking,91,llm_ready,,,,,,,False,0,0,0,0,0,0,,1114,
+1761839215890,P68db0a43,P68db0a43_turntaking,turntaking,92,robot_start,,"Of course, you can ask me.",1880,1880,,,False,0,0,0,0,0,0,,,547
+1761839217922,P68db0a43,P68db0a43_turntaking,turntaking,92,robot_end,,,,,,2040,False,0,0,0,0,0,0,,,
+1761839221981,P68db0a43,P68db0a43_turntaking,turntaking,93,user_final,could you please tell me about company,,,,1381,,False,0,0,0,0,0,0,654,,
+1761839224532,P68db0a43,P68db0a43_turntaking,turntaking,93,llm_ready,,,,,,,False,0,0,0,0,0,0,,2540,
+1761839225110,P68db0a43,P68db0a43_turntaking,turntaking,94,robot_start,,"Agile Co is a technology and consulting company based in Hamburg. 
+
+We focus on delivering innovative solutions and improving business processes across different industries. 
+
+Shall we continue with the interview?",3783,3783,,,False,0,0,0,0,0,0,,,568
+1761839239817,P68db0a43,P68db0a43_turntaking,turntaking,94,robot_end,,,,,,14717,False,0,0,0,0,0,0,,,
+1761839241659,P68db0a43,P68db0a43_turntaking,turntaking,95,user_final,yes thank you,,,,369,,False,0,0,0,0,0,0,530,,
+1761839242647,P68db0a43,P68db0a43_turntaking,turntaking,95,llm_ready,,,,,,,False,0,0,0,0,0,0,,1237,
+1761839243140,P68db0a43,P68db0a43_turntaking,turntaking,96,robot_start,,"Alright, 
+
+Can you describe a project you worked on during your studies?",2016,2016,,,False,0,0,0,0,0,0,,,491
+1761839247345,P68db0a43,P68db0a43_turntaking,turntaking,96,barge_in_cut,,,,,,,True,1,0,0,0,0,0,,,
+1761839247345,P68db0a43,P68db0a43_turntaking,turntaking,96,barge_in_success,,,,,,,False,0,0,1,0,0,0,,,
+1761839250486,P68db0a43,P68db0a43_turntaking,turntaking,97,user_final,no,,,,,,False,0,0,0,0,0,0,1244,,
+1761839252240,P68db0a43,P68db0a43_turntaking,turntaking,97,llm_ready,,,,,,,False,0,0,0,0,0,0,,1754,
+1761839252854,P68db0a43,P68db0a43_turntaking,turntaking,98,robot_start,,"Okay, 
+
+How do you typically approach teamwork in a project setting?",3623,3623,,,False,0,0,0,0,0,0,,,614
+1761839257233,P68db0a43,P68db0a43_turntaking,turntaking,98,backchannel_overlap,,,,,,,False,0,0,0,0,1,0,,,
+1761839257651,P68db0a43,P68db0a43_turntaking,turntaking,98,barge_in_cut,,,,,,,True,1,0,0,0,0,0,,,
+1761839257651,P68db0a43,P68db0a43_turntaking,turntaking,98,barge_in_success,,,,,,,False,0,0,1,0,0,0,,,
+1761839260268,P68db0a43,P68db0a43_turntaking,turntaking,99,user_final,ask me another question,,,,676,,False,0,0,0,0,0,0,553,,
+1761839261313,P68db0a43,P68db0a43_turntaking,turntaking,99,llm_ready,,,,,,,False,0,0,0,0,0,0,,1235,
+1761839261874,P68db0a43,P68db0a43_turntaking,turntaking,100,robot_start,,"Sounds good, 
+
+What methods do you use to communicate with team members during a project?",2158,2158,,,False,0,0,0,0,0,0,,,549
+1761839268227,P68db0a43,P68db0a43_turntaking,turntaking,100,robot_end,,,,,,6365,False,0,0,0,0,0,0,,,
+1761839269474,P68db0a43,P68db0a43_turntaking,turntaking,101,robot_start,,Thank you for your time. This concludes our interview.,,,,,False,0,0,0,1,0,0,,,590

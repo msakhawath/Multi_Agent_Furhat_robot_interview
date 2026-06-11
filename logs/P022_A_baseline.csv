@@ -1,0 +1,138 @@
+timestamp_ms,participant_id,session_id,run_mode,turn_id,event_type,user_text,bot_text,response_time_ms,fto_ms,user_turn_len_ms,robot_turn_len_ms,interrupt_flag,barge_in_stop,false_cutin_flag,barge_in_success_flag,overlap_prev_turn,backchannel_overlap_flag,fallback_flag,asr_final_latency_ms,llm_latency_ms,tts_latency_ms,user_stop_speech,robot_start_speech
+1764950990838,Pfa1241e3,Pfa1241e3_baseline,baseline,0,session_start,,,,,,,False,0,0,0,0,0,0,,,,,
+1764950993029,Pfa1241e3,Pfa1241e3_baseline,baseline,1,robot_start,,,,,,,False,0,0,0,0,0,0,,,1140,,1764950993029
+1764950998538,Pfa1241e3,Pfa1241e3_baseline,baseline,1,robot_end,,"Hi, I am Furhat, your interviewer for this position you applied. Are you ready to begin?",,,,5505,False,0,0,0,0,0,0,,,,,
+1764951003078,Pfa1241e3,Pfa1241e3_baseline,baseline,1,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1764951003078,Pfa1241e3,Pfa1241e3_baseline,baseline,2,user_final,yes i'm ready to begin let's go,,,,1622,,False,0,0,0,0,0,0,0,,,,
+1764951004838,Pfa1241e3,Pfa1241e3_baseline,baseline,2,llm_ready,,,,,,,False,0,0,0,0,0,0,,2808,,,
+1764951005211,Pfa1241e3,Pfa1241e3_baseline,baseline,3,robot_start,,,3140,3140,,,False,0,0,0,0,0,0,,,369,1764951002071,1764951005211
+1764951009089,Pfa1241e3,Pfa1241e3_baseline,baseline,3,robot_end,,"Alright, What is your educational background in project management?",,,,3875,False,0,0,0,0,0,0,,,,,
+1764951012721,Pfa1241e3,Pfa1241e3_baseline,baseline,3,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1764951012721,Pfa1241e3,Pfa1241e3_baseline,baseline,4,user_final,i don't have any,,,,801,,False,0,0,0,0,0,0,865,,,,
+1764951013910,Pfa1241e3,Pfa1241e3_baseline,baseline,4,llm_ready,,,,,,,False,0,0,0,0,0,0,,1333,,,
+1764951014243,Pfa1241e3,Pfa1241e3_baseline,baseline,5,robot_start,,,2531,2531,,,False,0,0,0,0,0,0,,,328,1764951011712,1764951014243
+1764951017304,Pfa1241e3,Pfa1241e3_baseline,baseline,5,robot_end,,"Okay, What related work experience do you have?",,,,3056,False,0,0,0,0,0,0,,,,,
+1764951021988,Pfa1241e3,Pfa1241e3_baseline,baseline,5,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1764951021988,Pfa1241e3,Pfa1241e3_baseline,baseline,6,user_final,i don't have any related work,,,,1560,,False,0,0,0,0,0,0,0,,,,
+1764951022845,Pfa1241e3,Pfa1241e3_baseline,baseline,6,llm_ready,,,,,,,False,0,0,0,0,0,0,,1967,,,
+1764951023525,Pfa1241e3,Pfa1241e3_baseline,baseline,7,robot_start,,,2544,2544,,,False,0,0,0,0,0,0,,,674,1764951020981,1764951023525
+1764951026983,Pfa1241e3,Pfa1241e3_baseline,baseline,7,robot_end,,"I see, Do you have any internships or relevant experience?",,,,3453,False,0,0,0,0,0,0,,,,,
+1764951030657,Pfa1241e3,Pfa1241e3_baseline,baseline,7,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1764951030658,Pfa1241e3,Pfa1241e3_baseline,baseline,8,user_final,no i don't have,,,,614,,False,0,0,0,0,0,0,0,,,,
+1764951031561,Pfa1241e3,Pfa1241e3_baseline,baseline,8,llm_ready,,,,,,,False,0,0,0,0,0,0,,1910,,,
+1764951032015,Pfa1241e3,Pfa1241e3_baseline,baseline,9,robot_start,,,2364,2364,,,False,0,0,0,0,0,0,,,449,1764951029651,1764951032015
+1764951035088,Pfa1241e3,Pfa1241e3_baseline,baseline,9,robot_end,,"Sounds good, What hard skills do you possess?",,,,3070,False,0,0,0,0,0,0,,,,,
+1764951043130,Pfa1241e3,Pfa1241e3_baseline,baseline,9,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1764951043130,Pfa1241e3,Pfa1241e3_baseline,baseline,10,user_final,a familiar with waterfall,,,,862,,False,0,0,0,0,0,0,0,,,,
+1764951044172,Pfa1241e3,Pfa1241e3_baseline,baseline,10,llm_ready,,,,,,,False,0,0,0,0,0,0,,2191,,,
+1764951044653,Pfa1241e3,Pfa1241e3_baseline,baseline,11,robot_start,,,2528,2528,,,False,0,0,0,0,0,0,,,475,1764951042125,1764951044653
+1764951047848,Pfa1241e3,Pfa1241e3_baseline,baseline,11,robot_end,,"Okay, Can you explain the Waterfall model briefly?",,,,3189,False,0,0,0,0,0,0,,,,,
+1764951052524,Pfa1241e3,Pfa1241e3_baseline,baseline,11,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1764951058333,Pfa1241e3,Pfa1241e3_baseline,baseline,12,user_final,yes it's linear consists of yeah it's linear and consists of five different phase from planning until delivering,,,,,,False,0,0,0,0,0,0,,,,,
+1764951059487,Pfa1241e3,Pfa1241e3_baseline,baseline,12,llm_ready,,,,,,,False,0,0,0,0,0,0,,1154,,,
+1764951059907,Pfa1241e3,Pfa1241e3_baseline,baseline,13,robot_start,,,,,,,False,0,0,0,0,0,0,,,415,,1764951059907
+1764951063786,Pfa1241e3,Pfa1241e3_baseline,baseline,13,robot_end,,"That's great, How do you feel about Agile project management?",,,,3870,False,0,0,0,0,0,0,,,,,
+1764951074383,Pfa1241e3,Pfa1241e3_baseline,baseline,13,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1764951074383,Pfa1241e3,Pfa1241e3_baseline,baseline,14,user_final,actionary project management i think it adds three phase and it's iterative and it's flexible,,,,5633,,False,0,0,0,0,0,0,0,,,,
+1764951075861,Pfa1241e3,Pfa1241e3_baseline,baseline,14,llm_ready,,,,,,,False,0,0,0,0,0,0,,2567,,,
+1764951076241,Pfa1241e3,Pfa1241e3_baseline,baseline,15,robot_start,,,2866,2866,,,False,0,0,0,0,0,0,,,375,1764951073375,1764951076241
+1764951080301,Pfa1241e3,Pfa1241e3_baseline,baseline,15,robot_end,,"Interesting, Can you describe a project management model you prefer?",,,,4055,False,0,0,0,0,0,0,,,,,
+1764951090949,Pfa1241e3,Pfa1241e3_baseline,baseline,15,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1764951097977,Pfa1241e3,Pfa1241e3_baseline,baseline,16,user_final,i prefer to be honest in one of my project i use to one project management models and during that time the only possible thing that i could choose was agile and i use agile in this project,,,,,,False,0,0,0,0,0,0,,,,,
+1764951098998,Pfa1241e3,Pfa1241e3_baseline,baseline,16,llm_ready,,,,,,,False,0,0,0,0,0,0,,1022,,,
+1764951099423,Pfa1241e3,Pfa1241e3_baseline,baseline,17,robot_start,,,,,,,False,0,0,0,0,0,0,,,419,,1764951099423
+1764951102619,Pfa1241e3,Pfa1241e3_baseline,baseline,17,robot_end,,"Thanks for sharing, What do you think about change control?",,,,3191,False,0,0,0,0,0,0,,,,,
+1764951109456,Pfa1241e3,Pfa1241e3_baseline,baseline,17,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1764951114586,Pfa1241e3,Pfa1241e3_baseline,baseline,18,user_final,change control means when something happened and the project needs tasks to be changed we have to consider many things and change,,,,7453,,False,0,0,0,0,0,0,1272,,,,
+1764951115735,Pfa1241e3,Pfa1241e3_baseline,baseline,18,llm_ready,,,,,,,False,0,0,0,0,0,0,,1150,,,
+1764951116262,Pfa1241e3,Pfa1241e3_baseline,baseline,19,robot_start,,,2949,2949,,,False,0,0,0,0,0,0,,,521,1764951113313,1764951116262
+1764951119753,Pfa1241e3,Pfa1241e3_baseline,baseline,19,robot_end,,"Okay, How do you monitor risks and issues in projects?",,,,3487,False,0,0,0,0,0,0,,,,,
+1764951138619,Pfa1241e3,Pfa1241e3_baseline,baseline,19,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1764951138619,Pfa1241e3,Pfa1241e3_baseline,baseline,20,user_final,monitoring risk is when we want to plan is something it has we have to consider the risk if it fails or delivered on time or needs more time the time for scheduling they are really important for that,,,,13772,,False,0,0,0,0,0,0,185,,,,
+1764951139441,Pfa1241e3,Pfa1241e3_baseline,baseline,20,llm_ready,,,,,,,False,0,0,0,0,0,0,,1643,,,
+1764951139942,Pfa1241e3,Pfa1241e3_baseline,baseline,21,robot_start,,,2330,2330,,,False,0,0,0,0,0,0,,,498,1764951137612,1764951139942
+1764951143138,Pfa1241e3,Pfa1241e3_baseline,baseline,21,robot_end,,"Alright, How do you handle project milestones?",,,,3191,False,0,0,0,0,0,0,,,,,
+1764951156311,Pfa1241e3,Pfa1241e3_baseline,baseline,21,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1764951159328,Pfa1241e3,Pfa1241e3_baseline,baseline,22,user_final,i use gantt chart to follow project milestones and i use gantt chart to write the task and make mining stones and this one was what i was used,,,,12456,,False,0,0,0,0,0,0,921,,,,
+1764951160158,Pfa1241e3,Pfa1241e3_baseline,baseline,22,llm_ready,,,,,,,False,0,0,0,0,0,0,,831,,,
+1764951160588,Pfa1241e3,Pfa1241e3_baseline,baseline,23,robot_start,,,2182,2182,,,False,0,0,0,0,0,0,,,422,1764951158406,1764951160588
+1764951163962,Pfa1241e3,Pfa1241e3_baseline,baseline,23,robot_end,,"Sounds good, Can you explain what Gantt charts are?",,,,3369,False,0,0,0,0,0,0,,,,,
+1764951177034,Pfa1241e3,Pfa1241e3_baseline,baseline,23,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1764951180976,Pfa1241e3,Pfa1241e3_baseline,baseline,24,user_final,bloody meant what gantt charts were you can you can you can you can you can define the milestones in gantt chart,,,,,,False,0,0,0,0,0,0,,,,,
+1764951182662,Pfa1241e3,Pfa1241e3_baseline,baseline,24,llm_ready,,,,,,,False,0,0,0,0,0,0,,1686,,,
+1764951183258,Pfa1241e3,Pfa1241e3_baseline,baseline,25,robot_start,,,,,,,False,0,0,0,0,0,0,,,461,,1764951183258
+1764951191129,Pfa1241e3,Pfa1241e3_baseline,baseline,25,robot_end,,Gantt charts visually represent project schedules and tasks. They help track progress and milestones. Are you ready to continue?,,,,7865,False,0,0,0,0,0,0,,,,,
+1764951195202,Pfa1241e3,Pfa1241e3_baseline,baseline,25,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1764951195202,Pfa1241e3,Pfa1241e3_baseline,baseline,26,user_final,yes i'm ready to continue,,,,1319,,False,0,0,0,0,0,0,0,,,,
+1764951196253,Pfa1241e3,Pfa1241e3_baseline,baseline,26,llm_ready,,,,,,,False,0,0,0,0,0,0,,2078,,,
+1764951196622,Pfa1241e3,Pfa1241e3_baseline,baseline,27,robot_start,,,2426,2426,,,False,0,0,0,0,0,0,,,364,1764951194196,1764951196622
+1764951200565,Pfa1241e3,Pfa1241e3_baseline,baseline,27,robot_end,,"Okay, How do you identify and manage project stakeholders?",,,,3938,False,0,0,0,0,0,0,,,,,
+1764951208893,Pfa1241e3,Pfa1241e3_baseline,baseline,27,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1764951208893,Pfa1241e3,Pfa1241e3_baseline,baseline,28,user_final,i didn't catch you could you please ask me,,,,1313,,False,0,0,0,0,0,0,0,,,,
+1764951210261,Pfa1241e3,Pfa1241e3_baseline,baseline,28,llm_ready,,,,,,,False,0,0,0,0,0,0,,2377,,,
+1764951210645,Pfa1241e3,Pfa1241e3_baseline,baseline,29,robot_start,,,2761,2761,,,False,0,0,0,0,0,0,,,378,1764951207884,1764951210645
+1764951214666,Pfa1241e3,Pfa1241e3_baseline,baseline,29,robot_end,,"Sure, How do you identify and manage project stakeholders?",,,,4017,False,0,0,0,0,0,0,,,,,
+1764951225426,Pfa1241e3,Pfa1241e3_baseline,baseline,29,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1764951225426,Pfa1241e3,Pfa1241e3_baseline,baseline,30,user_final,there are customers which one do you mean,,,,6799,,False,0,0,0,0,0,0,0,,,,
+1764951226724,Pfa1241e3,Pfa1241e3_baseline,baseline,30,llm_ready,,,,,,,False,0,0,0,0,0,0,,2303,,,
+1764951227245,Pfa1241e3,Pfa1241e3_baseline,baseline,31,robot_start,,,2824,2824,,,False,0,0,0,0,0,0,,,516,1764951224421,1764951227245
+1764951231814,Pfa1241e3,Pfa1241e3_baseline,baseline,31,robot_end,,I meant all parties involved in a project. How do you identify and manage them?,,,,4567,False,0,0,0,0,0,0,,,,,
+1764951239446,Pfa1241e3,Pfa1241e3_baseline,baseline,31,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1764951241068,Pfa1241e3,Pfa1241e3_baseline,baseline,32,user_final,what do you mean how do you identify the manage them stakeholders is a stakeholders,,,,4887,,False,0,0,0,0,0,0,20,,,,
+1764951242616,Pfa1241e3,Pfa1241e3_baseline,baseline,32,llm_ready,,,,,,,False,0,0,0,0,0,0,,1548,,,
+1764951243014,Pfa1241e3,Pfa1241e3_baseline,baseline,33,robot_start,,,1966,1966,,,False,0,0,0,0,0,0,,,390,1764951241048,1764951243014
+1764951249248,Pfa1241e3,Pfa1241e3_baseline,baseline,33,robot_end,,"I mean, how do you recognize stakeholders' roles? How do you ensure effective communication with them?",,,,6232,False,0,0,0,0,0,0,,,,,
+1764951261120,Pfa1241e3,Pfa1241e3_baseline,baseline,33,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1764951261120,Pfa1241e3,Pfa1241e3_baseline,baseline,34,user_final,it depends on their roles when there is a customer and we have to give the report and progresses to them,,,,8018,,False,0,0,0,0,0,0,20,,,,
+1764951262044,Pfa1241e3,Pfa1241e3_baseline,baseline,34,llm_ready,,,,,,,False,0,0,0,0,0,0,,1907,,,
+1764951262491,Pfa1241e3,Pfa1241e3_baseline,baseline,35,robot_start,,,2374,2374,,,False,0,0,0,0,0,0,,,441,1764951260117,1764951262491
+1764951265698,Pfa1241e3,Pfa1241e3_baseline,baseline,35,robot_end,,"Okay, How do you report progress to stakeholders?",,,,3203,False,0,0,0,0,0,0,,,,,
+1764951267463,Pfa1241e3,Pfa1241e3_baseline,baseline,35,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1764951267463,Pfa1241e3,Pfa1241e3_baseline,baseline,36,user_final,when it's,,,,185,,False,0,0,0,0,0,0,574,,,,
+1764951268220,Pfa1241e3,Pfa1241e3_baseline,baseline,36,llm_ready,,,,,,,False,0,0,0,0,0,0,,1188,,,
+1764951268554,Pfa1241e3,Pfa1241e3_baseline,baseline,37,robot_start,,,2096,2096,,,False,0,0,0,0,0,0,,,329,1764951266458,1764951268554
+1764951271756,Pfa1241e3,Pfa1241e3_baseline,baseline,37,robot_end,,"Alright, How do you report progress to stakeholders?",,,,3195,False,0,0,0,0,0,0,,,,,
+1764951281627,Pfa1241e3,Pfa1241e3_baseline,baseline,37,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1764951281628,Pfa1241e3,Pfa1241e3_baseline,baseline,38,user_final,and be ready to deliver,,,,6259,,False,0,0,0,0,0,0,143,,,,
+1764951282422,Pfa1241e3,Pfa1241e3_baseline,baseline,38,llm_ready,,,,,,,False,0,0,0,0,0,0,,1658,,,
+1764951282990,Pfa1241e3,Pfa1241e3_baseline,baseline,39,robot_start,,,2369,2369,,,False,0,0,0,0,0,0,,,561,1764951280621,1764951282990
+1764951286929,Pfa1241e3,Pfa1241e3_baseline,baseline,39,robot_end,,"I see, What metrics do you use to measure project success?",,,,3935,False,0,0,0,0,0,0,,,,,
+1764951296308,Pfa1241e3,Pfa1241e3_baseline,baseline,39,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1764951296308,Pfa1241e3,Pfa1241e3_baseline,baseline,40,user_final,when it left all these i have delivered a long time,,,,3014,,False,0,0,0,0,0,0,0,,,,
+1764951297195,Pfa1241e3,Pfa1241e3_baseline,baseline,40,llm_ready,,,,,,,False,0,0,0,0,0,0,,2034,,,
+1764951297801,Pfa1241e3,Pfa1241e3_baseline,baseline,41,robot_start,,,2497,2497,,,False,0,0,0,0,0,0,,,600,1764951295304,1764951297801
+1764951301174,Pfa1241e3,Pfa1241e3_baseline,baseline,41,robot_end,,"Okay, What metrics do you use to measure project success?",,,,3368,False,0,0,0,0,0,0,,,,,
+1764951309383,Pfa1241e3,Pfa1241e3_baseline,baseline,41,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1764951309383,Pfa1241e3,Pfa1241e3_baseline,baseline,42,user_final,when it met small goals and delivered,,,,2297,,False,0,0,0,0,0,0,411,,,,
+1764951310285,Pfa1241e3,Pfa1241e3_baseline,baseline,42,llm_ready,,,,,,,False,0,0,0,0,0,0,,1499,,,
+1764951311507,Pfa1241e3,Pfa1241e3_baseline,baseline,43,robot_start,,,3132,3132,,,False,0,0,0,0,0,0,,,1218,1764951308375,1764951311507
+1764951314811,Pfa1241e3,Pfa1241e3_baseline,baseline,43,robot_end,,"Alright, How do you conduct project retrospectives?",,,,3301,False,0,0,0,0,0,0,,,,,
+1764951319842,Pfa1241e3,Pfa1241e3_baseline,baseline,43,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1764951319842,Pfa1241e3,Pfa1241e3_baseline,baseline,44,user_final,me,,,,1581,,False,0,0,0,0,0,0,574,,,,
+1764951321133,Pfa1241e3,Pfa1241e3_baseline,baseline,44,llm_ready,,,,,,,False,0,0,0,0,0,0,,1721,,,
+1764951321588,Pfa1241e3,Pfa1241e3_baseline,baseline,45,robot_start,,,2750,2750,,,False,0,0,0,0,0,0,,,448,1764951318838,1764951321588
+1764951326406,Pfa1241e3,Pfa1241e3_baseline,baseline,45,robot_end,,"Okay, How do you conduct project retrospectives? What do you learn from them?",,,,4815,False,0,0,0,0,0,0,,,,,
+1764951334898,Pfa1241e3,Pfa1241e3_baseline,baseline,45,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1764951334898,Pfa1241e3,Pfa1241e3_baseline,baseline,46,user_final,a little bit about that,,,,5596,,False,0,0,0,0,0,0,21,,,,
+1764951336220,Pfa1241e3,Pfa1241e3_baseline,baseline,46,llm_ready,,,,,,,False,0,0,0,0,0,0,,2310,,,
+1764951336621,Pfa1241e3,Pfa1241e3_baseline,baseline,47,robot_start,,,2732,2732,,,False,0,0,0,0,0,0,,,395,1764951333889,1764951336621
+1764951341268,Pfa1241e3,Pfa1241e3_baseline,baseline,47,robot_end,,"Alright, How do you conduct project retrospectives? What do you learn from them?",,,,4642,False,0,0,0,0,0,0,,,,,
+1764951350929,Pfa1241e3,Pfa1241e3_baseline,baseline,47,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1764951350929,Pfa1241e3,Pfa1241e3_baseline,baseline,48,user_final,no i cannot answer to your question,,,,1373,,False,0,0,0,0,0,0,0,,,,
+1764951351835,Pfa1241e3,Pfa1241e3_baseline,baseline,48,llm_ready,,,,,,,False,0,0,0,0,0,0,,1995,,,
+1764951352259,Pfa1241e3,Pfa1241e3_baseline,baseline,49,robot_start,,,2336,2336,,,False,0,0,0,0,0,0,,,419,1764951349923,1764951352259
+1764951356017,Pfa1241e3,Pfa1241e3_baseline,baseline,49,robot_end,,"That's fine, What are your career goals in project management?",,,,3755,False,0,0,0,0,0,0,,,,,
+1764951363542,Pfa1241e3,Pfa1241e3_baseline,baseline,49,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1764951363543,Pfa1241e3,Pfa1241e3_baseline,baseline,50,user_final,i cannot answer,,,,472,,False,0,0,0,0,0,0,20,,,,
+1764951364724,Pfa1241e3,Pfa1241e3_baseline,baseline,50,llm_ready,,,,,,,False,0,0,0,0,0,0,,2167,,,
+1764951365111,Pfa1241e3,Pfa1241e3_baseline,baseline,51,robot_start,,,2573,2573,,,False,0,0,0,0,0,0,,,377,1764951362537,1764951365110
+1764951370366,Pfa1241e3,Pfa1241e3_baseline,baseline,51,robot_end,,"Okay, Thank you for your time today. We appreciate your interest in the position.",,,,5253,False,0,0,0,0,0,0,,,,,
+1764951374188,Pfa1241e3,Pfa1241e3_baseline,baseline,51,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1764951374188,Pfa1241e3,Pfa1241e3_baseline,baseline,52,user_final,thank you goodbye,,,,594,,False,0,0,0,0,0,0,62,,,,
+1764951375264,Pfa1241e3,Pfa1241e3_baseline,baseline,52,llm_ready,,,,,,,False,0,0,0,0,0,0,,2020,,,
+1764951375642,Pfa1241e3,Pfa1241e3_baseline,baseline,53,robot_start,,,2460,2460,,,False,0,0,0,0,0,0,,,372,1764951373182,1764951375642
+1764951378645,Pfa1241e3,Pfa1241e3_baseline,baseline,53,robot_end,,"You're welcome, goodbye! Have a great day!",,,,3000,False,0,0,0,0,0,0,,,,,
+1764951383113,Pfa1241e3,Pfa1241e3_baseline,baseline,53,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1764951383113,Pfa1241e3,Pfa1241e3_baseline,baseline,54,user_final,have a great day,,,,618,,False,0,0,0,0,0,0,0,,,,
+1764951384043,Pfa1241e3,Pfa1241e3_baseline,baseline,54,llm_ready,,,,,,,False,0,0,0,0,0,0,,2038,,,
+1764951384600,Pfa1241e3,Pfa1241e3_baseline,baseline,55,robot_start,,,2492,2492,,,False,0,0,0,0,0,0,,,383,1764951382108,1764951384600

@@ -1,0 +1,94 @@
+timestamp_ms,participant_id,session_id,run_mode,turn_id,event_type,user_text,bot_text,response_time_ms,fto_ms,user_turn_len_ms,robot_turn_len_ms,interrupt_flag,barge_in_stop,false_cutin_flag,barge_in_success_flag,overlap_prev_turn,backchannel_overlap_flag,fallback_flag,asr_final_latency_ms,llm_latency_ms,tts_latency_ms,user_stop_speech,robot_start_speech
+1765799070532,P30787429,P30787429_turntaking,turntaking,1,robot_start,,"Hi, I am Furhat, your interviewer for this position you applied. Are you ready to begin?",519,519,,,False,0,0,0,0,0,0,,,496,1765799070011,1765799070530
+1765799075729,P30787429,P30787429_turntaking,turntaking,1,robot_end,,,,,,5199,False,0,0,0,0,0,0,,,,,
+1765799079334,P30787429,P30787429_turntaking,turntaking,2,user_final,yes i'm ready to begin,,,,1575,,False,0,0,0,0,0,0,,,,,
+1765799081294,P30787429,P30787429_turntaking,turntaking,2,llm_ready,,,,,,,False,0,0,0,0,0,0,,2010,,,
+1765799081692,P30787429,P30787429_turntaking,turntaking,3,robot_start,,"Alright, Can you tell me about your education background?",1955,1955,,,False,0,0,0,0,0,0,,,398,1765799079737,1765799081692
+1765799082588,P30787429,P30787429_turntaking,turntaking,3,backchannel_overlap,,,,,,,False,0,0,0,0,1,0,,,,,
+1765799084654,P30787429,P30787429_turntaking,turntaking,3,robot_end,,,,,,2962,False,0,0,0,0,0,0,,,,,
+1765799088456,P30787429,P30787429_turntaking,turntaking,4,user_final,yes i have a steady computer engineering,,,,2176,,False,0,0,0,0,0,0,,,,,
+1765799090758,P30787429,P30787429_turntaking,turntaking,4,llm_ready,,,,,,,False,0,0,0,0,0,0,,2395,,,
+1765799091466,P30787429,P30787429_turntaking,turntaking,5,robot_start,,"Thanks for sharing, What related work experience do you have?",2574,2574,,,False,0,0,0,0,0,0,,,708,1765799088892,1765799091466
+1765799094500,P30787429,P30787429_turntaking,turntaking,5,robot_end,,,,,,3034,False,0,0,0,0,0,0,,,,,
+1765799099139,P30787429,P30787429_turntaking,turntaking,6,user_final,yes i have worked for a company,,,,2127,,False,0,0,0,0,0,0,10173,,,,
+1765799100838,P30787429,P30787429_turntaking,turntaking,6,llm_ready,,,,,,,False,0,0,0,0,0,0,,1773,,,
+1765799101475,P30787429,P30787429_turntaking,turntaking,7,robot_start,,"I didn't catch that, could you repeat?",12573,12573,,,False,0,0,0,0,0,0,,,627,1765799088892,1765799101465
+1765799104114,P30787429,P30787429_turntaking,turntaking,7,robot_end,,,,,,2649,False,0,0,0,0,0,0,,,,,
+1765799108731,P30787429,P30787429_turntaking,turntaking,8,user_final,i said i have worked for a company,,,,2363,,False,0,0,0,0,0,0,19792,,,,
+1765799110470,P30787429,P30787429_turntaking,turntaking,8,llm_ready,,,,,,,False,0,0,0,0,0,0,,1786,,,
+1765799110872,P30787429,P30787429_turntaking,turntaking,9,robot_start,,"Okay, What specific role did you have there?",21978,21978,,,False,0,0,0,0,0,0,,,400,1765799088892,1765799110870
+1765799113626,P30787429,P30787429_turntaking,turntaking,9,robot_end,,,,,,2756,False,0,0,0,0,0,0,,,,,
+1765799120643,P30787429,P30787429_turntaking,turntaking,10,user_final,i worked there as a software developer and data engineer,,,,3706,,False,0,0,0,0,0,0,,,,,
+1765799122223,P30787429,P30787429_turntaking,turntaking,10,llm_ready,,,,,,,False,0,0,0,0,0,0,,1639,,,
+1765799122577,P30787429,P30787429_turntaking,turntaking,11,robot_start,,"I see, What hard skills did you develop there?",1580,1580,,,False,0,0,0,0,0,0,,,354,1765799120997,1765799122577
+1765799125496,P30787429,P30787429_turntaking,turntaking,11,robot_end,,,,,,2919,False,0,0,0,0,0,0,,,,,
+1765799131873,P30787429,P30787429_turntaking,turntaking,12,user_final,i have programming hard skills and project management,,,,3421,,False,0,0,0,0,0,0,1802,,,,
+1765799133051,P30787429,P30787429_turntaking,turntaking,12,llm_ready,,,,,,,False,0,0,0,0,0,0,,1218,,,
+1765799133430,P30787429,P30787429_turntaking,turntaking,13,robot_start,,"Thanks for sharing, Can you specify programming languages used?",3398,3398,,,False,0,0,0,0,0,0,,,376,1765799130031,1765799133429
+1765799136426,P30787429,P30787429_turntaking,turntaking,13,barge_in_cut,,,,,,,True,1,0,0,0,0,0,,,,,
+1765799136427,P30787429,P30787429_turntaking,turntaking,13,barge_in_success,,,,,,,False,0,0,1,0,0,0,,,,,
+1765799140400,P30787429,P30787429_turntaking,turntaking,14,user_final,could you please repeat your question again,,,,2068,,False,0,0,0,0,0,0,,,,,
+1765799142027,P30787429,P30787429_turntaking,turntaking,14,llm_ready,,,,,,,False,0,0,0,0,0,0,,1685,,,
+1765799142850,P30787429,P30787429_turntaking,turntaking,15,robot_start,,"Sure, what programming languages did you use?",2111,2111,,,False,0,0,0,0,0,0,,,822,1765799140738,1765799142849
+1765799145745,P30787429,P30787429_turntaking,turntaking,15,robot_end,,,,,,2896,False,0,0,0,0,0,0,,,,,
+1765799151069,P30787429,P30787429_turntaking,turntaking,16,user_final,i used,,,,1181,,False,0,0,0,0,0,0,10297,,,,
+1765799152680,P30787429,P30787429_turntaking,turntaking,16,llm_ready,,,,,,,False,0,0,0,0,0,0,,1645,,,
+1765799153068,P30787429,P30787429_turntaking,turntaking,17,robot_start,,"I didn't catch that, could you repeat?",12329,12329,,,False,0,0,0,0,0,0,,,387,1765799140738,1765799153067
+1765799153677,P30787429,P30787429_turntaking,turntaking,17,backchannel_overlap,,,,,,,False,0,0,0,0,1,0,,,,,
+1765799155128,P30787429,P30787429_turntaking,turntaking,17,robot_end,,,,,,2061,False,0,0,0,0,0,0,,,,,
+1765799155522,P30787429,P30787429_turntaking,turntaking,18,user_final,c sharp,,,,,,False,0,0,0,0,0,0,14727,,,,
+1765799157825,P30787429,P30787429_turntaking,turntaking,18,llm_ready,,,,,,,False,0,0,0,0,0,0,,2360,,,
+1765799159031,P30787429,P30787429_turntaking,turntaking,19,user_final,i use c sharp and python,,,,1975,,False,0,0,0,0,0,0,-72,,,,
+1765799161274,P30787429,P30787429_turntaking,turntaking,19,llm_ready,,,,,,,False,0,0,0,0,0,0,,2316,,,
+1765799161728,P30787429,P30787429_turntaking,turntaking,20,robot_start,,"Okay, What internship or project experience do you have?",2697,2697,,,False,0,0,0,0,0,0,,,452,1765799159030,1765799161727
+1765799165281,P30787429,P30787429_turntaking,turntaking,20,robot_end,,,,,,3554,False,0,0,0,0,0,0,,,,,
+1765799172083,P30787429,P30787429_turntaking,turntaking,21,user_final,i didn't catch you could you please explain that,,,,3302,,False,0,0,0,0,0,0,,,,,
+1765799173393,P30787429,P30787429_turntaking,turntaking,22,user_final,what do you mean,,,,667,,False,0,0,0,0,0,0,,,,,
+1765799175339,P30787429,P30787429_turntaking,turntaking,22,llm_ready,,,,,,,False,0,0,0,0,0,0,,2045,,,
+1765799175752,P30787429,P30787429_turntaking,turntaking,23,robot_start,,"Sure, I'm asking about your internship or project experience. Can you share any specific projects you've worked on?",2028,2028,,,False,0,0,0,0,0,0,,,413,1765799173724,1765799175752
+1765799182299,P30787429,P30787429_turntaking,turntaking,23,backchannel_overlap,,,,,,,False,0,0,0,0,1,0,,,,,
+1765799182874,P30787429,P30787429_turntaking,turntaking,23,robot_end,,,,,,7122,False,0,0,0,0,0,0,,,,,
+1765799193611,P30787429,P30787429_turntaking,turntaking,23,llm_ready,,,,,,,False,0,0,0,0,0,0,,20317,,,
+1765799197254,P30787429,P30787429_turntaking,turntaking,24,user_final,yes actually i worked for a company as i said there i was a data engineer and i had to automate something,,,,8887,,False,0,0,0,0,0,0,-27,,,,
+1765799198991,P30787429,P30787429_turntaking,turntaking,24,llm_ready,,,,,,,False,0,0,0,0,0,0,,1764,,,
+1765799201071,P30787429,P30787429_turntaking,turntaking,25,user_final,some projects and i use python as a programming language,,,,3356,,False,0,0,0,0,0,0,,,,,
+1765799202328,P30787429,P30787429_turntaking,turntaking,25,llm_ready,,,,,,,False,0,0,0,0,0,0,,1319,,,
+1765799202669,P30787429,P30787429_turntaking,turntaking,26,robot_start,,"Interesting, what soft skills did you develop during this?",1204,1204,,,False,0,0,0,0,0,0,,,341,1765799201465,1765799202669
+1765799205152,P30787429,P30787429_turntaking,turntaking,26,backchannel_overlap,,,,,,,False,0,0,0,0,1,0,,,,,
+1765799206297,P30787429,P30787429_turntaking,turntaking,26,robot_end,,,,,,3628,False,0,0,0,0,0,0,,,,,
+1765799212241,P30787429,P30787429_turntaking,turntaking,27,user_final,could you please explain me what do you mean with soft skills,,,,3350,,False,0,0,0,0,0,0,,,,,
+1765799214186,P30787429,P30787429_turntaking,turntaking,27,llm_ready,,,,,,,False,0,0,0,0,0,0,,2008,,,
+1765799214587,P30787429,P30787429_turntaking,turntaking,28,robot_start,,I'm asking about skills like teamwork or communication. What soft skills did you enhance in your role?,1988,1988,,,False,0,0,0,0,0,0,,,397,1765799212595,1765799214583
+1765799220710,P30787429,P30787429_turntaking,turntaking,28,robot_end,,,,,,6127,False,0,0,0,0,0,0,,,,,
+1765799224266,P30787429,P30787429_turntaking,turntaking,29,user_final,okay,,,,,,False,0,0,0,0,0,0,11643,,,,
+1765799226350,P30787429,P30787429_turntaking,turntaking,30,user_final,i have teamworks of skills,,,,1758,,False,0,0,0,0,0,0,,,,,
+1765799227738,P30787429,P30787429_turntaking,turntaking,30,llm_ready,,,,,,,False,0,0,0,0,0,0,,1421,,,
+1765799228700,P30787429,P30787429_turntaking,turntaking,31,robot_start,,"Thanks for sharing, how do you approach teamwork?",1981,1981,,,False,0,0,0,0,0,0,,,960,1765799226718,1765799228699
+1765799231475,P30787429,P30787429_turntaking,turntaking,31,robot_end,,,,,,2776,False,0,0,0,0,0,0,,,,,
+1765799237535,P30787429,P30787429_turntaking,turntaking,32,user_final,i don't know i cannot answer to this question,,,,2789,,False,0,0,0,0,0,0,984,,,,
+1765799239233,P30787429,P30787429_turntaking,turntaking,32,llm_ready,,,,,,,False,0,0,0,0,0,0,,1732,,,
+1765799239635,P30787429,P30787429_turntaking,turntaking,33,robot_start,,"Okay, How do you handle conflicts within a team?",3116,3116,,,False,0,0,0,0,0,0,,,399,1765799236517,1765799239633
+1765799242710,P30787429,P30787429_turntaking,turntaking,33,robot_end,,,,,,3077,False,0,0,0,0,0,0,,,,,
+1765799247733,P30787429,P30787429_turntaking,turntaking,34,user_final,i cannot answer to this question,,,,1699,,False,0,0,0,0,0,0,1013,,,,
+1765799249087,P30787429,P30787429_turntaking,turntaking,34,llm_ready,,,,,,,False,0,0,0,0,0,0,,1389,,,
+1765799249600,P30787429,P30787429_turntaking,turntaking,35,robot_start,,"Alright, how do you approach problem-solving in projects?",2914,2914,,,False,0,0,0,0,0,0,,,511,1765799246685,1765799249599
+1765799251494,P30787429,P30787429_turntaking,turntaking,35,backchannel_overlap,,,,,,,False,0,0,0,0,1,0,,,,,
+1765799253010,P30787429,P30787429_turntaking,turntaking,35,robot_end,,,,,,3411,False,0,0,0,0,0,0,,,,,
+1765799257698,P30787429,P30787429_turntaking,turntaking,36,user_final,i cannot answer to this question,,,,1659,,False,0,0,0,0,0,0,10956,,,,
+1765799259115,P30787429,P30787429_turntaking,turntaking,36,llm_ready,,,,,,,False,0,0,0,0,0,0,,1474,,,
+1765799259563,P30787429,P30787429_turntaking,turntaking,37,robot_start,,"No problem, can you describe your communication style?",12877,12877,,,False,0,0,0,0,0,0,,,447,1765799246685,1765799259562
+1765799262870,P30787429,P30787429_turntaking,turntaking,37,robot_end,,,,,,3308,False,0,0,0,0,0,0,,,,,
+1765799267604,P30787429,P30787429_turntaking,turntaking,38,user_final,i cannot answer to this question,,,,1640,,False,0,0,0,0,0,0,859,,,,
+1765799269319,P30787429,P30787429_turntaking,turntaking,38,llm_ready,,,,,,,False,0,0,0,0,0,0,,1792,,,
+1765799269730,P30787429,P30787429_turntaking,turntaking,39,robot_start,,"Okay, let's move on to adaptability. How do you adapt to changing project requirements?",3061,3061,,,False,0,0,0,0,0,0,,,410,1765799266668,1765799269729
+1765799273018,P30787429,P30787429_turntaking,turntaking,39,backchannel_overlap,,,,,,,False,0,0,0,0,1,0,,,,,
+1765799274714,P30787429,P30787429_turntaking,turntaking,39,backchannel_overlap,,,,,,,False,0,0,0,0,1,0,,,,,
+1765799275574,P30787429,P30787429_turntaking,turntaking,39,robot_end,,,,,,5845,False,0,0,0,0,0,0,,,,,
+1765799280504,P30787429,P30787429_turntaking,turntaking,40,user_final,i don't know,,,,763,,False,0,0,0,0,0,0,13798,,,,
+1765799282745,P30787429,P30787429_turntaking,turntaking,40,llm_ready,,,,,,,False,0,0,0,0,0,0,,2279,,,
+1765799283161,P30787429,P30787429_turntaking,turntaking,41,robot_start,,"Alright, how do you prioritize tasks in a project?",16493,16493,,,False,0,0,0,0,0,0,,,416,1765799266668,1765799283161
+1765799286145,P30787429,P30787429_turntaking,turntaking,41,barge_in_cut,,,,,,,True,1,0,0,0,0,0,,,,,
+1765799286145,P30787429,P30787429_turntaking,turntaking,41,barge_in_success,,,,,,,False,0,0,1,0,0,0,,,,,
+1765799289801,P30787429,P30787429_turntaking,turntaking,42,user_final,may i ask you another may i ask you another question,,,,1894,,False,0,0,0,0,0,0,,,,,
+1765799291227,P30787429,P30787429_turntaking,turntaking,42,llm_ready,,,,,,,False,0,0,0,0,0,0,,1459,,,
+1765799291668,P30787429,P30787429_turntaking,turntaking,43,robot_start,,"I appreciate your interest, but let's stay on track. How do you prioritize tasks in a project?",1654,1654,,,False,0,0,0,0,0,0,,,439,1765799290012,1765799291666

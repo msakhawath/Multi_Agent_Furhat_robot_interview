@@ -1,0 +1,6 @@
+model,task_id,task_label,first_token_ms,total_ms,word_count,separator_found,response,error,coherence_1_5,instruction_follow_1_5,notes
+gemma3:1b,warmup,Warm-up question,60308.2,64194.6,24,YES,That’s fantastic! Let’s begin – tell me about a project where you utilized data analysis ||| How did you approach problem-solving in that situation?,,,,
+gemma3:1b,star_probe,STAR behavioral probing,2852.1,6765.4,26,YES,That’s fantastic! What specific machine learning techniques did you utilize in your project ||| Can you elaborate on the challenges you faced during the model’s development?,,,,
+gemma3:1b,weak_answer,Handling a weak answer,2011.8,6081.7,25,YES,That’s perfectly alright! Let’s start with a simple question: Can you describe a project where you applied data analysis to solve a real-world problem? |||,,,,
+gemma3:1b,feedback,Giving feedback,2045.3,6500.7,30,YES,"Okay, that’s perfectly fine! It’s wonderful to hear about your background ||| Can you tell me about a project where you faced a significant challenge and how you overcame it?",,,,
+gemma3:1b,instruction_follow,Instruction following,2011.0,4311.5,15,NO,"Okay, great! Can you describe a visualization you’ve created that effectively communicated a complex dataset?",,,,

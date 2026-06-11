@@ -1,0 +1,199 @@
+timestamp_ms,participant_id,session_id,run_mode,turn_id,event_type,user_text,bot_text,response_time_ms,fto_ms,user_turn_len_ms,robot_turn_len_ms,interrupt_flag,barge_in_stop,false_cutin_flag,barge_in_success_flag,overlap_prev_turn,backchannel_overlap_flag,fallback_flag,asr_final_latency_ms,llm_latency_ms,tts_latency_ms,user_stop_speech,robot_start_speech
+1764944302697,Pa7ea872e,Pa7ea872e_baseline,baseline,0,session_start,,,,,,,False,0,0,0,0,0,0,,,,,
+1764944305206,Pa7ea872e,Pa7ea872e_baseline,baseline,1,robot_start,,,,,,,False,0,0,0,0,0,0,,,1368,,1764944305206
+1764944310775,Pa7ea872e,Pa7ea872e_baseline,baseline,1,robot_end,,"Hi, I am Furhat, your interviewer for this position you applied. Are you ready to begin?",,,,5563,False,0,0,0,0,0,0,,,,,
+1764944316316,Pa7ea872e,Pa7ea872e_baseline,baseline,1,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1764944316316,Pa7ea872e,Pa7ea872e_baseline,baseline,2,user_final,oh yes i'm ready to begin let's go,,,,2257,,False,0,0,0,0,0,0,0,,,,
+1764944317325,Pa7ea872e,Pa7ea872e_baseline,baseline,2,llm_ready,,,,,,,False,0,0,0,0,0,0,,2094,,,
+1764944317818,Pa7ea872e,Pa7ea872e_baseline,baseline,3,robot_start,,,2505,2505,,,False,0,0,0,0,0,0,,,484,1764944315313,1764944317818
+1764944321784,Pa7ea872e,Pa7ea872e_baseline,baseline,3,robot_end,,"Alright, What is your educational background in project management?",,,,3957,False,0,0,0,0,0,0,,,,,
+1764944327810,Pa7ea872e,Pa7ea872e_baseline,baseline,3,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1764944327810,Pa7ea872e,Pa7ea872e_baseline,baseline,4,user_final,master degree in data science,,,,983,,False,0,0,0,0,0,0,0,,,,
+1764944328886,Pa7ea872e,Pa7ea872e_baseline,baseline,4,llm_ready,,,,,,,False,0,0,0,0,0,0,,2164,,,
+1764944329334,Pa7ea872e,Pa7ea872e_baseline,baseline,5,robot_start,,,2530,2530,,,False,0,0,0,0,0,0,,,443,1764944326804,1764944329334
+1764944332833,Pa7ea872e,Pa7ea872e_baseline,baseline,5,robot_end,,"That's great, how does it relate to project management?",,,,3494,False,0,0,0,0,0,0,,,,,
+1764944338521,Pa7ea872e,Pa7ea872e_baseline,baseline,5,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1764944338521,Pa7ea872e,Pa7ea872e_baseline,baseline,6,user_final,i had a project management course during my study,,,,2546,,False,0,0,0,0,0,0,0,,,,
+1764944339375,Pa7ea872e,Pa7ea872e_baseline,baseline,6,llm_ready,,,,,,,False,0,0,0,0,0,0,,1961,,,
+1764944340046,Pa7ea872e,Pa7ea872e_baseline,baseline,7,robot_start,,,2529,2529,,,False,0,0,0,0,0,0,,,660,1764944337517,1764944340046
+1764944343283,Pa7ea872e,Pa7ea872e_baseline,baseline,7,robot_end,,"I see, What related work experience do you have?",,,,3231,False,0,0,0,0,0,0,,,,,
+1764944348145,Pa7ea872e,Pa7ea872e_baseline,baseline,7,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1764944352128,Pa7ea872e,Pa7ea872e_baseline,baseline,8,user_final,we had to define a project and use project management approach,,,,,,False,0,0,0,0,0,0,,,,,
+1764944353202,Pa7ea872e,Pa7ea872e_baseline,baseline,8,llm_ready,,,,,,,False,0,0,0,0,0,0,,1074,,,
+1764944353664,Pa7ea872e,Pa7ea872e_baseline,baseline,9,robot_start,,,,,,,False,0,0,0,0,0,0,,,457,,1764944353664
+1764944356359,Pa7ea872e,Pa7ea872e_baseline,baseline,9,robot_end,,"Okay, Can you share more about that project?",,,,2690,False,0,0,0,0,0,0,,,,,
+1764944360633,Pa7ea872e,Pa7ea872e_baseline,baseline,9,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1764944366098,Pa7ea872e,Pa7ea872e_baseline,baseline,10,user_final,yes that was a project and we had to use github and define,,,,6348,,False,0,0,0,0,0,0,1006,,,,
+1764944366962,Pa7ea872e,Pa7ea872e_baseline,baseline,10,llm_ready,,,,,,,False,0,0,0,0,0,0,,864,,,
+1764944367427,Pa7ea872e,Pa7ea872e_baseline,baseline,11,robot_start,,,2335,2335,,,False,0,0,0,0,0,0,,,461,1764944365092,1764944367427
+1764944371493,Pa7ea872e,Pa7ea872e_baseline,baseline,11,robot_end,,"Alright, What specific project management approach did you use?",,,,4062,False,0,0,0,0,0,0,,,,,
+1764944388498,Pa7ea872e,Pa7ea872e_baseline,baseline,11,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1764944388498,Pa7ea872e,Pa7ea872e_baseline,baseline,12,user_final,i used agile,,,,616,,False,0,0,0,0,0,0,473,,,,
+1764944389453,Pa7ea872e,Pa7ea872e_baseline,baseline,12,llm_ready,,,,,,,False,0,0,0,0,0,0,,1488,,,
+1764944389889,Pa7ea872e,Pa7ea872e_baseline,baseline,13,robot_start,,,2397,2397,,,False,0,0,0,0,0,0,,,431,1764944387492,1764944389889
+1764944393516,Pa7ea872e,Pa7ea872e_baseline,baseline,13,robot_end,,"Sounds good, what Agile practices did you implement?",,,,3625,False,0,0,0,0,0,0,,,,,
+1764944405854,Pa7ea872e,Pa7ea872e_baseline,baseline,13,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1764944405854,Pa7ea872e,Pa7ea872e_baseline,baseline,14,user_final,i followed the iterative and flexibility of agile,,,,3102,,False,0,0,0,0,0,0,204,,,,
+1764944406753,Pa7ea872e,Pa7ea872e_baseline,baseline,14,llm_ready,,,,,,,False,0,0,0,0,0,0,,1698,,,
+1764944407144,Pa7ea872e,Pa7ea872e_baseline,baseline,15,robot_start,,,2293,2293,,,False,0,0,0,0,0,0,,,382,1764944404851,1764944407144
+1764944410586,Pa7ea872e,Pa7ea872e_baseline,baseline,15,robot_end,,"Interesting, how do you prioritize tasks in Agile?",,,,3439,False,0,0,0,0,0,0,,,,,
+1764944418231,Pa7ea872e,Pa7ea872e_baseline,baseline,15,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1764944420568,Pa7ea872e,Pa7ea872e_baseline,baseline,16,user_final,the most important at first and then,,,,2708,,False,0,0,0,0,0,0,921,,,,
+1764944421468,Pa7ea872e,Pa7ea872e_baseline,baseline,16,llm_ready,,,,,,,False,0,0,0,0,0,0,,900,,,
+1764944421903,Pa7ea872e,Pa7ea872e_baseline,baseline,17,robot_start,,,2256,2256,,,False,0,0,0,0,0,0,,,428,1764944419647,1764944421903
+1764944424464,Pa7ea872e,Pa7ea872e_baseline,baseline,17,robot_end,,"I see, can you give an example of that?",,,,2558,False,0,0,0,0,0,0,,,,,
+1764944428157,Pa7ea872e,Pa7ea872e_baseline,baseline,17,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1764944429883,Pa7ea872e,Pa7ea872e_baseline,baseline,18,user_final,yes i had to implement i had to implement a module,,,,3713,,False,0,0,0,0,0,0,0,,,,
+1764944431032,Pa7ea872e,Pa7ea872e_baseline,baseline,18,llm_ready,,,,,,,False,0,0,0,0,0,0,,1149,,,
+1764944431506,Pa7ea872e,Pa7ea872e_baseline,baseline,19,robot_start,,,1621,1621,,,False,0,0,0,0,0,0,,,467,1764944429883,1764944431504
+1764944435264,Pa7ea872e,Pa7ea872e_baseline,baseline,19,robot_end,,"Okay, What challenges did you face during implementation?",,,,3750,False,0,0,0,0,0,0,,,,,
+1764944448145,Pa7ea872e,Pa7ea872e_baseline,baseline,19,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1764944448145,Pa7ea872e,Pa7ea872e_baseline,baseline,20,user_final,and deliver the task on time,,,,2818,,False,0,0,0,0,0,0,0,,,,
+1764944449133,Pa7ea872e,Pa7ea872e_baseline,baseline,20,llm_ready,,,,,,,False,0,0,0,0,0,0,,2013,,,
+1764944449596,Pa7ea872e,Pa7ea872e_baseline,baseline,21,robot_start,,,2455,2455,,,False,0,0,0,0,0,0,,,454,1764944447141,1764944449596
+1764944452421,Pa7ea872e,Pa7ea872e_baseline,baseline,21,robot_end,,"Alright, How did you overcome those challenges?",,,,2818,False,0,0,0,0,0,0,,,,,
+1764944459423,Pa7ea872e,Pa7ea872e_baseline,baseline,21,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1764944464106,Pa7ea872e,Pa7ea872e_baseline,baseline,22,user_final,yes i try to be a little bit real and sometimes,,,,6099,,False,0,0,0,0,0,0,1400,,,,
+1764944465178,Pa7ea872e,Pa7ea872e_baseline,baseline,22,llm_ready,,,,,,,False,0,0,0,0,0,0,,1072,,,
+1764944465634,Pa7ea872e,Pa7ea872e_baseline,baseline,23,robot_start,,,2928,2928,,,False,0,0,0,0,0,0,,,452,1764944462706,1764944465634
+1764944468702,Pa7ea872e,Pa7ea872e_baseline,baseline,23,robot_end,,"I see, did you communicate with your team about it?",,,,3064,False,0,0,0,0,0,0,,,,,
+1764944475150,Pa7ea872e,Pa7ea872e_baseline,baseline,23,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1764944475150,Pa7ea872e,Pa7ea872e_baseline,baseline,24,user_final,i was alone we haven't the team,,,,2197,,False,0,0,0,0,0,0,574,,,,
+1764944476105,Pa7ea872e,Pa7ea872e_baseline,baseline,24,llm_ready,,,,,,,False,0,0,0,0,0,0,,1386,,,
+1764944476720,Pa7ea872e,Pa7ea872e_baseline,baseline,25,robot_start,,,2575,2575,,,False,0,0,0,0,0,0,,,610,1764944474145,1764944476720
+1764944479913,Pa7ea872e,Pa7ea872e_baseline,baseline,25,robot_end,,"Okay, How do you handle tight project deadlines?",,,,3185,False,0,0,0,0,0,0,,,,,
+1764944486891,Pa7ea872e,Pa7ea872e_baseline,baseline,25,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1764944486892,Pa7ea872e,Pa7ea872e_baseline,baseline,26,user_final,what do you mean type project deadlines,,,,1783,,False,0,0,0,0,0,0,20,,,,
+1764944488013,Pa7ea872e,Pa7ea872e_baseline,baseline,26,llm_ready,,,,,,,False,0,0,0,0,0,0,,2107,,,
+1764944488372,Pa7ea872e,Pa7ea872e_baseline,baseline,27,robot_start,,,2486,2486,,,False,0,0,0,0,0,0,,,353,1764944485886,1764944488372
+1764944493187,Pa7ea872e,Pa7ea872e_baseline,baseline,27,robot_end,,"I mean, how do you manage time constraints? Can you provide an example?",,,,4811,False,0,0,0,0,0,0,,,,,
+1764944499592,Pa7ea872e,Pa7ea872e_baseline,baseline,27,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1764944499594,Pa7ea872e,Pa7ea872e_baseline,baseline,28,user_final,no i cannot,,,,472,,False,0,0,0,0,0,0,884,,,,
+1764944500461,Pa7ea872e,Pa7ea872e_baseline,baseline,28,llm_ready,,,,,,,False,0,0,0,0,0,0,,992,,,
+1764944501130,Pa7ea872e,Pa7ea872e_baseline,baseline,29,robot_start,,,2545,2545,,,False,0,0,0,0,0,0,,,657,1764944498585,1764944501130
+1764944504946,Pa7ea872e,Pa7ea872e_baseline,baseline,29,robot_end,,"Alright, let's move on. What are your key soft skills?",,,,3815,False,0,0,0,0,0,0,,,,,
+1764944511680,Pa7ea872e,Pa7ea872e_baseline,baseline,29,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1764944511680,Pa7ea872e,Pa7ea872e_baseline,baseline,30,user_final,one of my key soft skills is teamwork,,,,2258,,False,0,0,0,0,0,0,185,,,,
+1764944512656,Pa7ea872e,Pa7ea872e_baseline,baseline,30,llm_ready,,,,,,,False,0,0,0,0,0,0,,1798,,,
+1764944513031,Pa7ea872e,Pa7ea872e_baseline,baseline,31,robot_start,,,2358,2358,,,False,0,0,0,0,0,0,,,363,1764944510673,1764944513031
+1764944516040,Pa7ea872e,Pa7ea872e_baseline,baseline,31,robot_end,,"That's great, how do you contribute to a team?",,,,3005,False,0,0,0,0,0,0,,,,,
+1764944522568,Pa7ea872e,Pa7ea872e_baseline,baseline,31,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1764944522568,Pa7ea872e,Pa7ea872e_baseline,baseline,32,user_final,by regular meeting,,,,699,,False,0,0,0,0,0,0,0,,,,
+1764944523618,Pa7ea872e,Pa7ea872e_baseline,baseline,32,llm_ready,,,,,,,False,0,0,0,0,0,0,,2057,,,
+1764944524429,Pa7ea872e,Pa7ea872e_baseline,baseline,33,robot_start,,,2868,2868,,,False,0,0,0,0,0,0,,,806,1764944521561,1764944524429
+1764944527512,Pa7ea872e,Pa7ea872e_baseline,baseline,33,robot_end,,"Okay, How do you handle conflicts within the team?",,,,3074,False,0,0,0,0,0,0,,,,,
+1764944531723,Pa7ea872e,Pa7ea872e_baseline,baseline,33,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1764944531723,Pa7ea872e,Pa7ea872e_baseline,baseline,34,user_final,when something happened,,,,800,,False,0,0,0,0,0,0,0,,,,
+1764944532569,Pa7ea872e,Pa7ea872e_baseline,baseline,34,llm_ready,,,,,,,False,0,0,0,0,0,0,,1938,,,
+1764944532997,Pa7ea872e,Pa7ea872e_baseline,baseline,35,robot_start,,,2283,2283,,,False,0,0,0,0,0,0,,,422,1764944530714,1764944532997
+1764944535886,Pa7ea872e,Pa7ea872e_baseline,baseline,35,robot_end,,"Alright, can you provide a specific example?",,,,2883,False,0,0,0,0,0,0,,,,,
+1764944541491,Pa7ea872e,Pa7ea872e_baseline,baseline,35,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1764944561667,Pa7ea872e,Pa7ea872e_baseline,baseline,36,user_final,yes one during my project there was an issues and i tried to be change the system and we find a solution by talking about the problem and finding a solution,,,,21797,,False,0,0,0,0,0,0,0,,,,
+1764944562672,Pa7ea872e,Pa7ea872e_baseline,baseline,36,llm_ready,,,,,,,False,0,0,0,0,0,0,,1005,,,
+1764944563054,Pa7ea872e,Pa7ea872e_baseline,baseline,37,robot_start,,,1387,1387,,,False,0,0,0,0,0,0,,,373,1764944561667,1764944563054
+1764944568255,Pa7ea872e,Pa7ea872e_baseline,baseline,37,robot_end,,"I see, communication is key. How do you ensure everyone is on the same page?",,,,5198,False,0,0,0,0,0,0,,,,,
+1764944584120,Pa7ea872e,Pa7ea872e_baseline,baseline,37,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1764944584120,Pa7ea872e,Pa7ea872e_baseline,baseline,38,user_final,i didn't catch you could you please clarify your question,,,,2629,,False,0,0,0,0,0,0,0,,,,
+1764944585478,Pa7ea872e,Pa7ea872e_baseline,baseline,38,llm_ready,,,,,,,False,0,0,0,0,0,0,,2407,,,
+1764944586030,Pa7ea872e,Pa7ea872e_baseline,baseline,39,robot_start,,,2917,2917,,,False,0,0,0,0,0,0,,,545,1764944583113,1764944586030
+1764944590798,Pa7ea872e,Pa7ea872e_baseline,baseline,39,robot_end,,"Sure, how do you keep team members informed? Do you use any tools for this?",,,,4763,False,0,0,0,0,0,0,,,,,
+1764944599296,Pa7ea872e,Pa7ea872e_baseline,baseline,39,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1764944599296,Pa7ea872e,Pa7ea872e_baseline,baseline,40,user_final,microsoft project,,,,369,,False,0,0,0,0,0,0,0,,,,
+1764944600273,Pa7ea872e,Pa7ea872e_baseline,baseline,40,llm_ready,,,,,,,False,0,0,0,0,0,0,,2082,,,
+1764944600627,Pa7ea872e,Pa7ea872e_baseline,baseline,41,robot_start,,,2334,2334,,,False,0,0,0,0,0,0,,,345,1764944598293,1764944600627
+1764944603715,Pa7ea872e,Pa7ea872e_baseline,baseline,41,robot_end,,"Alright, do you have experience with Gantt charts?",,,,3076,False,0,0,0,0,0,0,,,,,
+1764944610077,Pa7ea872e,Pa7ea872e_baseline,baseline,41,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1764944610078,Pa7ea872e,Pa7ea872e_baseline,baseline,42,user_final,yes i have experience this gantt chart and my learning stones,,,,3570,,False,0,0,0,0,0,0,61,,,,
+1764944610979,Pa7ea872e,Pa7ea872e_baseline,baseline,42,llm_ready,,,,,,,False,0,0,0,0,0,0,,1846,,,
+1764944611630,Pa7ea872e,Pa7ea872e_baseline,baseline,43,robot_start,,,2558,2558,,,False,0,0,0,0,0,0,,,645,1764944609072,1764944611630
+1764944615078,Pa7ea872e,Pa7ea872e_baseline,baseline,43,robot_end,,"Okay, how do you use Gantt charts for project tracking?",,,,3439,False,0,0,0,0,0,0,,,,,
+1764944626074,Pa7ea872e,Pa7ea872e_baseline,baseline,43,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1764944626176,Pa7ea872e,Pa7ea872e_baseline,baseline,44,user_final,gantt chart we use gantt chart to implement myelin stones and when a task is done we can,,,,5745,,False,0,0,0,0,0,0,1106,,,,
+1764944627793,Pa7ea872e,Pa7ea872e_baseline,baseline,44,llm_ready,,,,,,,False,0,0,0,0,0,0,,1617,,,
+1764944628577,Pa7ea872e,Pa7ea872e_baseline,baseline,45,robot_start,,,3507,3507,,,False,0,0,0,0,0,0,,,776,1764944625070,1764944628577
+1764944635716,Pa7ea872e,Pa7ea872e_baseline,baseline,45,robot_end,,"Okay, how do you use Gantt charts for project tracking? I see, how do you handle changes to the project scope?",,,,7135,False,0,0,0,0,0,0,,,,,
+1764944642577,Pa7ea872e,Pa7ea872e_baseline,baseline,45,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1764944642577,Pa7ea872e,Pa7ea872e_baseline,baseline,46,user_final,i didn't catch your question,,,,1067,,False,0,0,0,0,0,0,0,,,,
+1764944643504,Pa7ea872e,Pa7ea872e_baseline,baseline,46,llm_ready,,,,,,,False,0,0,0,0,0,0,,1936,,,
+1764944644165,Pa7ea872e,Pa7ea872e_baseline,baseline,47,robot_start,,,2597,2597,,,False,0,0,0,0,0,0,,,654,1764944641568,1764944644165
+1764944648614,Pa7ea872e,Pa7ea872e_baseline,baseline,47,robot_end,,I apologize for that. How do you handle changes to the project scope?,,,,4445,False,0,0,0,0,0,0,,,,,
+1764944654295,Pa7ea872e,Pa7ea872e_baseline,baseline,47,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1764944654296,Pa7ea872e,Pa7ea872e_baseline,baseline,48,user_final,would you please cry for your question,,,,1316,,False,0,0,0,0,0,0,42,,,,
+1764944656173,Pa7ea872e,Pa7ea872e_baseline,baseline,48,llm_ready,,,,,,,False,0,0,0,0,0,0,,2840,,,
+1764944656735,Pa7ea872e,Pa7ea872e_baseline,baseline,49,robot_start,,,3444,3444,,,False,0,0,0,0,0,0,,,556,1764944653291,1764944656735
+1764944661753,Pa7ea872e,Pa7ea872e_baseline,baseline,49,robot_end,,"Sure, how do you manage changes to the project scope? What steps do you take?",,,,5013,False,0,0,0,0,0,0,,,,,
+1764944672578,Pa7ea872e,Pa7ea872e_baseline,baseline,49,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1764944672578,Pa7ea872e,Pa7ea872e_baseline,baseline,50,user_final,i don't know i cannot answer to this question,,,,1991,,False,0,0,0,0,0,0,0,,,,
+1764944673723,Pa7ea872e,Pa7ea872e_baseline,baseline,50,llm_ready,,,,,,,False,0,0,0,0,0,0,,2150,,,
+1764944674305,Pa7ea872e,Pa7ea872e_baseline,baseline,51,robot_start,,,2732,2732,,,False,0,0,0,0,0,0,,,572,1764944671573,1764944674305
+1764944679133,Pa7ea872e,Pa7ea872e_baseline,baseline,51,robot_end,,"Alright, let's move on. How do you monitor risks and issues in a project?",,,,4823,False,0,0,0,0,0,0,,,,,
+1764944684999,Pa7ea872e,Pa7ea872e_baseline,baseline,51,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1764944691365,Pa7ea872e,Pa7ea872e_baseline,baseline,52,user_final,regular monitoring we have to monitor analyze the risk and monitor the task during the implementation phase,,,,,,False,0,0,0,0,0,0,,,,,
+1764944692461,Pa7ea872e,Pa7ea872e_baseline,baseline,52,llm_ready,,,,,,,False,0,0,0,0,0,0,,1097,,,
+1764944692998,Pa7ea872e,Pa7ea872e_baseline,baseline,53,robot_start,,,,,,,False,0,0,0,0,0,0,,,532,,1764944692998
+1764944696456,Pa7ea872e,Pa7ea872e_baseline,baseline,53,robot_end,,"Okay, What specific methods do you use for monitoring?",,,,3452,False,0,0,0,0,0,0,,,,,
+1764944704440,Pa7ea872e,Pa7ea872e_baseline,baseline,53,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1764944704442,Pa7ea872e,Pa7ea872e_baseline,baseline,54,user_final,could you please give me an example,,,,1296,,False,0,0,0,0,0,0,0,,,,
+1764944705656,Pa7ea872e,Pa7ea872e_baseline,baseline,54,llm_ready,,,,,,,False,0,0,0,0,0,0,,2326,,,
+1764944706084,Pa7ea872e,Pa7ea872e_baseline,baseline,55,robot_start,,,2651,2651,,,False,0,0,0,0,0,0,,,422,1764944703433,1764944706084
+1764944713611,Pa7ea872e,Pa7ea872e_baseline,baseline,55,robot_end,,"Sure, an example could be using risk assessment matrices. How do you communicate project progress to stakeholders?",,,,7518,False,0,0,0,0,0,0,,,,,
+1764944729474,Pa7ea872e,Pa7ea872e_baseline,baseline,55,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1764944729474,Pa7ea872e,Pa7ea872e_baseline,baseline,56,user_final,when a task is done,,,,802,,False,0,0,0,0,0,0,20,,,,
+1764944730633,Pa7ea872e,Pa7ea872e_baseline,baseline,56,llm_ready,,,,,,,False,0,0,0,0,0,0,,2146,,,
+1764944731122,Pa7ea872e,Pa7ea872e_baseline,baseline,57,robot_start,,,2655,2655,,,False,0,0,0,0,0,0,,,481,1764944728467,1764944731122
+1764944735011,Pa7ea872e,Pa7ea872e_baseline,baseline,57,robot_end,,"Alright, how frequently do you update stakeholders on progress?",,,,3881,False,0,0,0,0,0,0,,,,,
+1764944737104,Pa7ea872e,Pa7ea872e_baseline,baseline,57,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1764944737104,Pa7ea872e,Pa7ea872e_baseline,baseline,58,user_final,i tried always,,,,575,,False,0,0,0,0,0,0,185,,,,
+1764944738229,Pa7ea872e,Pa7ea872e_baseline,baseline,58,llm_ready,,,,,,,False,0,0,0,0,0,0,,1945,,,
+1764944738782,Pa7ea872e,Pa7ea872e_baseline,baseline,59,robot_start,,,2683,2683,,,False,0,0,0,0,0,0,,,546,1764944736099,1764944738782
+1764944742276,Pa7ea872e,Pa7ea872e_baseline,baseline,59,robot_end,,"Okay, What metrics do you use to measure project success?",,,,3490,False,0,0,0,0,0,0,,,,,
+1764944752383,Pa7ea872e,Pa7ea872e_baseline,baseline,59,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1764944752383,Pa7ea872e,Pa7ea872e_baseline,baseline,60,user_final,based on,,,,1830,,False,0,0,0,0,0,0,0,,,,
+1764944753556,Pa7ea872e,Pa7ea872e_baseline,baseline,60,llm_ready,,,,,,,False,0,0,0,0,0,0,,9963,,,
+1764944753963,Pa7ea872e,Pa7ea872e_baseline,baseline,61,robot_start,,,2586,2586,,,False,0,0,0,0,0,0,,,396,1764944751377,1764944753963
+1764944759170,Pa7ea872e,Pa7ea872e_baseline,baseline,61,robot_end,,I apologize for that oversight. What metrics do you use to measure project success?,,,,5201,False,0,0,0,0,0,0,,,,,
+1764944761574,Pa7ea872e,Pa7ea872e_baseline,baseline,61,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1764944761574,Pa7ea872e,Pa7ea872e_baseline,baseline,62,user_final,when a project or task meets its delivery,,,,926,,False,0,0,0,0,0,0,0,,,,
+1764944762906,Pa7ea872e,Pa7ea872e_baseline,baseline,62,llm_ready,,,,,,,False,0,0,0,0,0,0,,2418,,,
+1764944763282,Pa7ea872e,Pa7ea872e_baseline,baseline,63,robot_start,,,2712,2712,,,False,0,0,0,0,0,0,,,369,1764944760570,1764944763282
+1764944768422,Pa7ea872e,Pa7ea872e_baseline,baseline,63,robot_end,,"Alright, how do you define success for a project? What criteria do you consider?",,,,5134,False,0,0,0,0,0,0,,,,,
+1764944775321,Pa7ea872e,Pa7ea872e_baseline,baseline,63,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1764944775322,Pa7ea872e,Pa7ea872e_baseline,baseline,64,user_final,when a task is delivered on time and finish on time,,,,3390,,False,0,0,0,0,0,0,123,,,,
+1764944776228,Pa7ea872e,Pa7ea872e_baseline,baseline,64,llm_ready,,,,,,,False,0,0,0,0,0,0,,1794,,,
+1764944776900,Pa7ea872e,Pa7ea872e_baseline,baseline,65,robot_start,,,2589,2589,,,False,0,0,0,0,0,0,,,665,1764944774311,1764944776900
+1764944782297,Pa7ea872e,Pa7ea872e_baseline,baseline,65,robot_end,,"Okay, that’s a good perspective. What are your career goals in project management?",,,,5388,False,0,0,0,0,0,0,,,,,
+1764944788992,Pa7ea872e,Pa7ea872e_baseline,baseline,65,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1764944788992,Pa7ea872e,Pa7ea872e_baseline,baseline,66,user_final,improve my skills tough and hard skills in project management,,,,2570,,False,0,0,0,0,0,0,1005,,,,
+1764944790090,Pa7ea872e,Pa7ea872e_baseline,baseline,66,llm_ready,,,,,,,False,0,0,0,0,0,0,,1098,,,
+1764944790448,Pa7ea872e,Pa7ea872e_baseline,baseline,67,robot_start,,,2461,2461,,,False,0,0,0,0,0,0,,,351,1764944787987,1764944790448
+1764944795016,Pa7ea872e,Pa7ea872e_baseline,baseline,67,robot_end,,"Alright, that sounds ambitious. How do you plan to achieve that?",,,,4562,False,0,0,0,0,0,0,,,,,
+1764944804586,Pa7ea872e,Pa7ea872e_baseline,baseline,67,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1764944806432,Pa7ea872e,Pa7ea872e_baseline,baseline,68,user_final,consistency learning and practicing and also using them in a real project,,,,5689,,False,0,0,0,0,0,0,1045,,,,
+1764944807455,Pa7ea872e,Pa7ea872e_baseline,baseline,68,llm_ready,,,,,,,False,0,0,0,0,0,0,,1023,,,
+1764944809280,Pa7ea872e,Pa7ea872e_baseline,baseline,69,robot_start,,,3893,3893,,,False,0,0,0,0,0,0,,,1820,1764944805387,1764944809280
+1764944812420,Pa7ea872e,Pa7ea872e_baseline,baseline,69,robot_end,,"Sounds good, Thank you for sharing your thoughts today.",,,,3138,False,0,0,0,0,0,0,,,,,
+1764944818678,Pa7ea872e,Pa7ea872e_baseline,baseline,69,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1764944818679,Pa7ea872e,Pa7ea872e_baseline,baseline,70,user_final,what do you mean,,,,289,,False,0,0,0,0,0,0,41,,,,
+1764944819908,Pa7ea872e,Pa7ea872e_baseline,baseline,70,llm_ready,,,,,,,False,0,0,0,0,0,0,,2195,,,
+1764944820344,Pa7ea872e,Pa7ea872e_baseline,baseline,71,robot_start,,,2672,2672,,,False,0,0,0,0,0,0,,,431,1764944817672,1764944820344
+1764944825532,Pa7ea872e,Pa7ea872e_baseline,baseline,71,robot_end,,"I mean, the interview is coming to an end. Thank you for your time and insights today.",,,,5185,False,0,0,0,0,0,0,,,,,
+1764944828939,Pa7ea872e,Pa7ea872e_baseline,baseline,71,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1764944829781,Pa7ea872e,Pa7ea872e_baseline,baseline,72,user_final,would you please,,,,370,,False,0,0,0,0,0,0,1850,,,,
+1764944831429,Pa7ea872e,Pa7ea872e_baseline,baseline,72,llm_ready,,,,,,,False,0,0,0,0,0,0,,1648,,,
+1764944831836,Pa7ea872e,Pa7ea872e_baseline,baseline,73,robot_start,,,3905,3905,,,False,0,0,0,0,0,0,,,403,1764944827931,1764944831836
+1764944836776,Pa7ea872e,Pa7ea872e_baseline,baseline,73,robot_end,,"I mean, the interview is coming to an end. Thank you for your time and insights today.",,,,4926,False,0,0,0,0,0,0,,,,,
+1764944843693,Pa7ea872e,Pa7ea872e_baseline,baseline,73,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1764944843693,Pa7ea872e,Pa7ea872e_baseline,baseline,74,user_final,could you please tell me a little bit about their job role,,,,3897,,False,0,0,0,0,0,0,660,,,,
+1764944845282,Pa7ea872e,Pa7ea872e_baseline,baseline,74,llm_ready,,,,,,,False,0,0,0,0,0,0,,1939,,,
+1764944845762,Pa7ea872e,Pa7ea872e_baseline,baseline,75,robot_start,,,3079,3079,,,False,0,0,0,0,0,0,,,347,1764944842683,1764944845762
+1764944855140,Pa7ea872e,Pa7ea872e_baseline,baseline,75,robot_end,,"Sure, the role involves supporting project planning and execution You'll manage project scope, time, cost, and track milestones Shall we continue?",,,,9373,False,0,0,0,0,0,0,,,,,
+1764944858689,Pa7ea872e,Pa7ea872e_baseline,baseline,75,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1764944858689,Pa7ea872e,Pa7ea872e_baseline,baseline,76,user_final,yeah please continue,,,,513,,False,0,0,0,0,0,0,225,,,,
+1764944860475,Pa7ea872e,Pa7ea872e_baseline,baseline,76,llm_ready,,,,,,,False,0,0,0,0,0,0,,2567,,,
+1764944861435,Pa7ea872e,Pa7ea872e_baseline,baseline,77,robot_start,,,3752,3752,,,False,0,0,0,0,0,0,,,630,1764944857683,1764944861435
+1764944870463,Pa7ea872e,Pa7ea872e_baseline,baseline,77,robot_end,,"You will coordinate with stakeholders and monitor risks/issues Additionally, you'll handle change control and report progress Thank you for your interest in the position",,,,9018,False,0,0,0,0,0,0,,,,,
+1764944877767,Pa7ea872e,Pa7ea872e_baseline,baseline,77,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1764944877769,Pa7ea872e,Pa7ea872e_baseline,baseline,78,user_final,thank you goodbye,,,,635,,False,0,0,0,0,0,0,42,,,,
+1764944878800,Pa7ea872e,Pa7ea872e_baseline,baseline,78,llm_ready,,,,,,,False,0,0,0,0,0,0,,2000,,,
+1764944879583,Pa7ea872e,Pa7ea872e_baseline,baseline,79,robot_start,,,2825,2825,,,False,0,0,0,0,0,0,,,779,1764944876758,1764944879583
+1764944882965,Pa7ea872e,Pa7ea872e_baseline,baseline,79,robot_end,,"You're welcome! Goodbye, and best of luck!",,,,3368,False,0,0,0,0,0,0,,,,,

@@ -1,0 +1,17 @@
+timestamp_ms,participant_id,session_id,run_mode,turn_id,event_type,user_text,bot_text,response_time_ms,fto_ms,user_turn_len_ms,robot_turn_len_ms,interrupt_flag,barge_in_stop,false_cutin_flag,barge_in_success_flag,overlap_prev_turn,backchannel_overlap_flag,fallback_flag,asr_final_latency_ms,llm_latency_ms,tts_latency_ms,user_stop_speech,robot_start_speech
+1765117870041,P9dab24cd,P9dab24cd_turntaking,turntaking,1,robot_start,,"Hi, I am Furhat, your interviewer for this position you applied. Are you ready to begin?",367,367,,,False,0,0,0,0,0,0,,,360,1765117869674,1765117870041
+1765117875622,P9dab24cd,P9dab24cd_turntaking,turntaking,1,robot_end,,,,,,5581,False,0,0,0,0,0,0,,,,,
+1765117880014,P9dab24cd,P9dab24cd_turntaking,turntaking,1,llm_ready,,,,,,,False,0,0,0,0,0,0,,1358,,,
+1765117881321,P9dab24cd,P9dab24cd_turntaking,turntaking,2,user_final,hi yes thank you for your invitation i'm ready to begin,,,,3422,,False,0,0,0,0,0,0,-11,,,,
+1765117881735,P9dab24cd,P9dab24cd_turntaking,turntaking,2,llm_ready,,,,,,,False,0,0,0,0,0,0,,425,,,
+1765117882122,P9dab24cd,P9dab24cd_turntaking,turntaking,3,robot_start,,"Alright, Can you tell me about your education?",800,800,,,False,0,0,0,0,0,0,,,386,1765117881321,1765117882121
+1765117884651,P9dab24cd,P9dab24cd_turntaking,turntaking,3,robot_end,,,,,,2530,False,0,0,0,0,0,0,,,,,
+1765117889259,P9dab24cd,P9dab24cd_turntaking,turntaking,4,user_final,yes i have obtained a master's degree in data science,,,,2839,,False,0,0,0,0,0,0,172,,,,
+1765117890308,P9dab24cd,P9dab24cd_turntaking,turntaking,4,llm_ready,,,,,,,False,0,0,0,0,0,0,,1064,,,
+1765117890678,P9dab24cd,P9dab24cd_turntaking,turntaking,5,robot_start,,"Sounds good, What relevant work experience do you have?",1605,1605,,,False,0,0,0,0,0,0,,,368,1765117889072,1765117890677
+1765117894551,P9dab24cd,P9dab24cd_turntaking,turntaking,5,robot_end,,,,,,3874,False,0,0,0,0,0,0,,,,,
+1765117900391,P9dab24cd,P9dab24cd_turntaking,turntaking,5,llm_ready,,,,,,,False,0,0,0,0,0,0,,11147,,,
+1765117902023,P9dab24cd,P9dab24cd_turntaking,turntaking,5,llm_ready,,,,,,,False,0,0,0,0,0,0,,12779,,,
+1765117903923,P9dab24cd,P9dab24cd_turntaking,turntaking,6,user_final,i have already worked as a project management developer,,,,5115,,False,0,0,0,0,0,0,,,,,
+1765117904948,P9dab24cd,P9dab24cd_turntaking,turntaking,6,llm_ready,,,,,,,False,0,0,0,0,0,0,,1044,,,
+1765117905317,P9dab24cd,P9dab24cd_turntaking,turntaking,7,robot_start,,"Okay, What specific hard skills do you possess?",1227,1227,,,False,0,0,0,0,0,0,,,369,1765117904090,1765117905317

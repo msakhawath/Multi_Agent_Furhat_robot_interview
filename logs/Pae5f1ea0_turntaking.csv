@@ -1,0 +1,32 @@
+timestamp_ms,participant_id,session_id,run_mode,turn_id,event_type,user_text,bot_text,response_time_ms,fto_ms,user_turn_len_ms,robot_turn_len_ms,interrupt_flag,barge_in_stop,false_cutin_flag,barge_in_success_flag,overlap_prev_turn,backchannel_overlap_flag,fallback_flag,asr_final_latency_ms,llm_latency_ms,tts_latency_ms,user_stop_speech,robot_start_speech
+1770899294966,Pae5f1ea0,Pae5f1ea0_turntaking,turntaking,1,robot_start,,"Hi, I am Furhat, your interviewer for this position you applied. Are you ready to begin?",520,520,,,False,0,0,0,0,0,0,,,437,1770899294446,1770899294966
+1770899301080,Pae5f1ea0,Pae5f1ea0_turntaking,turntaking,1,robot_end,,,,,,6114,False,0,0,0,0,0,0,,,,,
+1770899304565,Pae5f1ea0,Pae5f1ea0_turntaking,turntaking,2,user_final,hi yes i'm ready to begin,,,,894,,False,0,0,0,0,0,0,-20,,,,
+1770899306272,Pae5f1ea0,Pae5f1ea0_turntaking,turntaking,2,llm_ready,,,,,,,False,0,0,0,0,0,0,,1727,,,
+1770899306746,Pae5f1ea0,Pae5f1ea0_turntaking,turntaking,3,robot_start,,"Alright, Can you tell me about your education?",2177,2177,,,False,0,0,0,0,0,0,,,470,1770899304565,1770899306742
+1770899309503,Pae5f1ea0,Pae5f1ea0_turntaking,turntaking,3,robot_end,,,,,,2761,False,0,0,0,0,0,0,,,,,
+1770899315274,Pae5f1ea0,Pae5f1ea0_turntaking,turntaking,4,user_final,yes i have already set the computer engineering,,,,2300,,False,0,0,0,0,0,0,786,,,,
+1770899317559,Pae5f1ea0,Pae5f1ea0_turntaking,turntaking,4,llm_ready,,,,,,,False,0,0,0,0,0,0,,2298,,,
+1770899319031,Pae5f1ea0,Pae5f1ea0_turntaking,turntaking,5,robot_start,,"Thanks for sharing, What related work experience do you have?",4555,4555,,,False,0,0,0,0,0,0,,,1471,1770899314475,1770899319030
+1770899322297,Pae5f1ea0,Pae5f1ea0_turntaking,turntaking,5,robot_end,,,,,,3267,False,0,0,0,0,0,0,,,,,
+1770899327899,Pae5f1ea0,Pae5f1ea0_turntaking,turntaking,6,user_final,yes i've already worked with some project management tools,,,,2926,,False,0,0,0,0,0,0,,,,,
+1770899330679,Pae5f1ea0,Pae5f1ea0_turntaking,turntaking,6,llm_ready,,,,,,,False,0,0,0,0,0,0,,2798,,,
+1770899332207,Pae5f1ea0,Pae5f1ea0_turntaking,turntaking,7,robot_start,,"Interesting, Can you describe your hard skills?",4141,4141,,,False,0,0,0,0,0,0,,,1526,1770899328065,1770899332206
+1770899334000,Pae5f1ea0,Pae5f1ea0_turntaking,turntaking,7,barge_in_cut,,,,,,,True,1,0,0,0,0,0,,,,,
+1770899334001,Pae5f1ea0,Pae5f1ea0_turntaking,turntaking,7,barge_in_success,,,,,,,False,0,0,1,0,0,0,,,,,
+1770899335813,Pae5f1ea0,Pae5f1ea0_turntaking,turntaking,8,user_final,great i have a question,,,,682,,False,0,0,0,0,0,0,-17,,,,
+1770899337018,Pae5f1ea0,Pae5f1ea0_turntaking,turntaking,8,llm_ready,,,,,,,False,0,0,0,0,0,0,,1222,,,
+1770899337524,Pae5f1ea0,Pae5f1ea0_turntaking,turntaking,9,robot_start,,I understand you have a question. What is it?,1710,1710,,,False,0,0,0,0,0,0,,,505,1770899335813,1770899337523
+1770899340597,Pae5f1ea0,Pae5f1ea0_turntaking,turntaking,9,robot_end,,,,,,3074,False,0,0,0,0,0,0,,,,,
+1770899340998,Pae5f1ea0,Pae5f1ea0_turntaking,turntaking,10,user_final,may i ask you a question,,,,4294,,False,0,0,0,0,0,0,5168,,,,
+1770899342079,Pae5f1ea0,Pae5f1ea0_turntaking,turntaking,10,llm_ready,,,,,,,False,0,0,0,0,0,0,,1098,,,
+1770899345996,Pae5f1ea0,Pae5f1ea0_turntaking,turntaking,11,user_final,could you please explain me about the job,,,,2677,,False,0,0,0,0,0,0,1732,,,,
+1770899347674,Pae5f1ea0,Pae5f1ea0_turntaking,turntaking,11,llm_ready,,,,,,,False,0,0,0,0,0,0,,1698,,,
+1770899348116,Pae5f1ea0,Pae5f1ea0_turntaking,turntaking,12,robot_start,,I can answer questions about the position only. Please ask your question related to project management. Are you ready to continue?,3869,3869,,,False,0,0,0,0,0,0,,,438,1770899344244,1770899348113
+1770899355968,Pae5f1ea0,Pae5f1ea0_turntaking,turntaking,12,robot_end,,,,,,7855,False,0,0,0,0,0,0,,,,,
+1770899356865,Pae5f1ea0,Pae5f1ea0_turntaking,turntaking,13,user_final,zishan,,,,,,False,0,0,0,0,0,0,12602,,,,
+1770899358229,Pae5f1ea0,Pae5f1ea0_turntaking,turntaking,13,llm_ready,,,,,,,False,0,0,0,0,0,0,,1383,,,
+1770899360365,Pae5f1ea0,Pae5f1ea0_turntaking,turntaking,14,user_final,no could you,,,,360,,False,0,0,0,0,0,0,16100,,,,
+1770899362967,Pae5f1ea0,Pae5f1ea0_turntaking,turntaking,14,llm_ready,,,,,,,False,0,0,0,0,0,0,,2623,,,
+1770899363476,Pae5f1ea0,Pae5f1ea0_turntaking,turntaking,15,robot_start,,"I’m sorry, I didn’t understand that. Could you repeat?",19229,19229,,,False,0,0,0,0,0,0,,,506,1770899344244,1770899363473
+1770899367290,Pae5f1ea0,Pae5f1ea0_turntaking,turntaking,15,robot_end,,,,,,3817,False,0,0,0,0,0,0,,,,,

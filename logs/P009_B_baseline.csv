@@ -1,0 +1,189 @@
+timestamp_ms,participant_id,session_id,run_mode,turn_id,event_type,user_text,bot_text,response_time_ms,fto_ms,user_turn_len_ms,robot_turn_len_ms,interrupt_flag,barge_in_stop,false_cutin_flag,barge_in_success_flag,overlap_prev_turn,backchannel_overlap_flag,fallback_flag,asr_final_latency_ms,llm_latency_ms,tts_latency_ms,user_stop_speech,robot_start_speech
+1762428692630,P51f4e1ab,P51f4e1ab_baseline,baseline,0,session_start,,,,,,,False,0,0,0,0,0,0,,,,,
+1762428695424,P51f4e1ab,P51f4e1ab_baseline,baseline,1,robot_start,,,,,,,False,0,0,0,0,0,0,,,1137,,1762428695424
+1762428701347,P51f4e1ab,P51f4e1ab_baseline,baseline,1,robot_end,,"Hi, I am Furhat, your interviewer for this position you applied. Are you ready to begin?",,,,5899,False,0,0,0,0,0,0,,,,,
+1762428713632,P51f4e1ab,P51f4e1ab_baseline,baseline,1,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1762428713632,P51f4e1ab,P51f4e1ab_baseline,baseline,2,user_final,yes i'm ready to begin,,,,609,,False,0,0,0,0,0,0,0,,,,
+1762428715474,P51f4e1ab,P51f4e1ab_baseline,baseline,2,llm_ready,,,,,,,False,0,0,0,0,0,0,,2963,,,
+1762428716186,P51f4e1ab,P51f4e1ab_baseline,baseline,3,robot_start,,,3573,3573,,,False,0,0,0,0,0,0,,,697,1762428712613,1762428716186
+1762428723613,P51f4e1ab,P51f4e1ab_baseline,baseline,3,robot_end,,"Alright, let's start with your education background. What did you study? How does it relate to project management?",,,,7413,False,0,0,0,0,0,0,,,,,
+1762428737686,P51f4e1ab,P51f4e1ab_baseline,baseline,3,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1762428737686,P51f4e1ab,P51f4e1ab_baseline,baseline,4,user_final,completed my master degree in computer science,,,,2228,,False,0,0,0,0,0,0,0,,,,
+1762428739370,P51f4e1ab,P51f4e1ab_baseline,baseline,4,llm_ready,,,,,,,False,0,0,0,0,0,0,,2727,,,
+1762428739863,P51f4e1ab,P51f4e1ab_baseline,baseline,5,robot_start,,,3180,3180,,,False,0,0,0,0,0,0,,,468,1762428736683,1762428739863
+1762428744600,P51f4e1ab,P51f4e1ab_baseline,baseline,5,robot_end,,"Sounds good, how do you think your degree prepares you for project management?",,,,4726,False,0,0,0,0,0,0,,,,,
+1762428750536,P51f4e1ab,P51f4e1ab_baseline,baseline,5,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1762428750536,P51f4e1ab,P51f4e1ab_baseline,baseline,6,user_final,during my studies,,,,574,,False,0,0,0,0,0,0,41,,,,
+1762428752459,P51f4e1ab,P51f4e1ab_baseline,baseline,6,llm_ready,,,,,,,False,0,0,0,0,0,0,,2885,,,
+1762428753462,P51f4e1ab,P51f4e1ab_baseline,baseline,7,robot_start,,,3929,3929,,,False,0,0,0,0,0,0,,,472,1762428749533,1762428753462
+1762428767771,P51f4e1ab,P51f4e1ab_baseline,baseline,7,robot_end,,"Okay, during my studies, I learned about software development methodologies and teamwork principles which are crucial in managing projects effectively . 
+
+What soft skills do you believe are essential for a project manager?",,,,14287,False,0,0,0,0,0,0,,,,,
+1762428779317,P51f4e1ab,P51f4e1ab_baseline,baseline,7,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1762428779320,P51f4e1ab,P51f4e1ab_baseline,baseline,8,user_final,i kid communication,,,,553,,False,0,0,0,0,0,0,0,,,,
+1762428780183,P51f4e1ab,P51f4e1ab_baseline,baseline,8,llm_ready,,,,,,,False,0,0,0,0,0,0,,1948,,,
+1762428780774,P51f4e1ab,P51f4e1ab_baseline,baseline,9,robot_start,,,2458,2458,,,False,0,0,0,0,0,0,,,576,1762428778316,1762428780774
+1762428786075,P51f4e1ab,P51f4e1ab_baseline,baseline,9,robot_end,,"I see, communication is indeed vital What other soft skills do you think are important?",,,,5284,False,0,0,0,0,0,0,,,,,
+1762428794388,P51f4e1ab,P51f4e1ab_baseline,baseline,9,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1762428794388,P51f4e1ab,P51f4e1ab_baseline,baseline,10,user_final,i would say,,,,431,,False,0,0,0,0,0,0,513,,,,
+1762428795646,P51f4e1ab,P51f4e1ab_baseline,baseline,10,llm_ready,,,,,,,False,0,0,0,0,0,0,,1751,,,
+1762428796411,P51f4e1ab,P51f4e1ab_baseline,baseline,11,robot_start,,,3029,3029,,,False,0,0,0,0,0,0,,,744,1762428793382,1762428796411
+1762428801617,P51f4e1ab,P51f4e1ab_baseline,baseline,11,robot_end,,"I see, communication is indeed vital What other soft skills do you think are important?",,,,5185,False,0,0,0,0,0,0,,,,,
+1762428803281,P51f4e1ab,P51f4e1ab_baseline,baseline,11,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1762428803281,P51f4e1ab,P51f4e1ab_baseline,baseline,12,user_final,the ability,,,,184,,False,0,0,0,0,0,0,0,,,,
+1762428804352,P51f4e1ab,P51f4e1ab_baseline,baseline,12,llm_ready,,,,,,,False,0,0,0,0,0,0,,2221,,,
+1762428804978,P51f4e1ab,P51f4e1ab_baseline,baseline,13,robot_start,,,2704,2704,,,False,0,0,0,0,0,0,,,608,1762428802274,1762428804978
+1762428810229,P51f4e1ab,P51f4e1ab_baseline,baseline,13,robot_end,,"I see, communication is indeed vital What other soft skills do you think are important?",,,,5235,False,0,0,0,0,0,0,,,,,
+1762428829463,P51f4e1ab,P51f4e1ab_baseline,baseline,13,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1762428829463,P51f4e1ab,P51f4e1ab_baseline,baseline,14,user_final,do you hear me,,,,443,,False,0,0,0,0,0,0,0,,,,
+1762428830532,P51f4e1ab,P51f4e1ab_baseline,baseline,14,llm_ready,,,,,,,False,0,0,0,0,0,0,,2218,,,
+1762428831105,P51f4e1ab,P51f4e1ab_baseline,baseline,15,robot_start,,,2645,2645,,,False,0,0,0,0,0,0,,,553,1762428828460,1762428831105
+1762428838730,P51f4e1ab,P51f4e1ab_baseline,baseline,15,robot_end,,"Yes, I can hear you. Let's move on. Can you tell me about a project you've worked on? What was your role in it?",,,,7599,False,0,0,0,0,0,0,,,,,
+1762428848530,P51f4e1ab,P51f4e1ab_baseline,baseline,15,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1762428854292,P51f4e1ab,P51f4e1ab_baseline,baseline,16,user_final,i worked on a project which was project coordination support team,,,,,,False,0,0,0,0,0,0,,,,,
+1762428855693,P51f4e1ab,P51f4e1ab_baseline,baseline,16,llm_ready,,,,,,,False,0,0,0,0,0,0,,1401,,,
+1762428856210,P51f4e1ab,P51f4e1ab_baseline,baseline,17,robot_start,,,1918,1918,,,False,0,0,0,0,0,0,,,505,,1762428856210
+1762428860058,P51f4e1ab,P51f4e1ab_baseline,baseline,17,robot_end,,"Interesting, what specific tasks did you handle in that role?",,,,3829,False,0,0,0,0,0,0,,,,,
+1762428871324,P51f4e1ab,P51f4e1ab_baseline,baseline,17,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1762428871324,P51f4e1ab,P51f4e1ab_baseline,baseline,18,user_final,yeah it was a project which was related to the integration and they built an etl pipeline in python and airflow,,,,6465,,False,0,0,0,0,0,0,0,,,,
+1762428872531,P51f4e1ab,P51f4e1ab_baseline,baseline,18,llm_ready,,,,,,,False,0,0,0,0,0,0,,2253,,,
+1762428873040,P51f4e1ab,P51f4e1ab_baseline,baseline,19,robot_start,,,2721,2721,,,False,0,0,0,0,0,0,,,437,1762428870319,1762428873040
+1762428880306,P51f4e1ab,P51f4e1ab_baseline,baseline,19,robot_end,,"Okay, that sounds technical and interesting What was your involvement in the change control process during that project?",,,,7259,False,0,0,0,0,0,0,,,,,
+1762428885621,P51f4e1ab,P51f4e1ab_baseline,baseline,19,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1762428885621,P51f4e1ab,P51f4e1ab_baseline,baseline,20,user_final,please repeat your question,,,,749,,False,0,0,0,0,0,0,0,,,,
+1762428886627,P51f4e1ab,P51f4e1ab_baseline,baseline,20,llm_ready,,,,,,,False,0,0,0,0,0,0,,2114,,,
+1762428887220,P51f4e1ab,P51f4e1ab_baseline,baseline,21,robot_start,,,2603,2603,,,False,0,0,0,0,0,0,,,578,1762428884617,1762428887220
+1762428894099,P51f4e1ab,P51f4e1ab_baseline,baseline,21,robot_end,,"Sure, what was your involvement in the change control process during that project? Shall we continue?",,,,6863,False,0,0,0,0,0,0,,,,,
+1762428903277,P51f4e1ab,P51f4e1ab_baseline,baseline,21,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1762428903277,P51f4e1ab,P51f4e1ab_baseline,baseline,22,user_final,i don't know,,,,349,,False,0,0,0,0,0,0,0,,,,
+1762428904362,P51f4e1ab,P51f4e1ab_baseline,baseline,22,llm_ready,,,,,,,False,0,0,0,0,0,0,,2086,,,
+1762428904984,P51f4e1ab,P51f4e1ab_baseline,baseline,23,robot_start,,,2708,2708,,,False,0,0,0,0,0,0,,,611,1762428902276,1762428904984
+1762428909953,P51f4e1ab,P51f4e1ab_baseline,baseline,23,robot_end,,"Alright, let's move on. How do you approach teamwork in a project setting?",,,,4929,False,0,0,0,0,0,0,,,,,
+1762428925316,P51f4e1ab,P51f4e1ab_baseline,baseline,23,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1762428925317,P51f4e1ab,P51f4e1ab_baseline,baseline,24,user_final,we meet each other,,,,491,,False,0,0,0,0,0,0,0,,,,
+1762428926234,P51f4e1ab,P51f4e1ab_baseline,baseline,24,llm_ready,,,,,,,False,0,0,0,0,0,0,,1980,,,
+1762428926742,P51f4e1ab,P51f4e1ab_baseline,baseline,25,robot_start,,,2426,2426,,,False,0,0,0,0,0,0,,,490,1762428924316,1762428926742
+1762428932598,P51f4e1ab,P51f4e1ab_baseline,baseline,25,robot_end,,"Okay, teamwork is important. How do you ensure effective communication within your team?",,,,5840,False,0,0,0,0,0,0,,,,,
+1762428943471,P51f4e1ab,P51f4e1ab_baseline,baseline,25,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1762428943471,P51f4e1ab,P51f4e1ab_baseline,baseline,26,user_final,challenge and,,,,186,,False,0,0,0,0,0,0,62,,,,
+1762428944656,P51f4e1ab,P51f4e1ab_baseline,baseline,26,llm_ready,,,,,,,False,0,0,0,0,0,0,,2132,,,
+1762428945141,P51f4e1ab,P51f4e1ab_baseline,baseline,27,robot_start,,,2679,2679,,,False,0,0,0,0,0,0,,,466,1762428942462,1762428945141
+1762428952508,P51f4e1ab,P51f4e1ab_baseline,baseline,27,robot_end,,"I see, effective communication can be challenging. What tools or methods do you use to facilitate communication?",,,,7347,False,0,0,0,0,0,0,,,,,
+1762428968023,P51f4e1ab,P51f4e1ab_baseline,baseline,27,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1762428968023,P51f4e1ab,P51f4e1ab_baseline,baseline,28,user_final,hello do you hear me emails,,,,1103,,False,0,0,0,0,0,0,0,,,,
+1762428969042,P51f4e1ab,P51f4e1ab_baseline,baseline,28,llm_ready,,,,,,,False,0,0,0,0,0,0,,2098,,,
+1762428969654,P51f4e1ab,P51f4e1ab_baseline,baseline,29,robot_start,,,2649,2649,,,False,0,0,0,0,0,0,,,605,1762428967005,1762428969654
+1762428978239,P51f4e1ab,P51f4e1ab_baseline,baseline,29,robot_end,,"Yes, I hear you. Emails can be effective for communication What do you think is the most important phase of the project lifecycle?",,,,8558,False,0,0,0,0,0,0,,,,,
+1762428984259,P51f4e1ab,P51f4e1ab_baseline,baseline,29,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1762428984259,P51f4e1ab,P51f4e1ab_baseline,baseline,30,user_final,cycle,,,,185,,False,0,0,0,0,0,0,495,,,,
+1762428985332,P51f4e1ab,P51f4e1ab_baseline,baseline,30,llm_ready,,,,,,,False,0,0,0,0,0,0,,1591,,,
+1762428985967,P51f4e1ab,P51f4e1ab_baseline,baseline,31,robot_start,,,2721,2721,,,False,0,0,0,0,0,0,,,624,1762428983246,1762428985967
+1762428990909,P51f4e1ab,P51f4e1ab_baseline,baseline,31,robot_end,,"Okay, what do you think is the most important phase of the project lifecycle?",,,,4931,False,0,0,0,0,0,0,,,,,
+1762428996907,P51f4e1ab,P51f4e1ab_baseline,baseline,31,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1762428996907,P51f4e1ab,P51f4e1ab_baseline,baseline,32,user_final,learning is the most important,,,,955,,False,0,0,0,0,0,0,900,,,,
+1762428997921,P51f4e1ab,P51f4e1ab_baseline,baseline,32,llm_ready,,,,,,,False,0,0,0,0,0,0,,1116,,,
+1762428998489,P51f4e1ab,P51f4e1ab_baseline,baseline,33,robot_start,,,2584,2584,,,False,0,0,0,0,0,0,,,556,1762428995905,1762428998489
+1762429006961,P51f4e1ab,P51f4e1ab_baseline,baseline,33,robot_end,,"Alright, learning is indeed important. What do you understand about the project triangle: scope, time, and cost?",,,,8459,False,0,0,0,0,0,0,,,,,
+1762429014713,P51f4e1ab,P51f4e1ab_baseline,baseline,33,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1762429014713,P51f4e1ab,P51f4e1ab_baseline,baseline,34,user_final,they are the most important aspects of any project as far as i know,,,,2859,,False,0,0,0,0,0,0,20,,,,
+1762429015856,P51f4e1ab,P51f4e1ab_baseline,baseline,34,llm_ready,,,,,,,False,0,0,0,0,0,0,,2141,,,
+1762429016581,P51f4e1ab,P51f4e1ab_baseline,baseline,35,robot_start,,,2886,2886,,,False,0,0,0,0,0,0,,,714,1762429013695,1762429016581
+1762429022942,P51f4e1ab,P51f4e1ab_baseline,baseline,35,robot_end,,"Okay, they are crucial aspects. How do you prioritize these three elements during a project?",,,,6340,False,0,0,0,0,0,0,,,,,
+1762429027368,P51f4e1ab,P51f4e1ab_baseline,baseline,35,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1762429027368,P51f4e1ab,P51f4e1ab_baseline,baseline,36,user_final,i don't know,,,,286,,False,0,0,0,0,0,0,204,,,,
+1762429028533,P51f4e1ab,P51f4e1ab_baseline,baseline,36,llm_ready,,,,,,,False,0,0,0,0,0,0,,1966,,,
+1762429029199,P51f4e1ab,P51f4e1ab_baseline,baseline,37,robot_start,,,2836,2836,,,False,0,0,0,0,0,0,,,654,1762429026363,1762429029199
+1762429035805,P51f4e1ab,P51f4e1ab_baseline,baseline,37,robot_end,,"Alright, let's move on. Can you explain what milestones are and why they are important in project management?",,,,6591,False,0,0,0,0,0,0,,,,,
+1762429052022,P51f4e1ab,P51f4e1ab_baseline,baseline,37,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1762429052309,P51f4e1ab,P51f4e1ab_baseline,baseline,38,user_final,boiling stones,,,,185,,False,0,0,0,0,0,0,1289,,,,
+1762429054223,P51f4e1ab,P51f4e1ab_baseline,baseline,38,llm_ready,,,,,,,False,0,0,0,0,0,0,,1915,,,
+1762429054727,P51f4e1ab,P51f4e1ab_baseline,baseline,39,robot_start,,,3708,3708,,,False,0,0,0,0,0,0,,,472,1762429051019,1762429054727
+1762429068011,P51f4e1ab,P51f4e1ab_baseline,baseline,39,robot_end,,"I see, it seems like there was a misunderstanding. Milestones are key points in a project timeline that signify important achievements or checkpoints. What do you think about stakeholder management in a project?",,,,13273,False,0,0,0,0,0,0,,,,,
+1762429078655,P51f4e1ab,P51f4e1ab_baseline,baseline,39,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1762429078656,P51f4e1ab,P51f4e1ab_baseline,baseline,40,user_final,are,,,,267,,False,0,0,0,0,0,0,0,,,,
+1762429079881,P51f4e1ab,P51f4e1ab_baseline,baseline,40,llm_ready,,,,,,,False,0,0,0,0,0,0,,10562,,,
+1762429080496,P51f4e1ab,P51f4e1ab_baseline,baseline,41,robot_start,,,2849,2849,,,False,0,0,0,0,0,0,,,600,1762429077647,1762429080496
+1762429088478,P51f4e1ab,P51f4e1ab_baseline,baseline,41,robot_end,,"Okay, what do you think about stakeholder management in a project? How do you identify and engage stakeholders effectively?",,,,7941,False,0,0,0,0,0,0,,,,,
+1762429093139,P51f4e1ab,P51f4e1ab_baseline,baseline,41,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1762429093140,P51f4e1ab,P51f4e1ab_baseline,baseline,42,user_final,stakeholder adopting,,,,227,,False,0,0,0,0,0,0,0,,,,
+1762429094640,P51f4e1ab,P51f4e1ab_baseline,baseline,42,llm_ready,,,,,,,False,0,0,0,0,0,0,,5424,,,
+1762429095275,P51f4e1ab,P51f4e1ab_baseline,baseline,43,robot_start,,,3141,3141,,,False,0,0,0,0,0,0,,,614,1762429092134,1762429095275
+1762429103045,P51f4e1ab,P51f4e1ab_baseline,baseline,43,robot_end,,"Alright, how do you identify and engage stakeholders effectively? What strategies do you use to ensure their needs are met?",,,,7763,False,0,0,0,0,0,0,,,,,
+1762429105149,P51f4e1ab,P51f4e1ab_baseline,baseline,43,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1762429105149,P51f4e1ab,P51f4e1ab_baseline,baseline,44,user_final,it depends on stakeholder,,,,668,,False,0,0,0,0,0,0,207,,,,
+1762429106261,P51f4e1ab,P51f4e1ab_baseline,baseline,44,llm_ready,,,,,,,False,0,0,0,0,0,0,,1920,,,
+1762429106769,P51f4e1ab,P51f4e1ab_baseline,baseline,45,robot_start,,,2635,2635,,,False,0,0,0,0,0,0,,,477,1762429104134,1762429106769
+1762429114504,P51f4e1ab,P51f4e1ab_baseline,baseline,45,robot_end,,"Okay, how do you identify and engage stakeholders effectively? What strategies do you use to ensure their needs are met?",,,,7735,False,0,0,0,0,0,0,,,,,
+1762429116567,P51f4e1ab,P51f4e1ab_baseline,baseline,45,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1762429116567,P51f4e1ab,P51f4e1ab_baseline,baseline,46,user_final,i don't understand,,,,186,,False,0,0,0,0,0,0,0,,,,
+1762429117533,P51f4e1ab,P51f4e1ab_baseline,baseline,46,llm_ready,,,,,,,False,0,0,0,0,0,0,,2044,,,
+1762429118044,P51f4e1ab,P51f4e1ab_baseline,baseline,47,robot_start,,,2493,2493,,,False,0,0,0,0,0,0,,,498,1762429115551,1762429118044
+1762429124609,P51f4e1ab,P51f4e1ab_baseline,baseline,47,robot_end,,No problem. How do you approach working with different stakeholders in a project? Shall we continue?,,,,6543,False,0,0,0,0,0,0,,,,,
+1762429128407,P51f4e1ab,P51f4e1ab_baseline,baseline,47,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1762429128407,P51f4e1ab,P51f4e1ab_baseline,baseline,48,user_final,yeah please continue,,,,666,,False,0,0,0,0,0,0,0,,,,
+1762429129477,P51f4e1ab,P51f4e1ab_baseline,baseline,48,llm_ready,,,,,,,False,0,0,0,0,0,0,,2133,,,
+1762429130067,P51f4e1ab,P51f4e1ab_baseline,baseline,49,robot_start,,,2662,2662,,,False,0,0,0,0,0,0,,,571,1762429127405,1762429130067
+1762429135363,P51f4e1ab,P51f4e1ab_baseline,baseline,49,robot_end,,"Sounds good, what do you consider the most important soft skills for a project manager?",,,,5287,False,0,0,0,0,0,0,,,,,
+1762429154529,P51f4e1ab,P51f4e1ab_baseline,baseline,49,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1762429154530,P51f4e1ab,P51f4e1ab_baseline,baseline,50,user_final,they are important,,,,349,,False,0,0,0,0,0,0,83,,,,
+1762429155794,P51f4e1ab,P51f4e1ab_baseline,baseline,50,llm_ready,,,,,,,False,0,0,0,0,0,0,,2185,,,
+1762429156406,P51f4e1ab,P51f4e1ab_baseline,baseline,51,robot_start,,,2880,2880,,,False,0,0,0,0,0,0,,,581,1762429153526,1762429156406
+1762429161291,P51f4e1ab,P51f4e1ab_baseline,baseline,51,robot_end,,"I see, can you share an example of a project you've worked on? What was your role?",,,,4876,False,0,0,0,0,0,0,,,,,
+1762429169214,P51f4e1ab,P51f4e1ab_baseline,baseline,51,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1762429169214,P51f4e1ab,P51f4e1ab_baseline,baseline,52,user_final,i have already answered this question,,,,1252,,False,0,0,0,0,0,0,0,,,,
+1762429170327,P51f4e1ab,P51f4e1ab_baseline,baseline,52,llm_ready,,,,,,,False,0,0,0,0,0,0,,2220,,,
+1762429170823,P51f4e1ab,P51f4e1ab_baseline,baseline,53,robot_start,,,2612,2612,,,False,0,0,0,0,0,0,,,480,1762429168211,1762429170823
+1762429177317,P51f4e1ab,P51f4e1ab_baseline,baseline,53,robot_end,,I apologize for that. Let's move on. How do you handle change control in a project?,,,,6433,False,0,0,0,0,0,0,,,,,
+1762429185498,P51f4e1ab,P51f4e1ab_baseline,baseline,53,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1762429185498,P51f4e1ab,P51f4e1ab_baseline,baseline,54,user_final,do you mean,,,,228,,False,0,0,0,0,0,0,251,,,,
+1762429186895,P51f4e1ab,P51f4e1ab_baseline,baseline,54,llm_ready,,,,,,,False,0,0,0,0,0,0,,2161,,,
+1762429187392,P51f4e1ab,P51f4e1ab_baseline,baseline,55,robot_start,,,2909,2909,,,False,0,0,0,0,0,0,,,483,1762429184483,1762429187392
+1762429192786,P51f4e1ab,P51f4e1ab_baseline,baseline,55,robot_end,,I meant how do you manage changes to a project's scope or plan? Shall we continue?,,,,5384,False,0,0,0,0,0,0,,,,,
+1762429194712,P51f4e1ab,P51f4e1ab_baseline,baseline,55,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1762429194712,P51f4e1ab,P51f4e1ab_baseline,baseline,56,user_final,print control,,,,388,,False,0,0,0,0,0,0,0,,,,
+1762429196533,P51f4e1ab,P51f4e1ab_baseline,baseline,56,llm_ready,,,,,,,False,0,0,0,0,0,0,,2965,,,
+1762429197049,P51f4e1ab,P51f4e1ab_baseline,baseline,57,robot_start,,,3339,3339,,,False,0,0,0,0,0,0,,,493,1762429193710,1762429197049
+1762429205014,P51f4e1ab,P51f4e1ab_baseline,baseline,57,robot_end,,I’m not sure I understand. Let's move on. Can you describe a time when you worked in a team? What was your contribution?,,,,7950,False,0,0,0,0,0,0,,,,,
+1762429213066,P51f4e1ab,P51f4e1ab_baseline,baseline,57,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1762429213068,P51f4e1ab,P51f4e1ab_baseline,baseline,58,user_final,i have already answered this question please let me answer the change management question,,,,4498,,False,0,0,0,0,0,0,0,,,,
+1762429214367,P51f4e1ab,P51f4e1ab_baseline,baseline,58,llm_ready,,,,,,,False,0,0,0,0,0,0,,2329,,,
+1762429215068,P51f4e1ab,P51f4e1ab_baseline,baseline,59,robot_start,,,3009,3009,,,False,0,0,0,0,0,0,,,691,1762429212059,1762429215068
+1762429219816,P51f4e1ab,P51f4e1ab_baseline,baseline,59,robot_end,,I understand. Please go ahead with your answer about change management.,,,,4736,False,0,0,0,0,0,0,,,,,
+1762429227826,P51f4e1ab,P51f4e1ab_baseline,baseline,59,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1762429227826,P51f4e1ab,P51f4e1ab_baseline,baseline,60,user_final,okay,,,,1061,,False,0,0,0,0,0,0,0,,,,
+1762429229241,P51f4e1ab,P51f4e1ab_baseline,baseline,60,llm_ready,,,,,,,False,0,0,0,0,0,0,,5243,,,
+1762429229803,P51f4e1ab,P51f4e1ab_baseline,baseline,61,robot_start,,,2979,2979,,,False,0,0,0,0,0,0,,,543,1762429226824,1762429229803
+1762429233724,P51f4e1ab,P51f4e1ab_baseline,baseline,61,robot_end,,"Alright, can you explain the project lifecycle stages?",,,,3897,False,0,0,0,0,0,0,,,,,
+1762429235816,P51f4e1ab,P51f4e1ab_baseline,baseline,61,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1762429235816,P51f4e1ab,P51f4e1ab_baseline,baseline,62,user_final,change management is about change,,,,184,,False,0,0,0,0,0,0,206,,,,
+1762429237048,P51f4e1ab,P51f4e1ab_baseline,baseline,62,llm_ready,,,,,,,False,0,0,0,0,0,0,,2033,,,
+1762429237648,P51f4e1ab,P51f4e1ab_baseline,baseline,63,robot_start,,,2839,2839,,,False,0,0,0,0,0,0,,,579,1762429234809,1762429237648
+1762429242941,P51f4e1ab,P51f4e1ab_baseline,baseline,63,robot_end,,I see. Let’s move on. How do you prioritize tasks in a project?,,,,5278,False,0,0,0,0,0,0,,,,,
+1762429248662,P51f4e1ab,P51f4e1ab_baseline,baseline,63,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1762429248663,P51f4e1ab,P51f4e1ab_baseline,baseline,64,user_final,no why you interrupt me please let me answer to your question,,,,2275,,False,0,0,0,0,0,0,0,,,,
+1762429249748,P51f4e1ab,P51f4e1ab_baseline,baseline,64,llm_ready,,,,,,,False,0,0,0,0,0,0,,2155,,,
+1762429250224,P51f4e1ab,P51f4e1ab_baseline,baseline,65,robot_start,,,2570,2570,,,False,0,0,0,0,0,0,,,455,1762429247654,1762429250224
+1762429254107,P51f4e1ab,P51f4e1ab_baseline,baseline,65,robot_end,,I apologize for that. Please continue with your answer.,,,,3870,False,0,0,0,0,0,0,,,,,
+1762429264259,P51f4e1ab,P51f4e1ab_baseline,baseline,65,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1762429264260,P51f4e1ab,P51f4e1ab_baseline,baseline,66,user_final,so i said change management is about preparing people and processes or transitions,,,,4822,,False,0,0,0,0,0,0,0,,,,
+1762429265917,P51f4e1ab,P51f4e1ab_baseline,baseline,66,llm_ready,,,,,,,False,0,0,0,0,0,0,,2767,,,
+1762429266473,P51f4e1ab,P51f4e1ab_baseline,baseline,67,robot_start,,,3221,3221,,,False,0,0,0,0,0,0,,,543,1762429263252,1762429266473
+1762429270454,P51f4e1ab,P51f4e1ab_baseline,baseline,67,robot_end,,Thanks for sharing. How do you handle teamwork in a project setting?,,,,3972,False,0,0,0,0,0,0,,,,,
+1762429272627,P51f4e1ab,P51f4e1ab_baseline,baseline,67,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1762429272627,P51f4e1ab,P51f4e1ab_baseline,baseline,68,user_final,it includes communication,,,,185,,False,0,0,0,0,0,0,0,,,,
+1762429273557,P51f4e1ab,P51f4e1ab_baseline,baseline,68,llm_ready,,,,,,,False,0,0,0,0,0,0,,2037,,,
+1762429274127,P51f4e1ab,P51f4e1ab_baseline,baseline,69,robot_start,,,2504,2504,,,False,0,0,0,0,0,0,,,555,1762429271623,1762429274127
+1762429278219,P51f4e1ab,P51f4e1ab_baseline,baseline,69,robot_end,,Interesting. Can you elaborate on your communication style?,,,,4079,False,0,0,0,0,0,0,,,,,
+1762429283271,P51f4e1ab,P51f4e1ab_baseline,baseline,69,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1762429283271,P51f4e1ab,P51f4e1ab_baseline,baseline,70,user_final,what do you mean,,,,225,,False,0,0,0,0,0,0,0,,,,
+1762429284550,P51f4e1ab,P51f4e1ab_baseline,baseline,70,llm_ready,,,,,,,False,0,0,0,0,0,0,,2286,,,
+1762429285167,P51f4e1ab,P51f4e1ab_baseline,baseline,71,robot_start,,,2903,2903,,,False,0,0,0,0,0,0,,,607,1762429282264,1762429285167
+1762429289756,P51f4e1ab,P51f4e1ab_baseline,baseline,71,robot_end,,I meant to ask how you communicate with team members. Shall we continue?,,,,4575,False,0,0,0,0,0,0,,,,,
+1762429294990,P51f4e1ab,P51f4e1ab_baseline,baseline,71,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1762429294990,P51f4e1ab,P51f4e1ab_baseline,baseline,72,user_final,yeah i have already answered to this question,,,,1537,,False,0,0,0,0,0,0,0,,,,
+1762429296132,P51f4e1ab,P51f4e1ab_baseline,baseline,72,llm_ready,,,,,,,False,0,0,0,0,0,0,,2248,,,
+1762429296699,P51f4e1ab,P51f4e1ab_baseline,baseline,73,robot_start,,,2713,2713,,,False,0,0,0,0,0,0,,,552,1762429293986,1762429296699
+1762429301750,P51f4e1ab,P51f4e1ab_baseline,baseline,73,robot_end,,"I see, let's move on. Can you explain the project lifecycle stages?",,,,5027,False,0,0,0,0,0,0,,,,,
+1762429302251,P51f4e1ab,P51f4e1ab_baseline,baseline,74,robot_start,,,8265,8265,,,False,0,0,0,0,0,0,,,490,1762429293986,1762429302251
+1762429305681,P51f4e1ab,P51f4e1ab_baseline,baseline,74,robot_end,,Thank you for your time. This concludes our interview.,,,,3417,False,0,0,0,0,0,0,,,,,
+1762429305681,P51f4e1ab,P51f4e1ab_baseline,baseline,74,session_end,,Thank you for your time. This concludes our interview.,,,,,False,0,0,0,0,0,0,,,,,

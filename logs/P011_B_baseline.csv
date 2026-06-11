@@ -1,0 +1,202 @@
+timestamp_ms,participant_id,session_id,run_mode,turn_id,event_type,user_text,bot_text,response_time_ms,fto_ms,user_turn_len_ms,robot_turn_len_ms,interrupt_flag,barge_in_stop,false_cutin_flag,barge_in_success_flag,overlap_prev_turn,backchannel_overlap_flag,fallback_flag,asr_final_latency_ms,llm_latency_ms,tts_latency_ms,user_stop_speech,robot_start_speech
+1762442276176,Peed2ea62,Peed2ea62_baseline,baseline,0,session_start,,,,,,,False,0,0,0,0,0,0,,,,,
+1762442279025,Peed2ea62,Peed2ea62_baseline,baseline,1,robot_start,,,,,,,False,0,0,0,0,0,0,,,1314,,1762442279025
+1762442285067,Peed2ea62,Peed2ea62_baseline,baseline,1,robot_end,,"Hi, I am Furhat, your interviewer for this position you applied. Are you ready to begin?",,,,6029,False,0,0,0,0,0,0,,,,,
+1762442289782,Peed2ea62,Peed2ea62_baseline,baseline,1,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1762442289782,Peed2ea62,Peed2ea62_baseline,baseline,2,user_final,yes i'm ready and you,,,,1218,,False,0,0,0,0,0,0,452,,,,
+1762442291170,Peed2ea62,Peed2ea62_baseline,baseline,2,llm_ready,,,,,,,False,0,0,0,0,0,0,,1946,,,
+1762442291868,Peed2ea62,Peed2ea62_baseline,baseline,3,robot_start,,,3096,3096,,,False,0,0,0,0,0,0,,,685,1762442288772,1762442291868
+1762442298913,Peed2ea62,Peed2ea62_baseline,baseline,3,robot_end,,"Great! Let's start with your education background. What degree do you hold, and from where?",,,,7040,False,0,0,0,0,0,0,,,,,
+1762442305512,Peed2ea62,Peed2ea62_baseline,baseline,3,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1762442305512,Peed2ea62,Peed2ea62_baseline,baseline,4,user_final,wherever need a position i applied for,,,,1902,,False,0,0,0,0,0,0,609,,,,
+1762442306636,Peed2ea62,Peed2ea62_baseline,baseline,4,llm_ready,,,,,,,False,0,0,0,0,0,0,,1534,,,
+1762442307408,Peed2ea62,Peed2ea62_baseline,baseline,5,robot_start,,,2915,2915,,,False,0,0,0,0,0,0,,,738,1762442304493,1762442307408
+1762442310993,Peed2ea62,Peed2ea62_baseline,baseline,5,robot_end,,"I see, What degree do you hold, and from where?",,,,3566,False,0,0,0,0,0,0,,,,,
+1762442315752,Peed2ea62,Peed2ea62_baseline,baseline,5,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1762442315752,Peed2ea62,Peed2ea62_baseline,baseline,6,user_final,did you understand my question,,,,1171,,False,0,0,0,0,0,0,0,,,,
+1762442317126,Peed2ea62,Peed2ea62_baseline,baseline,6,llm_ready,,,,,,,False,0,0,0,0,0,0,,2531,,,
+1762442317742,Peed2ea62,Peed2ea62_baseline,baseline,7,robot_start,,,3002,3002,,,False,0,0,0,0,0,0,,,605,1762442314740,1762442317742
+1762442323420,Peed2ea62,Peed2ea62_baseline,baseline,7,robot_end,,"Yes, I understand your question. What degree do you hold, and from where?",,,,5670,False,0,0,0,0,0,0,,,,,
+1762442327935,Peed2ea62,Peed2ea62_baseline,baseline,7,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1762442327936,Peed2ea62,Peed2ea62_baseline,baseline,8,user_final,what was my question about,,,,1074,,False,0,0,0,0,0,0,103,,,,
+1762442329694,Peed2ea62,Peed2ea62_baseline,baseline,8,llm_ready,,,,,,,False,0,0,0,0,0,0,,2669,,,
+1762442330262,Peed2ea62,Peed2ea62_baseline,baseline,9,robot_start,,,3340,3340,,,False,0,0,0,0,0,0,,,549,1762442326922,1762442330262
+1762442336602,Peed2ea62,Peed2ea62_baseline,baseline,9,robot_end,,"Your question was about the position you applied for. What degree do you hold, and from where?",,,,6324,False,0,0,0,0,0,0,,,,,
+1762442344284,Peed2ea62,Peed2ea62_baseline,baseline,9,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1762442344284,Peed2ea62,Peed2ea62_baseline,baseline,10,user_final,this position first before i can tell you what degree i have,,,,2693,,False,0,0,0,0,0,0,0,,,,
+1762442345808,Peed2ea62,Peed2ea62_baseline,baseline,10,llm_ready,,,,,,,False,0,0,0,0,0,0,,2663,,,
+1762442346385,Peed2ea62,Peed2ea62_baseline,baseline,11,robot_start,,,3117,3117,,,False,0,0,0,0,0,0,,,566,1762442343268,1762442346385
+1762442352778,Peed2ea62,Peed2ea62_baseline,baseline,11,robot_end,,"This position is for entry-level Project Management. What degree do you hold, and from where?",,,,6382,False,0,0,0,0,0,0,,,,,
+1762442374386,Peed2ea62,Peed2ea62_baseline,baseline,11,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1762442374386,Peed2ea62,Peed2ea62_baseline,baseline,12,user_final,i have an mba,,,,1096,,False,0,0,0,0,0,0,0,,,,
+1762442375707,Peed2ea62,Peed2ea62_baseline,baseline,12,llm_ready,,,,,,,False,0,0,0,0,0,0,,2442,,,
+1762442376198,Peed2ea62,Peed2ea62_baseline,baseline,13,robot_start,,,2830,2830,,,False,0,0,0,0,0,0,,,485,1762442373368,1762442376198
+1762442382687,Peed2ea62,Peed2ea62_baseline,baseline,13,robot_end,,"Thanks for sharing that, an MBA is valuable. What soft skills do you think are essential?",,,,6478,False,0,0,0,0,0,0,,,,,
+1762442401686,Peed2ea62,Peed2ea62_baseline,baseline,13,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1762442401686,Peed2ea62,Peed2ea62_baseline,baseline,14,user_final,hey do you hear me,,,,371,,False,0,0,0,0,0,0,20,,,,
+1762442403244,Peed2ea62,Peed2ea62_baseline,baseline,14,llm_ready,,,,,,,False,0,0,0,0,0,0,,2552,,,
+1762442404107,Peed2ea62,Peed2ea62_baseline,baseline,15,robot_start,,,3435,3435,,,False,0,0,0,0,0,0,,,851,1762442400672,1762442404107
+1762442408664,Peed2ea62,Peed2ea62_baseline,baseline,15,robot_end,,"Yes, I hear you. What soft skills do you think are essential?",,,,4533,False,0,0,0,0,0,0,,,,,
+1762442418033,Peed2ea62,Peed2ea62_baseline,baseline,15,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1762442418033,Peed2ea62,Peed2ea62_baseline,baseline,16,user_final,think teamwork communication empathy,,,,2342,,False,0,0,0,0,0,0,21,,,,
+1762442419529,Peed2ea62,Peed2ea62_baseline,baseline,16,llm_ready,,,,,,,False,0,0,0,0,0,0,,2488,,,
+1762442420122,Peed2ea62,Peed2ea62_baseline,baseline,17,robot_start,,,3102,3102,,,False,0,0,0,0,0,0,,,576,1762442417020,1762442420122
+1762442427522,Peed2ea62,Peed2ea62_baseline,baseline,17,robot_end,,"Sounds good, teamwork and communication are important. How do you manage project changes effectively?",,,,7375,False,0,0,0,0,0,0,,,,,
+1762442435071,Peed2ea62,Peed2ea62_baseline,baseline,17,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1762442435071,Peed2ea62,Peed2ea62_baseline,baseline,18,user_final,it depends on the kind of project which kind of project do you mean,,,,3002,,False,0,0,0,0,0,0,0,,,,
+1762442436257,Peed2ea62,Peed2ea62_baseline,baseline,18,llm_ready,,,,,,,False,0,0,0,0,0,0,,2297,,,
+1762442437289,Peed2ea62,Peed2ea62_baseline,baseline,19,robot_start,,,3226,3226,,,False,0,0,0,0,0,0,,,1022,1762442434063,1762442437289
+1762442443172,Peed2ea62,Peed2ea62_baseline,baseline,19,robot_end,,I mean any project you might manage. How do you manage project changes effectively?,,,,5873,False,0,0,0,0,0,0,,,,,
+1762442456980,Peed2ea62,Peed2ea62_baseline,baseline,19,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1762442456980,Peed2ea62,Peed2ea62_baseline,baseline,20,user_final,of the change if it is a big change it depends on if i will still be able to reach the goal of my project or not,,,,10634,,False,0,0,0,0,0,0,21,,,,
+1762442458534,Peed2ea62,Peed2ea62_baseline,baseline,20,llm_ready,,,,,,,False,0,0,0,0,0,0,,2533,,,
+1762442459004,Peed2ea62,Peed2ea62_baseline,baseline,21,robot_start,,,3024,3024,,,False,0,0,0,0,0,0,,,456,1762442455980,1762442459004
+1762442464939,Peed2ea62,Peed2ea62_baseline,baseline,21,robot_end,,"Okay, I understand that. How do you encourage teamwork among project members?",,,,5932,False,0,0,0,0,0,0,,,,,
+1762442473489,Peed2ea62,Peed2ea62_baseline,baseline,21,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1762442473489,Peed2ea62,Peed2ea62_baseline,baseline,22,user_final,to encourage teamwork i give tasks to many people,,,,5001,,False,0,0,0,0,0,0,0,,,,
+1762442474933,Peed2ea62,Peed2ea62_baseline,baseline,22,llm_ready,,,,,,,False,0,0,0,0,0,0,,2462,,,
+1762442475462,Peed2ea62,Peed2ea62_baseline,baseline,23,robot_start,,,2991,2991,,,False,0,0,0,0,0,0,,,516,1762442472471,1762442475462
+1762442482253,Peed2ea62,Peed2ea62_baseline,baseline,23,robot_end,,"That’s great, delegating tasks can help. How do you ensure clear communication within your team?",,,,6782,False,0,0,0,0,0,0,,,,,
+1762442484840,Peed2ea62,Peed2ea62_baseline,baseline,23,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1762442484840,Peed2ea62,Peed2ea62_baseline,baseline,24,user_final,not one team,,,,995,,False,0,0,0,0,0,0,0,,,,
+1762442485968,Peed2ea62,Peed2ea62_baseline,baseline,24,llm_ready,,,,,,,False,0,0,0,0,0,0,,2287,,,
+1762442486677,Peed2ea62,Peed2ea62_baseline,baseline,25,robot_start,,,2850,2850,,,False,0,0,0,0,0,0,,,698,1762442483827,1762442486677
+1762442494042,Peed2ea62,Peed2ea62_baseline,baseline,25,robot_end,,"I see, communication can vary across teams. How do you ensure clear communication within your team?",,,,7352,False,0,0,0,0,0,0,,,,,
+1762442495827,Peed2ea62,Peed2ea62_baseline,baseline,25,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1762442495827,Peed2ea62,Peed2ea62_baseline,baseline,26,user_final,react meeting,,,,185,,False,0,0,0,0,0,0,875,,,,
+1762442497284,Peed2ea62,Peed2ea62_baseline,baseline,26,llm_ready,,,,,,,False,0,0,0,0,0,0,,1601,,,
+1762442497789,Peed2ea62,Peed2ea62_baseline,baseline,27,robot_start,,,2981,2981,,,False,0,0,0,0,0,0,,,492,1762442494808,1762442497789
+1762442505034,Peed2ea62,Peed2ea62_baseline,baseline,27,robot_end,,"Okay, regular meetings can help maintain clarity. What do you understand about the project lifecycle?",,,,7230,False,0,0,0,0,0,0,,,,,
+1762442509639,Peed2ea62,Peed2ea62_baseline,baseline,27,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1762442509639,Peed2ea62,Peed2ea62_baseline,baseline,28,user_final,i forgot about,,,,707,,False,0,0,0,0,0,0,272,,,,
+1762442510992,Peed2ea62,Peed2ea62_baseline,baseline,28,llm_ready,,,,,,,False,0,0,0,0,0,0,,2081,,,
+1762442511644,Peed2ea62,Peed2ea62_baseline,baseline,29,robot_start,,,3005,3005,,,False,0,0,0,0,0,0,,,636,1762442508639,1762442511644
+1762442517336,Peed2ea62,Peed2ea62_baseline,baseline,29,robot_end,,"No problem, it happens. What do you understand about the project lifecycle?",,,,5678,False,0,0,0,0,0,0,,,,,
+1762442525360,Peed2ea62,Peed2ea62_baseline,baseline,29,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1762442525360,Peed2ea62,Peed2ea62_baseline,baseline,30,user_final,i forgot the theory i use it every day,,,,2447,,False,0,0,0,0,0,0,84,,,,
+1762442526506,Peed2ea62,Peed2ea62_baseline,baseline,30,llm_ready,,,,,,,False,0,0,0,0,0,0,,2074,,,
+1762442526957,Peed2ea62,Peed2ea62_baseline,baseline,31,robot_start,,,2609,2609,,,False,0,0,0,0,0,0,,,423,1762442524348,1762442526957
+1762442534796,Peed2ea62,Peed2ea62_baseline,baseline,31,robot_end,,"That's understandable, practical experience is valuable. Can you explain the project triangle concept?",,,,7831,False,0,0,0,0,0,0,,,,,
+1762442539968,Peed2ea62,Peed2ea62_baseline,baseline,31,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1762442541257,Peed2ea62,Peed2ea62_baseline,baseline,32,user_final,yeah we have this copy time and refinance,,,,,,False,0,0,0,0,0,0,,,,,
+1762442542273,Peed2ea62,Peed2ea62_baseline,baseline,32,llm_ready,,,,,,,False,0,0,0,0,0,0,,1016,,,
+1762442542893,Peed2ea62,Peed2ea62_baseline,baseline,33,robot_start,,,1636,1636,,,False,0,0,0,0,0,0,,,574,,1762442542893
+1762442549220,Peed2ea62,Peed2ea62_baseline,baseline,33,robot_end,,"Alright, managing those elements is crucial. How do you track project milestones?",,,,6286,False,0,0,0,0,0,0,,,,,
+1762442555537,Peed2ea62,Peed2ea62_baseline,baseline,33,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1762442555537,Peed2ea62,Peed2ea62_baseline,baseline,34,user_final,how do i track milestones,,,,1777,,False,0,0,0,0,0,0,104,,,,
+1762442556569,Peed2ea62,Peed2ea62_baseline,baseline,34,llm_ready,,,,,,,False,0,0,0,0,0,0,,1945,,,
+1762442557115,Peed2ea62,Peed2ea62_baseline,baseline,35,robot_start,,,2595,2595,,,False,0,0,0,0,0,0,,,532,1762442554520,1762442557115
+1762442564814,Peed2ea62,Peed2ea62_baseline,baseline,35,robot_end,,Tracking milestones involves monitoring key project events. How do you identify stakeholders in a project?,,,,7669,False,0,0,0,0,0,0,,,,,
+1762442566564,Peed2ea62,Peed2ea62_baseline,baseline,35,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1762442566564,Peed2ea62,Peed2ea62_baseline,baseline,36,user_final,i use my milestone,,,,335,,False,0,0,0,0,0,0,144,,,,
+1762442567533,Peed2ea62,Peed2ea62_baseline,baseline,36,llm_ready,,,,,,,False,0,0,0,0,0,0,,1844,,,
+1762442568170,Peed2ea62,Peed2ea62_baseline,baseline,37,robot_start,,,2625,2625,,,False,0,0,0,0,0,0,,,622,1762442565545,1762442568170
+1762442575166,Peed2ea62,Peed2ea62_baseline,baseline,37,robot_end,,"I see, milestones can help identify them. How do you approach scheduling tasks in a project?",,,,6985,False,0,0,0,0,0,0,,,,,
+1762442580592,Peed2ea62,Peed2ea62_baseline,baseline,37,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1762442580592,Peed2ea62,Peed2ea62_baseline,baseline,38,user_final,do my task,,,,950,,False,0,0,0,0,0,0,0,,,,
+1762442581746,Peed2ea62,Peed2ea62_baseline,baseline,38,llm_ready,,,,,,,False,0,0,0,0,0,0,,2294,,,
+1762442582391,Peed2ea62,Peed2ea62_baseline,baseline,39,robot_start,,,2813,2813,,,False,0,0,0,0,0,0,,,627,1762442579578,1762442582391
+1762442589359,Peed2ea62,Peed2ea62_baseline,baseline,39,robot_end,,"Okay, completing tasks is essential. How do you estimate project timelines and resources?",,,,6957,False,0,0,0,0,0,0,,,,,
+1762442591366,Peed2ea62,Peed2ea62_baseline,baseline,39,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1762442591366,Peed2ea62,Peed2ea62_baseline,baseline,40,user_final,i first schedule my,,,,601,,False,0,0,0,0,0,0,623,,,,
+1762442592614,Peed2ea62,Peed2ea62_baseline,baseline,40,llm_ready,,,,,,,False,0,0,0,0,0,0,,1639,,,
+1762442595499,Peed2ea62,Peed2ea62_baseline,baseline,41,robot_start,,,5147,5147,,,False,0,0,0,0,0,0,,,2880,1762442590352,1762442595499
+1762442601438,Peed2ea62,Peed2ea62_baseline,baseline,41,robot_end,,"Interesting, scheduling is a key part. How do you assess and manage project risks?",,,,5929,False,0,0,0,0,0,0,,,,,
+1762442605414,Peed2ea62,Peed2ea62_baseline,baseline,41,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1762442605414,Peed2ea62,Peed2ea62_baseline,baseline,42,user_final,identify the risk,,,,519,,False,0,0,0,0,0,0,0,,,,
+1762442606534,Peed2ea62,Peed2ea62_baseline,baseline,42,llm_ready,,,,,,,False,0,0,0,0,0,0,,2272,,,
+1762442607197,Peed2ea62,Peed2ea62_baseline,baseline,43,robot_start,,,2792,2792,,,False,0,0,0,0,0,0,,,601,1762442604405,1762442607197
+1762442613467,Peed2ea62,Peed2ea62_baseline,baseline,43,robot_end,,"Alright, identifying risks is crucial. How do you ensure quality in your projects?",,,,6228,False,0,0,0,0,0,0,,,,,
+1762442619092,Peed2ea62,Peed2ea62_baseline,baseline,43,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1762442619092,Peed2ea62,Peed2ea62_baseline,baseline,44,user_final,it depends,,,,187,,False,0,0,0,0,0,0,41,,,,
+1762442620372,Peed2ea62,Peed2ea62_baseline,baseline,44,llm_ready,,,,,,,False,0,0,0,0,0,0,,2252,,,
+1762442621019,Peed2ea62,Peed2ea62_baseline,baseline,45,robot_start,,,2940,2940,,,False,0,0,0,0,0,0,,,574,1762442618079,1762442621019
+1762442627929,Peed2ea62,Peed2ea62_baseline,baseline,45,robot_end,,"I see, it can vary based on projects. What project management models are you familiar with?",,,,6880,False,0,0,0,0,0,0,,,,,
+1762442640278,Peed2ea62,Peed2ea62_baseline,baseline,45,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1762442640278,Peed2ea62,Peed2ea62_baseline,baseline,46,user_final,azure project management,,,,476,,False,0,0,0,0,0,0,845,,,,
+1762442641574,Peed2ea62,Peed2ea62_baseline,baseline,46,llm_ready,,,,,,,False,0,0,0,0,0,0,,1467,,,
+1762442642110,Peed2ea62,Peed2ea62_baseline,baseline,47,robot_start,,,2848,2848,,,False,0,0,0,0,0,0,,,528,1762442639262,1762442642110
+1762442648228,Peed2ea62,Peed2ea62_baseline,baseline,47,robot_end,,"Thanks for sharing, Azure is a tool. How do you measure project success with metrics?",,,,6108,False,0,0,0,0,0,0,,,,,
+1762442655285,Peed2ea62,Peed2ea62_baseline,baseline,47,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1762442655285,Peed2ea62,Peed2ea62_baseline,baseline,48,user_final,i track them and i compare them to the baseline,,,,2251,,False,0,0,0,0,0,0,0,,,,
+1762442656552,Peed2ea62,Peed2ea62_baseline,baseline,48,llm_ready,,,,,,,False,0,0,0,0,0,0,,2346,,,
+1762442657158,Peed2ea62,Peed2ea62_baseline,baseline,49,robot_start,,,2891,2891,,,False,0,0,0,0,0,0,,,594,1762442654267,1762442657158
+1762442665251,Peed2ea62,Peed2ea62_baseline,baseline,49,robot_end,,"Sounds good, comparing to the baseline is effective. Can you describe your experience with project milestones?",,,,8075,False,0,0,0,0,0,0,,,,,
+1762442675169,Peed2ea62,Peed2ea62_baseline,baseline,49,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1762442675169,Peed2ea62,Peed2ea62_baseline,baseline,50,user_final,milestone helped me to see if my project is going well,,,,5076,,False,0,0,0,0,0,0,105,,,,
+1762442676334,Peed2ea62,Peed2ea62_baseline,baseline,50,llm_ready,,,,,,,False,0,0,0,0,0,0,,2076,,,
+1762442676925,Peed2ea62,Peed2ea62_baseline,baseline,51,robot_start,,,2772,2772,,,False,0,0,0,0,0,0,,,576,1762442674153,1762442676925
+1762442684632,Peed2ea62,Peed2ea62_baseline,baseline,51,robot_end,,"Okay, milestones are definitely important for tracking. How do you manage communication with stakeholders?",,,,7692,False,0,0,0,0,0,0,,,,,
+1762442689841,Peed2ea62,Peed2ea62_baseline,baseline,51,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1762442689841,Peed2ea62,Peed2ea62_baseline,baseline,52,user_final,rehab meetings,,,,369,,False,0,0,0,0,0,0,782,,,,
+1762442691412,Peed2ea62,Peed2ea62_baseline,baseline,52,llm_ready,,,,,,,False,0,0,0,0,0,0,,1802,,,
+1762442691946,Peed2ea62,Peed2ea62_baseline,baseline,53,robot_start,,,3118,3118,,,False,0,0,0,0,0,0,,,512,1762442688828,1762442691946
+1762442699602,Peed2ea62,Peed2ea62_baseline,baseline,53,robot_end,,"Interesting, regular meetings can foster good communication. How do you approach scheduling tasks in a project?",,,,7643,False,0,0,0,0,0,0,,,,,
+1762442708378,Peed2ea62,Peed2ea62_baseline,baseline,53,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1762442708378,Peed2ea62,Peed2ea62_baseline,baseline,54,user_final,schedule my task i have to find people who are responsible for them,,,,4612,,False,0,0,0,0,0,0,0,,,,
+1762442709796,Peed2ea62,Peed2ea62_baseline,baseline,54,llm_ready,,,,,,,False,0,0,0,0,0,0,,2466,,,
+1762442710452,Peed2ea62,Peed2ea62_baseline,baseline,55,robot_start,,,3081,3081,,,False,0,0,0,0,0,0,,,626,1762442707371,1762442710452
+1762442717786,Peed2ea62,Peed2ea62_baseline,baseline,55,robot_end,,"I see, identifying responsible people is crucial. How do you handle estimation for project tasks?",,,,7323,False,0,0,0,0,0,0,,,,,
+1762442731397,Peed2ea62,Peed2ea62_baseline,baseline,55,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1762442731397,Peed2ea62,Peed2ea62_baseline,baseline,56,user_final,that,,,,7249,,False,0,0,0,0,0,0,456,,,,
+1762442732486,Peed2ea62,Peed2ea62_baseline,baseline,56,llm_ready,,,,,,,False,0,0,0,0,0,0,,1650,,,
+1762442733176,Peed2ea62,Peed2ea62_baseline,baseline,57,robot_start,,,2796,2796,,,False,0,0,0,0,0,0,,,683,1762442730380,1762442733176
+1762442739796,Peed2ea62,Peed2ea62_baseline,baseline,57,robot_end,,"Alright, estimation can be challenging. How do you identify and manage project risks?",,,,6592,False,0,0,0,0,0,0,,,,,
+1762442745527,Peed2ea62,Peed2ea62_baseline,baseline,57,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1762442745527,Peed2ea62,Peed2ea62_baseline,baseline,58,user_final,i already answer this question,,,,1157,,False,0,0,0,0,0,0,0,,,,
+1762442746671,Peed2ea62,Peed2ea62_baseline,baseline,58,llm_ready,,,,,,,False,0,0,0,0,0,0,,2256,,,
+1762442747343,Peed2ea62,Peed2ea62_baseline,baseline,59,robot_start,,,2825,2825,,,False,0,0,0,0,0,0,,,657,1762442744518,1762442747343
+1762442752331,Peed2ea62,Peed2ea62_baseline,baseline,59,robot_end,,I apologize for that. How do you ensure quality in your projects?,,,,4978,False,0,0,0,0,0,0,,,,,
+1762442759338,Peed2ea62,Peed2ea62_baseline,baseline,59,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1762442759338,Peed2ea62,Peed2ea62_baseline,baseline,60,user_final,i define quality criteria,,,,1755,,False,0,0,0,0,0,0,0,,,,
+1762442760494,Peed2ea62,Peed2ea62_baseline,baseline,60,llm_ready,,,,,,,False,0,0,0,0,0,0,,2316,,,
+1762442761040,Peed2ea62,Peed2ea62_baseline,baseline,61,robot_start,,,2718,2718,,,False,0,0,0,0,0,0,,,531,1762442758322,1762442761040
+1762442766478,Peed2ea62,Peed2ea62_baseline,baseline,61,robot_end,,Thanks for sharing that. What project management models are you familiar with?,,,,5430,False,0,0,0,0,0,0,,,,,
+1762442768907,Peed2ea62,Peed2ea62_baseline,baseline,61,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1762442768908,Peed2ea62,Peed2ea62_baseline,baseline,62,user_final,and i monitor this,,,,992,,False,0,0,0,0,0,0,272,,,,
+1762442771196,Peed2ea62,Peed2ea62_baseline,baseline,62,llm_ready,,,,,,,False,0,0,0,0,0,0,,3036,,,
+1762442771702,Peed2ea62,Peed2ea62_baseline,baseline,63,robot_start,,,3814,3814,,,False,0,0,0,0,0,0,,,491,1762442767888,1762442771702
+1762442777842,Peed2ea62,Peed2ea62_baseline,baseline,63,robot_end,,I understand monitoring is important. Can you explain the project lifecycle stages?,,,,6127,False,0,0,0,0,0,0,,,,,
+1762442784401,Peed2ea62,Peed2ea62_baseline,baseline,63,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1762442784401,Peed2ea62,Peed2ea62_baseline,baseline,64,user_final,initiating starting realization,,,,1167,,False,0,0,0,0,0,0,123,,,,
+1762442785337,Peed2ea62,Peed2ea62_baseline,baseline,64,llm_ready,,,,,,,False,0,0,0,0,0,0,,1828,,,
+1762442785913,Peed2ea62,Peed2ea62_baseline,baseline,65,robot_start,,,2527,2527,,,False,0,0,0,0,0,0,,,562,1762442783386,1762442785913
+1762442790348,Peed2ea62,Peed2ea62_baseline,baseline,65,robot_end,,That’s great. How do you prioritize project milestones?,,,,4430,False,0,0,0,0,0,0,,,,,
+1762442795746,Peed2ea62,Peed2ea62_baseline,baseline,65,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1762442795746,Peed2ea62,Peed2ea62_baseline,baseline,66,user_final,it depends on many things,,,,979,,False,0,0,0,0,0,0,229,,,,
+1762442796693,Peed2ea62,Peed2ea62_baseline,baseline,66,llm_ready,,,,,,,False,0,0,0,0,0,0,,1733,,,
+1762442797224,Peed2ea62,Peed2ea62_baseline,baseline,67,robot_start,,,2493,2493,,,False,0,0,0,0,0,0,,,524,1762442794731,1762442797224
+1762442801471,Peed2ea62,Peed2ea62_baseline,baseline,67,robot_end,,Interesting. How do you manage stakeholder expectations?,,,,4224,False,0,0,0,0,0,0,,,,,
+1762442807666,Peed2ea62,Peed2ea62_baseline,baseline,67,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1762442807666,Peed2ea62,Peed2ea62_baseline,baseline,68,user_final,them,,,,329,,False,0,0,0,0,0,0,1016,,,,
+1762442808796,Peed2ea62,Peed2ea62_baseline,baseline,68,llm_ready,,,,,,,False,0,0,0,0,0,0,,1130,,,
+1762442809420,Peed2ea62,Peed2ea62_baseline,baseline,69,robot_start,,,2770,2770,,,False,0,0,0,0,0,0,,,609,1762442806650,1762442809420
+1762442813048,Peed2ea62,Peed2ea62_baseline,baseline,69,robot_end,,"Okay, can you describe your approach to scheduling?",,,,3614,False,0,0,0,0,0,0,,,,,
+1762442820087,Peed2ea62,Peed2ea62_baseline,baseline,69,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1762442820088,Peed2ea62,Peed2ea62_baseline,baseline,70,user_final,defining task and milestones in planning,,,,2193,,False,0,0,0,0,0,0,290,,,,
+1762442821274,Peed2ea62,Peed2ea62_baseline,baseline,70,llm_ready,,,,,,,False,0,0,0,0,0,0,,1914,,,
+1762442821832,Peed2ea62,Peed2ea62_baseline,baseline,71,robot_start,,,2762,2762,,,False,0,0,0,0,0,0,,,542,1762442819070,1762442821832
+1762442826027,Peed2ea62,Peed2ea62_baseline,baseline,71,robot_end,,Sounds good. How do you handle estimation in projects?,,,,4176,False,0,0,0,0,0,0,,,,,
+1762442838467,Peed2ea62,Peed2ea62_baseline,baseline,71,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1762442838467,Peed2ea62,Peed2ea62_baseline,baseline,72,user_final,i estimate the task first and then the milestone and i sleep with people responsible for this task because they can estimate it better than me,,,,8315,,False,0,0,0,0,0,0,0,,,,
+1762442839418,Peed2ea62,Peed2ea62_baseline,baseline,72,llm_ready,,,,,,,False,0,0,0,0,0,0,,2005,,,
+1762442840086,Peed2ea62,Peed2ea62_baseline,baseline,73,robot_start,,,2633,2633,,,False,0,0,0,0,0,0,,,653,1762442837453,1762442840086
+1762442844444,Peed2ea62,Peed2ea62_baseline,baseline,73,robot_end,,I see. What is your understanding of project risk management?,,,,4320,False,0,0,0,0,0,0,,,,,
+1762442849445,Peed2ea62,Peed2ea62_baseline,baseline,73,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1762442850334,Peed2ea62,Peed2ea62_baseline,baseline,74,user_final,identifying the risk finding the solution,,,,,,False,0,0,0,0,0,0,,,,,
+1762442851339,Peed2ea62,Peed2ea62_baseline,baseline,74,llm_ready,,,,,,,False,0,0,0,0,0,0,,1005,,,
+1762442851880,Peed2ea62,Peed2ea62_baseline,baseline,75,robot_start,,,1546,1546,,,False,0,0,0,0,0,0,,,515,,1762442851880
+1762442856575,Peed2ea62,Peed2ea62_baseline,baseline,75,robot_end,,Thanks for sharing. How do you ensure quality in your projects?,,,,4684,False,0,0,0,0,0,0,,,,,
+1762442862455,Peed2ea62,Peed2ea62_baseline,baseline,75,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1762442862455,Peed2ea62,Peed2ea62_baseline,baseline,76,user_final,i already told you about that,,,,1556,,False,0,0,0,0,0,0,0,,,,
+1762442863375,Peed2ea62,Peed2ea62_baseline,baseline,76,llm_ready,,,,,,,False,0,0,0,0,0,0,,1993,,,
+1762442863917,Peed2ea62,Peed2ea62_baseline,baseline,77,robot_start,,,2472,2472,,,False,0,0,0,0,0,0,,,529,1762442861445,1762442863917
+1762442869094,Peed2ea62,Peed2ea62_baseline,baseline,77,robot_end,,I appreciate your input. Can you explain project management models?,,,,5170,False,0,0,0,0,0,0,,,,,
+1762442876560,Peed2ea62,Peed2ea62_baseline,baseline,77,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1762442876560,Peed2ea62,Peed2ea62_baseline,baseline,78,user_final,no i cannot i already forgot all these things,,,,4041,,False,0,0,0,0,0,0,63,,,,
+1762442877564,Peed2ea62,Peed2ea62_baseline,baseline,78,llm_ready,,,,,,,False,0,0,0,0,0,0,,1952,,,
+1762442878078,Peed2ea62,Peed2ea62_baseline,baseline,79,robot_start,,,2529,2529,,,False,0,0,0,0,0,0,,,499,1762442875549,1762442878078
+1762442882606,Peed2ea62,Peed2ea62_baseline,baseline,79,robot_end,,That's okay. How do you prioritize milestones in a project?,,,,4516,False,0,0,0,0,0,0,,,,,
+1762442883008,Peed2ea62,Peed2ea62_baseline,baseline,80,robot_start,,,7459,7459,,,False,0,0,0,0,0,0,,,388,1762442875549,1762442883008
+1762442886830,Peed2ea62,Peed2ea62_baseline,baseline,80,robot_end,,Thank you for your time. This concludes our interview.,,,,3812,False,0,0,0,0,0,0,,,,,
+1762442886830,Peed2ea62,Peed2ea62_baseline,baseline,80,session_end,,Thank you for your time. This concludes our interview.,,,,,False,0,0,0,0,0,0,,,,,

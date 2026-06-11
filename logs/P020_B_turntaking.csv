@@ -1,0 +1,188 @@
+timestamp_ms,participant_id,session_id,run_mode,turn_id,event_type,user_text,bot_text,response_time_ms,fto_ms,user_turn_len_ms,robot_turn_len_ms,interrupt_flag,barge_in_stop,false_cutin_flag,barge_in_success_flag,overlap_prev_turn,backchannel_overlap_flag,fallback_flag,asr_final_latency_ms,llm_latency_ms,tts_latency_ms,user_stop_speech,robot_start_speech
+1764866837717,Pfc7192bc,Pfc7192bc_turntaking,turntaking,1,robot_start,,"Hi, I am Furhat, your interviewer for this position you applied. Are you ready to begin?",447,447,,,False,0,0,0,0,0,0,,,441,1764866837269,1764866837716
+1764866843230,Pfc7192bc,Pfc7192bc_turntaking,turntaking,1,robot_end,,,,,,5514,False,0,0,0,0,0,0,,,,,
+1764866847211,Pfc7192bc,Pfc7192bc_turntaking,turntaking,2,user_final,hi let's go,,,,569,,False,0,0,0,0,0,0,,,,,
+1764866848808,Pfc7192bc,Pfc7192bc_turntaking,turntaking,2,llm_ready,,,,,,,False,0,0,0,0,0,0,,1617,,,
+1764866849241,Pfc7192bc,Pfc7192bc_turntaking,turntaking,3,robot_start,,"Alright, Can you tell me about your education background?",1845,1845,,,False,0,0,0,0,0,0,,,433,1764866847396,1764866849241
+1764866852322,Pfc7192bc,Pfc7192bc_turntaking,turntaking,3,robot_end,,,,,,3081,False,0,0,0,0,0,0,,,,,
+1764866854818,Pfc7192bc,Pfc7192bc_turntaking,turntaking,4,user_final,yes,,,,,,False,0,0,0,0,0,0,7407,,,,
+1764866856361,Pfc7192bc,Pfc7192bc_turntaking,turntaking,4,llm_ready,,,,,,,False,0,0,0,0,0,0,,1558,,,
+1764866857098,Pfc7192bc,Pfc7192bc_turntaking,turntaking,5,user_final,what do you want to know,,,,629,,False,0,0,0,0,0,0,279,,,,
+1764866858744,Pfc7192bc,Pfc7192bc_turntaking,turntaking,5,llm_ready,,,,,,,False,0,0,0,0,0,0,,1675,,,
+1764866860067,Pfc7192bc,Pfc7192bc_turntaking,turntaking,6,user_final,i have a studied computer engineering,,,,1960,,False,0,0,0,0,0,0,568,,,,
+1764866861953,Pfc7192bc,Pfc7192bc_turntaking,turntaking,6,llm_ready,,,,,,,False,0,0,0,0,0,0,,1901,,,
+1764866862351,Pfc7192bc,Pfc7192bc_turntaking,turntaking,7,robot_start,,"That's great, How does your education relate to project management?",2867,2867,,,False,0,0,0,0,0,0,,,398,1764866859484,1764866862351
+1764866865772,Pfc7192bc,Pfc7192bc_turntaking,turntaking,7,backchannel_overlap,,,,,,,False,0,0,0,0,1,0,,,,,
+1764866866454,Pfc7192bc,Pfc7192bc_turntaking,turntaking,7,robot_end,,,,,,4103,False,0,0,0,0,0,0,,,,,
+1764866870891,Pfc7192bc,Pfc7192bc_turntaking,turntaking,8,user_final,i had,,,,338,,False,0,0,0,0,0,0,139,,,,
+1764866872245,Pfc7192bc,Pfc7192bc_turntaking,turntaking,8,llm_ready,,,,,,,False,0,0,0,0,0,0,,1374,,,
+1764866876299,Pfc7192bc,Pfc7192bc_turntaking,turntaking,9,user_final,learned project management based on my experience,,,,3102,,False,0,0,0,0,0,0,353,,,,
+1764866876492,Pfc7192bc,Pfc7192bc_turntaking,turntaking,9,llm_ready,,,,,,,False,0,0,0,0,0,0,,210,,,
+1764866876955,Pfc7192bc,Pfc7192bc_turntaking,turntaking,10,robot_start,,"I see, What related work experience do you have?",1025,1025,,,False,0,0,0,0,0,0,,,462,1764866875929,1764866876954
+1764866880197,Pfc7192bc,Pfc7192bc_turntaking,turntaking,10,robot_end,,,,,,3243,False,0,0,0,0,0,0,,,,,
+1764866884066,Pfc7192bc,Pfc7192bc_turntaking,turntaking,11,user_final,i have,,,,356,,False,0,0,0,0,0,0,169,,,,
+1764866887300,Pfc7192bc,Pfc7192bc_turntaking,turntaking,12,user_final,worked in different type of projects,,,,2119,,False,0,0,0,0,0,0,-18,,,,
+1764866888778,Pfc7192bc,Pfc7192bc_turntaking,turntaking,12,llm_ready,,,,,,,False,0,0,0,0,0,0,,1496,,,
+1764866889156,Pfc7192bc,Pfc7192bc_turntaking,turntaking,13,robot_start,,"Interesting, Can you specify the types of projects?",1856,1856,,,False,0,0,0,0,0,0,,,378,1764866887300,1764866889156
+1764866892076,Pfc7192bc,Pfc7192bc_turntaking,turntaking,13,barge_in_cut,,,,,,,True,1,0,0,0,0,0,,,,,
+1764866892077,Pfc7192bc,Pfc7192bc_turntaking,turntaking,13,barge_in_success,,,,,,,False,0,0,1,0,0,0,,,,,
+1764866896292,Pfc7192bc,Pfc7192bc_turntaking,turntaking,14,user_final,yes i can specify,,,,1304,,False,0,0,0,0,0,0,138,,,,
+1764866898509,Pfc7192bc,Pfc7192bc_turntaking,turntaking,14,llm_ready,,,,,,,False,0,0,0,0,0,0,,2239,,,
+1764866899098,Pfc7192bc,Pfc7192bc_turntaking,turntaking,15,robot_start,,"Okay, What types of projects have you worked on?",2965,2965,,,False,0,0,0,0,0,0,,,588,1764866896132,1764866899097
+1764866902354,Pfc7192bc,Pfc7192bc_turntaking,turntaking,15,robot_end,,,,,,3257,False,0,0,0,0,0,0,,,,,
+1764866905926,Pfc7192bc,Pfc7192bc_turntaking,turntaking,16,user_final,i work on,,,,1044,,False,0,0,0,0,0,0,692,,,,
+1764866907412,Pfc7192bc,Pfc7192bc_turntaking,turntaking,16,llm_ready,,,,,,,False,0,0,0,0,0,0,,1508,,,
+1764866910591,Pfc7192bc,Pfc7192bc_turntaking,turntaking,16,llm_ready,,,,,,,False,0,0,0,0,0,0,,4687,,,
+1764866914494,Pfc7192bc,Pfc7192bc_turntaking,turntaking,16,llm_ready,,,,,,,False,0,0,0,0,0,0,,8590,,,
+1764866918551,Pfc7192bc,Pfc7192bc_turntaking,turntaking,17,user_final,application i work on web developing i work on application developing i work on recommendation system i work on some data engineering i work on,,,,10501,,False,0,0,0,0,0,0,2511,,,,
+1764866919114,Pfc7192bc,Pfc7192bc_turntaking,turntaking,17,llm_ready,,,,,,,False,0,0,0,0,0,0,,576,,,
+1764866920336,Pfc7192bc,Pfc7192bc_turntaking,turntaking,18,user_final,some machine learning,,,,917,,False,0,0,0,0,0,0,477,,,,
+1764866921791,Pfc7192bc,Pfc7192bc_turntaking,turntaking,18,llm_ready,,,,,,,False,0,0,0,0,0,0,,1469,,,
+1764866922388,Pfc7192bc,Pfc7192bc_turntaking,turntaking,19,robot_start,,"That’s great, How do you handle project deadlines?",2542,2542,,,False,0,0,0,0,0,0,,,595,1764866919845,1764866922387
+1764866925581,Pfc7192bc,Pfc7192bc_turntaking,turntaking,19,robot_end,,,,,,3194,False,0,0,0,0,0,0,,,,,
+1764866932301,Pfc7192bc,Pfc7192bc_turntaking,turntaking,20,user_final,where i follow gantt chart and mylar stones,,,,2589,,False,0,0,0,0,0,0,213,,,,
+1764866933805,Pfc7192bc,Pfc7192bc_turntaking,turntaking,20,llm_ready,,,,,,,False,0,0,0,0,0,0,,1526,,,
+1764866934158,Pfc7192bc,Pfc7192bc_turntaking,turntaking,21,robot_start,,"Alright, How do you ensure effective communication within a team?",2091,2091,,,False,0,0,0,0,0,0,,,352,1764866932066,1764866934157
+1764866938036,Pfc7192bc,Pfc7192bc_turntaking,turntaking,21,robot_end,,,,,,3879,False,0,0,0,0,0,0,,,,,
+1764866942554,Pfc7192bc,Pfc7192bc_turntaking,turntaking,22,user_final,with regular meeting,,,,1319,,False,0,0,0,0,0,0,783,,,,
+1764866943799,Pfc7192bc,Pfc7192bc_turntaking,turntaking,22,llm_ready,,,,,,,False,0,0,0,0,0,0,,1261,,,
+1764866944224,Pfc7192bc,Pfc7192bc_turntaking,turntaking,23,robot_start,,"Sounds good, How do you manage project risks?",2469,2469,,,False,0,0,0,0,0,0,,,425,1764866941755,1764866944224
+1764866947538,Pfc7192bc,Pfc7192bc_turntaking,turntaking,23,robot_end,,,,,,3314,False,0,0,0,0,0,0,,,,,
+1764866960017,Pfc7192bc,Pfc7192bc_turntaking,turntaking,23,llm_ready,,,,,,,False,0,0,0,0,0,0,,17479,,,
+1764866960606,Pfc7192bc,Pfc7192bc_turntaking,turntaking,24,user_final,when you are open to the changes and consider an analyze the tasks,,,,5590,,False,0,0,0,0,0,0,417,,,,
+1764866963512,Pfc7192bc,Pfc7192bc_turntaking,turntaking,25,user_final,here you can somehow,,,,2002,,False,0,0,0,0,0,0,818,,,,
+1764866964971,Pfc7192bc,Pfc7192bc_turntaking,turntaking,25,llm_ready,,,,,,,False,0,0,0,0,0,0,,1479,,,
+1764866965765,Pfc7192bc,Pfc7192bc_turntaking,turntaking,26,robot_start,,"Okay, How do you prioritize tasks in a project?",3090,3090,,,False,0,0,0,0,0,0,,,793,1764866962674,1764866965764
+1764866968975,Pfc7192bc,Pfc7192bc_turntaking,turntaking,26,robot_end,,,,,,3211,False,0,0,0,0,0,0,,,,,
+1764866972778,Pfc7192bc,Pfc7192bc_turntaking,turntaking,26,llm_ready,,,,,,,False,0,0,0,0,0,0,,9286,,,
+1764866976543,Pfc7192bc,Pfc7192bc_turntaking,turntaking,26,llm_ready,,,,,,,False,0,0,0,0,0,0,,13051,,,
+1764866977790,Pfc7192bc,Pfc7192bc_turntaking,turntaking,27,user_final,it depends on the delivery time and it depends on the resources it depends on,,,,7002,,False,0,0,0,0,0,0,2483,,,,
+1764866978822,Pfc7192bc,Pfc7192bc_turntaking,turntaking,28,user_final,the time,,,,210,,False,0,0,0,0,0,0,13,,,,
+1764866980415,Pfc7192bc,Pfc7192bc_turntaking,turntaking,28,llm_ready,,,,,,,False,0,0,0,0,0,0,,1612,,,
+1764866981082,Pfc7192bc,Pfc7192bc_turntaking,turntaking,29,robot_start,,"I see, How do you define project milestones?",2292,2292,,,False,0,0,0,0,0,0,,,667,1764866978790,1764866981082
+1764866984341,Pfc7192bc,Pfc7192bc_turntaking,turntaking,29,robot_end,,,,,,3259,False,0,0,0,0,0,0,,,,,
+1764867001341,Pfc7192bc,Pfc7192bc_turntaking,turntaking,30,user_final,by defining the task,,,,1456,,False,0,0,0,0,0,0,-18,,,,
+1764867002821,Pfc7192bc,Pfc7192bc_turntaking,turntaking,30,llm_ready,,,,,,,False,0,0,0,0,0,0,,1499,,,
+1764867003321,Pfc7192bc,Pfc7192bc_turntaking,turntaking,31,robot_start,,"Alright, How do you track progress on a project?",1981,1981,,,False,0,0,0,0,0,0,,,500,1764867001340,1764867003321
+1764867005030,Pfc7192bc,Pfc7192bc_turntaking,turntaking,31,barge_in_cut,,,,,,,True,1,0,0,0,0,0,,,,,
+1764867005031,Pfc7192bc,Pfc7192bc_turntaking,turntaking,31,barge_in_success,,,,,,,False,0,0,1,0,0,0,,,,,
+1764867008859,Pfc7192bc,Pfc7192bc_turntaking,turntaking,32,user_final,sorry may ask you may i ask you a question,,,,2073,,False,0,0,0,0,0,0,,,,,
+1764867010557,Pfc7192bc,Pfc7192bc_turntaking,turntaking,32,llm_ready,,,,,,,False,0,0,0,0,0,0,,1722,,,
+1764867010920,Pfc7192bc,Pfc7192bc_turntaking,turntaking,33,robot_start,,"Sure, please go ahead with your question. Is it clear for you?",1868,1868,,,False,0,0,0,0,0,0,,,363,1764867009052,1764867010920
+1764867014961,Pfc7192bc,Pfc7192bc_turntaking,turntaking,33,robot_end,,,,,,4041,False,0,0,0,0,0,0,,,,,
+1764867020602,Pfc7192bc,Pfc7192bc_turntaking,turntaking,33,llm_ready,,,,,,,False,0,0,0,0,0,0,,11767,,,
+1764867021097,Pfc7192bc,Pfc7192bc_turntaking,turntaking,34,robot_start,,I can answer questions about the company. Please ask your question.,3068,3068,,,False,0,0,0,0,0,0,,,494,1764867018028,1764867021096
+1764867021280,Pfc7192bc,Pfc7192bc_turntaking,turntaking,34,backchannel_overlap,,,,,,,False,0,0,0,0,1,0,,,,,
+1764867025351,Pfc7192bc,Pfc7192bc_turntaking,turntaking,34,robot_end,,,,,,4255,False,0,0,0,0,0,0,,,,,
+1764867029310,Pfc7192bc,Pfc7192bc_turntaking,turntaking,34,llm_ready,,,,,,,False,0,0,0,0,0,0,,20475,,,
+1764867030187,Pfc7192bc,Pfc7192bc_turntaking,turntaking,35,robot_start,,"Agile is a project management methodology focused on iterative development and flexibility. It emphasizes collaboration, customer feedback, and rapid delivery of functional software. Shall we continue?",3943,3943,,,False,0,0,0,0,0,0,,,877,1764867026244,1764867030187
+1764867043288,Pfc7192bc,Pfc7192bc_turntaking,turntaking,35,robot_end,,,,,,13101,False,0,0,0,0,0,0,,,,,
+1764867045145,Pfc7192bc,Pfc7192bc_turntaking,turntaking,36,user_final,yes,,,,27629,,False,0,0,0,0,0,0,18884,,,,
+1764867046417,Pfc7192bc,Pfc7192bc_turntaking,turntaking,37,user_final,let's go,,,,271,,False,0,0,0,0,0,0,,,,,
+1764867048731,Pfc7192bc,Pfc7192bc_turntaking,turntaking,37,llm_ready,,,,,,,False,0,0,0,0,0,0,,2331,,,
+1764867049260,Pfc7192bc,Pfc7192bc_turntaking,turntaking,38,robot_start,,"Okay, What project management models are you familiar with?",2613,2613,,,False,0,0,0,0,0,0,,,529,1764867046647,1764867049260
+1764867053140,Pfc7192bc,Pfc7192bc_turntaking,turntaking,38,robot_end,,,,,,3880,False,0,0,0,0,0,0,,,,,
+1764867057546,Pfc7192bc,Pfc7192bc_turntaking,turntaking,38,llm_ready,,,,,,,False,0,0,0,0,0,0,,11146,,,
+1764867057948,Pfc7192bc,Pfc7192bc_turntaking,turntaking,39,user_final,i am familiar with,,,,2782,,False,0,0,0,0,0,0,2188,,,,
+1764867059681,Pfc7192bc,Pfc7192bc_turntaking,turntaking,40,user_final,waterfall,,,,,,False,0,0,0,0,0,0,3921,,,,
+1764867060917,Pfc7192bc,Pfc7192bc_turntaking,turntaking,40,llm_ready,,,,,,,False,0,0,0,0,0,0,,1252,,,
+1764867061534,Pfc7192bc,Pfc7192bc_turntaking,turntaking,41,robot_start,,"Alright, Can you explain the Waterfall model briefly?",5789,5789,,,False,0,0,0,0,0,0,,,616,1764867055744,1764867061533
+1764867064979,Pfc7192bc,Pfc7192bc_turntaking,turntaking,41,robot_end,,,,,,3446,False,0,0,0,0,0,0,,,,,
+1764867072446,Pfc7192bc,Pfc7192bc_turntaking,turntaking,41,llm_ready,,,,,,,False,0,0,0,0,0,0,,12781,,,
+1764867072516,Pfc7192bc,Pfc7192bc_turntaking,turntaking,42,user_final,yeah it's linear and it consists of different phase,,,,3592,,False,0,0,0,0,0,0,,,,,
+1764867076091,Pfc7192bc,Pfc7192bc_turntaking,turntaking,42,llm_ready,,,,,,,False,0,0,0,0,0,0,,3599,,,
+1764867076505,Pfc7192bc,Pfc7192bc_turntaking,turntaking,43,robot_start,,"Great, What are the main phases of the Waterfall model?",3818,3818,,,False,0,0,0,0,0,0,,,413,1764867072686,1764867076504
+1764867079814,Pfc7192bc,Pfc7192bc_turntaking,turntaking,43,robot_end,,,,,,3310,False,0,0,0,0,0,0,,,,,
+1764867089268,Pfc7192bc,Pfc7192bc_turntaking,turntaking,44,user_final,i cannot remember initiating planning execution,,,,4761,,False,0,0,0,0,0,0,-13,,,,
+1764867089737,Pfc7192bc,Pfc7192bc_turntaking,turntaking,44,llm_ready,,,,,,,False,0,0,0,0,0,0,,484,,,
+1764867090166,Pfc7192bc,Pfc7192bc_turntaking,turntaking,45,robot_start,,"No problem, How does the Agile model differ from Waterfall?",900,900,,,False,0,0,0,0,0,0,,,429,1764867089266,1764867090166
+1764867090823,Pfc7192bc,Pfc7192bc_turntaking,turntaking,45,backchannel_overlap,,,,,,,False,0,0,0,0,1,0,,,,,
+1764867093804,Pfc7192bc,Pfc7192bc_turntaking,turntaking,45,robot_end,,,,,,3638,False,0,0,0,0,0,0,,,,,
+1764867100116,Pfc7192bc,Pfc7192bc_turntaking,turntaking,46,user_final,majorities iterative waterfall is linear,,,,3261,,False,0,0,0,0,0,0,-17,,,,
+1764867101216,Pfc7192bc,Pfc7192bc_turntaking,turntaking,46,llm_ready,,,,,,,False,0,0,0,0,0,0,,1117,,,
+1764867101702,Pfc7192bc,Pfc7192bc_turntaking,turntaking,47,robot_start,,"Alright, Agile focuses on iterative cycles and flexibility",1586,1586,,,False,0,0,0,0,0,0,,,486,1764867100116,1764867101702
+1764867106145,Pfc7192bc,Pfc7192bc_turntaking,turntaking,47,robot_end,,,,,,4443,False,0,0,0,0,0,0,,,,,
+1764867109199,Pfc7192bc,Pfc7192bc_turntaking,turntaking,48,user_final,yeah,,,,,,False,0,0,0,0,0,0,9072,,,,
+1764867110743,Pfc7192bc,Pfc7192bc_turntaking,turntaking,48,llm_ready,,,,,,,False,0,0,0,0,0,0,,1555,,,
+1764867111416,Pfc7192bc,Pfc7192bc_turntaking,turntaking,49,robot_start,,"Okay, What are your career goals in project management?",11299,11299,,,False,0,0,0,0,0,0,,,672,1764867100116,1764867111415
+1764867111889,Pfc7192bc,Pfc7192bc_turntaking,turntaking,49,backchannel_overlap,,,,,,,False,0,0,0,0,1,0,,,,,
+1764867114750,Pfc7192bc,Pfc7192bc_turntaking,turntaking,49,robot_end,,,,,,3335,False,0,0,0,0,0,0,,,,,
+1764867121699,Pfc7192bc,Pfc7192bc_turntaking,turntaking,49,llm_ready,,,,,,,False,0,0,0,0,0,0,,12511,,,
+1764867122319,Pfc7192bc,Pfc7192bc_turntaking,turntaking,50,user_final,my career goals are to improve my skills,,,,4427,,False,0,0,0,0,0,0,41,,,,
+1764867125617,Pfc7192bc,Pfc7192bc_turntaking,turntaking,50,llm_ready,,,,,,,False,0,0,0,0,0,0,,3318,,,
+1764867126118,Pfc7192bc,Pfc7192bc_turntaking,turntaking,51,robot_start,,"That’s great, How do you plan to achieve those goals?",3860,3860,,,False,0,0,0,0,0,0,,,501,1764867122258,1764867126118
+1764867129360,Pfc7192bc,Pfc7192bc_turntaking,turntaking,51,robot_end,,,,,,3242,False,0,0,0,0,0,0,,,,,
+1764867134164,Pfc7192bc,Pfc7192bc_turntaking,turntaking,52,user_final,actually,,,,,,False,0,0,0,0,0,0,11890,,,,
+1764867135529,Pfc7192bc,Pfc7192bc_turntaking,turntaking,52,llm_ready,,,,,,,False,0,0,0,0,0,0,,1381,,,
+1764867137336,Pfc7192bc,Pfc7192bc_turntaking,turntaking,53,user_final,by working,,,,1200,,False,0,0,0,0,0,0,997,,,,
+1764867138616,Pfc7192bc,Pfc7192bc_turntaking,turntaking,54,user_final,and learning,,,,373,,False,0,0,0,0,0,0,-18,,,,
+1764867140172,Pfc7192bc,Pfc7192bc_turntaking,turntaking,54,llm_ready,,,,,,,False,0,0,0,0,0,0,,1574,,,
+1764867140688,Pfc7192bc,Pfc7192bc_turntaking,turntaking,55,robot_start,,"Okay, How do you report progress to stakeholders?",2072,2072,,,False,0,0,0,0,0,0,,,516,1764867138616,1764867140688
+1764867143999,Pfc7192bc,Pfc7192bc_turntaking,turntaking,55,robot_end,,,,,,3311,False,0,0,0,0,0,0,,,,,
+1764867153805,Pfc7192bc,Pfc7192bc_turntaking,turntaking,55,llm_ready,,,,,,,False,0,0,0,0,0,0,,15207,,,
+1764867156259,Pfc7192bc,Pfc7192bc_turntaking,turntaking,55,llm_ready,,,,,,,False,0,0,0,0,0,0,,17661,,,
+1764867159525,Pfc7192bc,Pfc7192bc_turntaking,turntaking,55,llm_ready,,,,,,,False,0,0,0,0,0,0,,20927,,,
+1764867162091,Pfc7192bc,Pfc7192bc_turntaking,turntaking,56,user_final,i've always during my based on my experience i've always meet the stakeholders regularly and yeah give them the report of progresses,,,,11406,,False,0,0,0,0,0,0,,,,,
+1764867162352,Pfc7192bc,Pfc7192bc_turntaking,turntaking,56,llm_ready,,,,,,,False,0,0,0,0,0,0,,276,,,
+1764867165745,Pfc7192bc,Pfc7192bc_turntaking,turntaking,56,llm_ready,,,,,,,False,0,0,0,0,0,0,,3669,,,
+1764867166166,Pfc7192bc,Pfc7192bc_turntaking,turntaking,57,robot_start,,"Alright, How do you handle changes in project scope?",3907,3907,,,False,0,0,0,0,0,0,,,420,1764867162258,1764867166165
+1764867169612,Pfc7192bc,Pfc7192bc_turntaking,turntaking,57,robot_end,,,,,,3447,False,0,0,0,0,0,0,,,,,
+1764867173858,Pfc7192bc,Pfc7192bc_turntaking,turntaking,58,user_final,i don't know,,,,378,,False,0,0,0,0,0,0,,,,,
+1764867175876,Pfc7192bc,Pfc7192bc_turntaking,turntaking,58,llm_ready,,,,,,,False,0,0,0,0,0,0,,2043,,,
+1764867176415,Pfc7192bc,Pfc7192bc_turntaking,turntaking,59,user_final,i cannot answer to this question,,,,1319,,False,0,0,0,0,0,0,749,,,,
+1764867177453,Pfc7192bc,Pfc7192bc_turntaking,turntaking,59,llm_ready,,,,,,,False,0,0,0,0,0,0,,1062,,,
+1764867177948,Pfc7192bc,Pfc7192bc_turntaking,turntaking,60,robot_start,,"No problem, How do you monitor risks and issues?",2306,2306,,,False,0,0,0,0,0,0,,,495,1764867175642,1764867177948
+1764867181076,Pfc7192bc,Pfc7192bc_turntaking,turntaking,60,robot_end,,,,,,3128,False,0,0,0,0,0,0,,,,,
+1764867185318,Pfc7192bc,Pfc7192bc_turntaking,turntaking,61,user_final,we cannot answer this question,,,,1236,,False,0,0,0,0,0,0,528,,,,
+1764867187109,Pfc7192bc,Pfc7192bc_turntaking,turntaking,61,llm_ready,,,,,,,False,0,0,0,0,0,0,,1819,,,
+1764867187497,Pfc7192bc,Pfc7192bc_turntaking,turntaking,62,robot_start,,"That's okay, How do you ensure quality in your projects?",2734,2734,,,False,0,0,0,0,0,0,,,386,1764867184762,1764867187496
+1764867190946,Pfc7192bc,Pfc7192bc_turntaking,turntaking,62,robot_end,,,,,,3450,False,0,0,0,0,0,0,,,,,
+1764867195355,Pfc7192bc,Pfc7192bc_turntaking,turntaking,63,user_final,if it's met,,,,994,,False,0,0,0,0,0,0,581,,,,
+1764867197127,Pfc7192bc,Pfc7192bc_turntaking,turntaking,63,llm_ready,,,,,,,False,0,0,0,0,0,0,,1791,,,
+1764867197148,Pfc7192bc,Pfc7192bc_turntaking,turntaking,64,user_final,its goals,,,,153,,False,0,0,0,0,0,0,,,,,
+1764867198357,Pfc7192bc,Pfc7192bc_turntaking,turntaking,64,llm_ready,,,,,,,False,0,0,0,0,0,0,,1224,,,
+1764867198776,Pfc7192bc,Pfc7192bc_turntaking,turntaking,65,robot_start,,"Alright, How do you evaluate project success?",1478,1478,,,False,0,0,0,0,0,0,,,418,1764867197297,1764867198775
+1764867201837,Pfc7192bc,Pfc7192bc_turntaking,turntaking,65,robot_end,,,,,,3062,False,0,0,0,0,0,0,,,,,
+1764867208427,Pfc7192bc,Pfc7192bc_turntaking,turntaking,66,user_final,if it will be delivered on time,,,,1450,,False,0,0,0,0,0,0,165,,,,
+1764867209724,Pfc7192bc,Pfc7192bc_turntaking,turntaking,66,llm_ready,,,,,,,False,0,0,0,0,0,0,,1320,,,
+1764867210125,Pfc7192bc,Pfc7192bc_turntaking,turntaking,67,robot_start,,"Okay, What metrics do you use to measure success?",1885,1885,,,False,0,0,0,0,0,0,,,399,1764867208239,1764867210124
+1764867213242,Pfc7192bc,Pfc7192bc_turntaking,turntaking,67,robot_end,,,,,,3118,False,0,0,0,0,0,0,,,,,
+1764867218565,Pfc7192bc,Pfc7192bc_turntaking,turntaking,68,user_final,i cannot answer to this question,,,,1269,,False,0,0,0,0,0,0,767,,,,
+1764867221372,Pfc7192bc,Pfc7192bc_turntaking,turntaking,68,llm_ready,,,,,,,False,0,0,0,0,0,0,,2833,,,
+1764867221757,Pfc7192bc,Pfc7192bc_turntaking,turntaking,69,robot_start,,"No problem, Thank you for your time today. It was great to learn about your background.",3984,3984,,,False,0,0,0,0,0,0,,,384,1764867217772,1764867221756
+1764867227187,Pfc7192bc,Pfc7192bc_turntaking,turntaking,69,robot_end,,,,,,5431,False,0,0,0,0,0,0,,,,,
+1764867231485,Pfc7192bc,Pfc7192bc_turntaking,turntaking,70,user_final,yeah may i ask you a question,,,,1177,,False,0,0,0,0,0,0,831,,,,
+1764867233108,Pfc7192bc,Pfc7192bc_turntaking,turntaking,70,llm_ready,,,,,,,False,0,0,0,0,0,0,,1671,,,
+1764867233484,Pfc7192bc,Pfc7192bc_turntaking,turntaking,71,robot_start,,"Sure, please go ahead with your question. I'm here to help.",2878,2878,,,False,0,0,0,0,0,0,,,376,1764867230606,1764867233484
+1764867237490,Pfc7192bc,Pfc7192bc_turntaking,turntaking,71,robot_end,,,,,,4006,False,0,0,0,0,0,0,,,,,
+1764867242339,Pfc7192bc,Pfc7192bc_turntaking,turntaking,72,user_final,okay could you please tell me a little bit about the job,,,,2869,,False,0,0,0,0,0,0,2507,,,,
+1764867243921,Pfc7192bc,Pfc7192bc_turntaking,turntaking,72,llm_ready,,,,,,,False,0,0,0,0,0,0,,1603,,,
+1764867244382,Pfc7192bc,Pfc7192bc_turntaking,turntaking,73,robot_start,,Agile Co focuses on innovative solutions and improving business processes. We work across various industries to help clients achieve sustainable success.,4570,4570,,,False,0,0,0,0,0,0,,,460,1764867239811,1764867244381
+1764867247278,Pfc7192bc,Pfc7192bc_turntaking,turntaking,73,barge_in_cut,,,,,,,True,1,0,0,0,0,0,,,,,
+1764867247279,Pfc7192bc,Pfc7192bc_turntaking,turntaking,73,barge_in_success,,,,,,,False,0,0,1,0,0,0,,,,,
+1764867254663,Pfc7192bc,Pfc7192bc_turntaking,turntaking,74,user_final,it's great i don't say about the company i said tell me about the job,,,,5846,,False,0,0,0,0,0,0,14833,,,,
+1764867254853,Pfc7192bc,Pfc7192bc_turntaking,turntaking,74,llm_ready,,,,,,,False,0,0,0,0,0,0,,209,,,
+1764867255216,Pfc7192bc,Pfc7192bc_turntaking,turntaking,75,robot_start,,Agile Co focuses on innovative solutions and improving business processes. We work across various industries to help clients achieve sustainable success.,15404,15404,,,False,0,0,0,0,0,0,,,361,1764867239811,1764867255215
+1764867255450,Pfc7192bc,Pfc7192bc_turntaking,turntaking,75,backchannel_overlap,,,,,,,False,0,0,0,0,1,0,,,,,
+1764867257521,Pfc7192bc,Pfc7192bc_turntaking,turntaking,75,barge_in_cut,,,,,,,True,1,0,0,0,0,0,,,,,
+1764867257522,Pfc7192bc,Pfc7192bc_turntaking,turntaking,75,barge_in_success,,,,,,,False,0,0,1,0,0,0,,,,,
+1764867262033,Pfc7192bc,Pfc7192bc_turntaking,turntaking,76,user_final,you are telling me about the company,,,,2499,,False,0,0,0,0,0,0,,,,,
+1764867264318,Pfc7192bc,Pfc7192bc_turntaking,turntaking,76,llm_ready,,,,,,,False,0,0,0,0,0,0,,2310,,,
+1764867264468,Pfc7192bc,Pfc7192bc_turntaking,turntaking,77,user_final,i said tell me about the role,,,,1379,,False,0,0,0,0,0,0,1038,,,,
+1764867265262,Pfc7192bc,Pfc7192bc_turntaking,turntaking,78,robot_start,,"I apologize for that oversight. The job involves supporting project planning, execution, and coordination with stakeholders. You will manage project scope, time, and cost effectively. Shall we continue?",1848,1848,,,False,0,0,0,0,0,0,,,635,1764867263414,1764867265262
+1764867278917,Pfc7192bc,Pfc7192bc_turntaking,turntaking,78,robot_end,,,,,,13655,False,0,0,0,0,0,0,,,,,
+1764867281802,Pfc7192bc,Pfc7192bc_turntaking,turntaking,79,user_final,yes continue,,,,813,,False,0,0,0,0,0,0,18369,,,,
+1764867283497,Pfc7192bc,Pfc7192bc_turntaking,turntaking,79,llm_ready,,,,,,,False,0,0,0,0,0,0,,1714,,,
+1764867283996,Pfc7192bc,Pfc7192bc_turntaking,turntaking,80,robot_start,,"Alright, thank you for your understanding. Do you have any final questions or comments?",20581,20581,,,False,0,0,0,0,0,0,,,498,1764867263414,1764867283995
+1764867289269,Pfc7192bc,Pfc7192bc_turntaking,turntaking,80,robot_end,,,,,,5274,False,0,0,0,0,0,0,,,,,
+1764867295418,Pfc7192bc,Pfc7192bc_turntaking,turntaking,80,llm_ready,,,,,,,False,0,0,0,0,0,0,,13634,,,
+1764867295814,Pfc7192bc,Pfc7192bc_turntaking,turntaking,81,user_final,no how long have should i wait,,,,3159,,False,0,0,0,0,0,0,2793,,,,
+1764867297427,Pfc7192bc,Pfc7192bc_turntaking,turntaking,81,llm_ready,,,,,,,False,0,0,0,0,0,0,,1636,,,
+1764867298441,Pfc7192bc,Pfc7192bc_turntaking,turntaking,82,user_final,to get a response or feedback from you,,,,2018,,False,0,0,0,0,0,0,196,,,,
+1764867300957,Pfc7192bc,Pfc7192bc_turntaking,turntaking,82,llm_ready,,,,,,,False,0,0,0,0,0,0,,2532,,,
+1764867301406,Pfc7192bc,Pfc7192bc_turntaking,turntaking,83,robot_start,,You should expect feedback within one to two weeks. Thank you for your time today!,3176,3176,,,False,0,0,0,0,0,0,,,448,1764867298229,1764867301405
+1764867306137,Pfc7192bc,Pfc7192bc_turntaking,turntaking,83,robot_end,,,,,,4732,False,0,0,0,0,0,0,,,,,
+1764867309540,Pfc7192bc,Pfc7192bc_turntaking,turntaking,84,user_final,thank you for your time today goodbye,,,,2039,,False,0,0,0,0,0,0,-23,,,,
+1764867311132,Pfc7192bc,Pfc7192bc_turntaking,turntaking,84,llm_ready,,,,,,,False,0,0,0,0,0,0,,1616,,,
+1764867311535,Pfc7192bc,Pfc7192bc_turntaking,turntaking,85,robot_start,,"You're welcome! Goodbye, and have a great day!",1996,1996,,,False,0,0,0,0,0,0,,,403,1764867309539,1764867311535
+1764867314731,Pfc7192bc,Pfc7192bc_turntaking,turntaking,85,robot_end,,,,,,3196,False,0,0,0,0,0,0,,,,,

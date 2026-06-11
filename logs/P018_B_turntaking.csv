@@ -1,0 +1,170 @@
+timestamp_ms,participant_id,session_id,run_mode,turn_id,event_type,user_text,bot_text,response_time_ms,fto_ms,user_turn_len_ms,robot_turn_len_ms,interrupt_flag,barge_in_stop,false_cutin_flag,barge_in_success_flag,overlap_prev_turn,backchannel_overlap_flag,fallback_flag,asr_final_latency_ms,llm_latency_ms,tts_latency_ms,user_stop_speech,robot_start_speech
+1764864677965,Peb6aeb84,Peb6aeb84_turntaking,turntaking,1,robot_start,,"Hi, I am Furhat, your interviewer for this position you applied. Are you ready to begin?",523,523,,,False,0,0,0,0,0,0,,,516,1764864677442,1764864677965
+1764864683515,Peb6aeb84,Peb6aeb84_turntaking,turntaking,1,robot_end,,,,,,5550,False,0,0,0,0,0,0,,,,,
+1764864687146,Peb6aeb84,Peb6aeb84_turntaking,turntaking,2,user_final,yes i'm doing this a big game,,,,973,,False,0,0,0,0,0,0,-22,,,,
+1764864688502,Peb6aeb84,Peb6aeb84_turntaking,turntaking,2,llm_ready,,,,,,,False,0,0,0,0,0,0,,1379,,,
+1764864688967,Peb6aeb84,Peb6aeb84_turntaking,turntaking,3,robot_start,,"Alright, Can you tell me about your education background?",1820,1820,,,False,0,0,0,0,0,0,,,463,1764864687145,1764864688965
+1764864692084,Peb6aeb84,Peb6aeb84_turntaking,turntaking,3,robot_end,,,,,,3119,False,0,0,0,0,0,0,,,,,
+1764864696762,Peb6aeb84,Peb6aeb84_turntaking,turntaking,4,user_final,yes i have a studied computer engineering,,,,1791,,False,0,0,0,0,0,0,284,,,,
+1764864698045,Peb6aeb84,Peb6aeb84_turntaking,turntaking,4,llm_ready,,,,,,,False,0,0,0,0,0,0,,1301,,,
+1764864698413,Peb6aeb84,Peb6aeb84_turntaking,turntaking,5,robot_start,,"Thanks for sharing, What related work experience do you have?",1953,1953,,,False,0,0,0,0,0,0,,,368,1764864696460,1764864698413
+1764864702286,Peb6aeb84,Peb6aeb84_turntaking,turntaking,5,robot_end,,,,,,3873,False,0,0,0,0,0,0,,,,,
+1764864708233,Peb6aeb84,Peb6aeb84_turntaking,turntaking,5,llm_ready,,,,,,,False,0,0,0,0,0,0,,11489,,,
+1764864710216,Peb6aeb84,Peb6aeb84_turntaking,turntaking,5,llm_ready,,,,,,,False,0,0,0,0,0,0,,13472,,,
+1764864710708,Peb6aeb84,Peb6aeb84_turntaking,turntaking,6,robot_start,,"Okay, Can you specify your relevant roles or tasks?",2123,2123,,,False,0,0,0,0,0,0,,,490,1764864708584,1764864710707
+1764864711188,Peb6aeb84,Peb6aeb84_turntaking,turntaking,6,backchannel_overlap,,,,,,,False,0,0,0,0,1,0,,,,,
+1764864711813,Peb6aeb84,Peb6aeb84_turntaking,turntaking,6,barge_in_cut,,,,,,,True,1,0,0,0,0,0,,,,,
+1764864711814,Peb6aeb84,Peb6aeb84_turntaking,turntaking,6,barge_in_success,,,,,,,False,0,0,1,0,0,0,,,,,
+1764864713416,Peb6aeb84,Peb6aeb84_turntaking,turntaking,7,user_final,a lot of related work which related word is developing it's,,,,7735,,False,0,0,0,0,0,0,477,,,,
+1764864714259,Peb6aeb84,Peb6aeb84_turntaking,turntaking,7,llm_ready,,,,,,,False,0,0,0,0,0,0,,860,,,
+1764864714656,Peb6aeb84,Peb6aeb84_turntaking,turntaking,8,robot_start,,"I see, What hard skills do you possess in project management?",1733,1733,,,False,0,0,0,0,0,0,,,396,1764864712922,1764864714655
+1764864718609,Peb6aeb84,Peb6aeb84_turntaking,turntaking,8,robot_end,,,,,,3954,False,0,0,0,0,0,0,,,,,
+1764864729990,Peb6aeb84,Peb6aeb84_turntaking,turntaking,8,llm_ready,,,,,,,False,0,0,0,0,0,0,,16591,,,
+1764864730858,Peb6aeb84,Peb6aeb84_turntaking,turntaking,9,user_final,a lot of different project management software is actually during my studies or during my studies in university we had a course which was project management,,,,8183,,False,0,0,0,0,0,0,,,,,
+1764864738352,Peb6aeb84,Peb6aeb84_turntaking,turntaking,9,llm_ready,,,,,,,False,0,0,0,0,0,0,,7516,,,
+1764864740695,Peb6aeb84,Peb6aeb84_turntaking,turntaking,10,user_final,and yes during this course i got familiar i got familiar with different kind of project management tools,,,,7303,,False,0,0,0,0,0,0,2475,,,,
+1764864741752,Peb6aeb84,Peb6aeb84_turntaking,turntaking,10,llm_ready,,,,,,,False,0,0,0,0,0,0,,1077,,,
+1764864742238,Peb6aeb84,Peb6aeb84_turntaking,turntaking,11,robot_start,,"Sounds good, What specific project management models do you prefer?",4037,4037,,,False,0,0,0,0,0,0,,,485,1764864738200,1764864742237
+1764864742498,Peb6aeb84,Peb6aeb84_turntaking,turntaking,11,backchannel_overlap,,,,,,,False,0,0,0,0,1,0,,,,,
+1764864742895,Peb6aeb84,Peb6aeb84_turntaking,turntaking,11,backchannel_overlap,,,,,,,False,0,0,0,0,1,0,,,,,
+1764864746731,Peb6aeb84,Peb6aeb84_turntaking,turntaking,11,robot_end,,,,,,4494,False,0,0,0,0,0,0,,,,,
+1764864750763,Peb6aeb84,Peb6aeb84_turntaking,turntaking,12,user_final,i really prefer agile,,,,1536,,False,0,0,0,0,0,0,470,,,,
+1764864752441,Peb6aeb84,Peb6aeb84_turntaking,turntaking,12,llm_ready,,,,,,,False,0,0,0,0,0,0,,1698,,,
+1764864752892,Peb6aeb84,Peb6aeb84_turntaking,turntaking,13,robot_start,,"Okay, What do you find most effective about Agile?",2618,2618,,,False,0,0,0,0,0,0,,,449,1764864750273,1764864752891
+1764864756128,Peb6aeb84,Peb6aeb84_turntaking,turntaking,13,robot_end,,,,,,3237,False,0,0,0,0,0,0,,,,,
+1764864763322,Peb6aeb84,Peb6aeb84_turntaking,turntaking,13,llm_ready,,,,,,,False,0,0,0,0,0,0,,12579,,,
+1764864764851,Peb6aeb84,Peb6aeb84_turntaking,turntaking,14,user_final,the most effective things about agile is because it is iterative and,,,,6353,,False,0,0,0,0,0,0,2862,,,,
+1764864766275,Peb6aeb84,Peb6aeb84_turntaking,turntaking,14,llm_ready,,,,,,,False,0,0,0,0,0,0,,1440,,,
+1764864766725,Peb6aeb84,Peb6aeb84_turntaking,turntaking,15,robot_start,,"I see, How do you handle changes in project scope?",4752,4752,,,False,0,0,0,0,0,0,,,450,1764864761973,1764864766725
+1764864770318,Peb6aeb84,Peb6aeb84_turntaking,turntaking,15,robot_end,,,,,,3593,False,0,0,0,0,0,0,,,,,
+1764864775563,Peb6aeb84,Peb6aeb84_turntaking,turntaking,16,user_final,what do you mean about project scope,,,,2075,,False,0,0,0,0,0,0,,,,,
+1764864776743,Peb6aeb84,Peb6aeb84_turntaking,turntaking,16,llm_ready,,,,,,,False,0,0,0,0,0,0,,1200,,,
+1764864777175,Peb6aeb84,Peb6aeb84_turntaking,turntaking,17,robot_start,,I mean changes in project requirements or goals. How do you manage those changes?,1423,1423,,,False,0,0,0,0,0,0,,,432,1764864775752,1764864777175
+1764864782412,Peb6aeb84,Peb6aeb84_turntaking,turntaking,17,robot_end,,,,,,5237,False,0,0,0,0,0,0,,,,,
+1764864793931,Peb6aeb84,Peb6aeb84_turntaking,turntaking,18,user_final,did you please clarify for your question,,,,1605,,False,0,0,0,0,0,0,856,,,,
+1764864795279,Peb6aeb84,Peb6aeb84_turntaking,turntaking,18,llm_ready,,,,,,,False,0,0,0,0,0,0,,1369,,,
+1764864795782,Peb6aeb84,Peb6aeb84_turntaking,turntaking,19,robot_start,,"Sure, project scope refers to the specific goals and deliverables. How do you manage changes to those goals?",2727,2727,,,False,0,0,0,0,0,0,,,502,1764864793054,1764864795781
+1764864802854,Peb6aeb84,Peb6aeb84_turntaking,turntaking,19,robot_end,,,,,,7073,False,0,0,0,0,0,0,,,,,
+1764864818323,Peb6aeb84,Peb6aeb84_turntaking,turntaking,19,llm_ready,,,,,,,False,0,0,0,0,0,0,,24413,,,
+1764864820855,Peb6aeb84,Peb6aeb84_turntaking,turntaking,20,user_final,if some changes happen i will consider the task and these resources the skills hardest case offices of the team and the time these kind of things,,,,10267,,False,0,0,0,0,0,0,3684,,,,
+1764864821238,Peb6aeb84,Peb6aeb84_turntaking,turntaking,20,llm_ready,,,,,,,False,0,0,0,0,0,0,,404,,,
+1764864823179,Peb6aeb84,Peb6aeb84_turntaking,turntaking,21,user_final,what do you mean exactly,,,,1392,,False,0,0,0,0,0,0,,,,,
+1764864825044,Peb6aeb84,Peb6aeb84_turntaking,turntaking,22,user_final,it was right,,,,644,,False,0,0,0,0,0,0,437,,,,
+1764864826902,Peb6aeb84,Peb6aeb84_turntaking,turntaking,22,llm_ready,,,,,,,False,0,0,0,0,0,0,,1879,,,
+1764864827269,Peb6aeb84,Peb6aeb84_turntaking,turntaking,23,robot_start,,"Alright, let's move on. How do you monitor risks and issues in projects?",2683,2683,,,False,0,0,0,0,0,0,,,367,1764864824586,1764864827269
+1764864828348,Peb6aeb84,Peb6aeb84_turntaking,turntaking,23,backchannel_overlap,,,,,,,False,0,0,0,0,1,0,,,,,
+1764864832050,Peb6aeb84,Peb6aeb84_turntaking,turntaking,23,robot_end,,,,,,4781,False,0,0,0,0,0,0,,,,,
+1764864836728,Peb6aeb84,Peb6aeb84_turntaking,turntaking,24,user_final,yeah,,,,,,False,0,0,0,0,0,0,12129,,,,
+1764864838294,Peb6aeb84,Peb6aeb84_turntaking,turntaking,24,llm_ready,,,,,,,False,0,0,0,0,0,0,,1579,,,
+1764864840926,Peb6aeb84,Peb6aeb84_turntaking,turntaking,25,user_final,risks have to be analyzed before,,,,2476,,False,0,0,0,0,0,0,1362,,,,
+1764864841427,Peb6aeb84,Peb6aeb84_turntaking,turntaking,25,llm_ready,,,,,,,False,0,0,0,0,0,0,,516,,,
+1764864846165,Peb6aeb84,Peb6aeb84_turntaking,turntaking,25,llm_ready,,,,,,,False,0,0,0,0,0,0,,5254,,,
+1764864846631,Peb6aeb84,Peb6aeb84_turntaking,turntaking,26,robot_start,,"Okay, How do you analyze risks before they occur?",2740,2740,,,False,0,0,0,0,0,0,,,465,1764864843890,1764864846630
+1764864846813,Peb6aeb84,Peb6aeb84_turntaking,turntaking,26,backchannel_overlap,,,,,,,False,0,0,0,0,1,0,,,,,
+1764864847591,Peb6aeb84,Peb6aeb84_turntaking,turntaking,26,barge_in_cut,,,,,,,True,1,0,0,0,0,0,,,,,
+1764864847592,Peb6aeb84,Peb6aeb84_turntaking,turntaking,26,barge_in_success,,,,,,,False,0,0,1,0,0,0,,,,,
+1764864849200,Peb6aeb84,Peb6aeb84_turntaking,turntaking,27,user_final,and there are issues can be handled can be,,,,5641,,False,0,0,0,0,0,0,824,,,,
+1764864849604,Peb6aeb84,Peb6aeb84_turntaking,turntaking,27,llm_ready,,,,,,,False,0,0,0,0,0,0,,421,,,
+1764864853797,Peb6aeb84,Peb6aeb84_turntaking,turntaking,28,user_final,no wait when some issues happen,,,,3361,,False,0,0,0,0,0,0,1394,,,,
+1764864854687,Peb6aeb84,Peb6aeb84_turntaking,turntaking,28,llm_ready,,,,,,,False,0,0,0,0,0,0,,905,,,
+1764864859982,Peb6aeb84,Peb6aeb84_turntaking,turntaking,28,llm_ready,,,,,,,False,0,0,0,0,0,0,,6200,,,
+1764864862752,Peb6aeb84,Peb6aeb84_turntaking,turntaking,28,llm_ready,,,,,,,False,0,0,0,0,0,0,,8970,,,
+1764864863167,Peb6aeb84,Peb6aeb84_turntaking,turntaking,29,robot_start,,"I see, So you prefer team discussions for issue resolution? How do you ensure effective communication within your team?",5003,5003,,,False,0,0,0,0,0,0,,,413,1764864858162,1764864863165
+1764864868537,Peb6aeb84,Peb6aeb84_turntaking,turntaking,29,backchannel_overlap,,,,,,,False,0,0,0,0,1,0,,,,,
+1764864870515,Peb6aeb84,Peb6aeb84_turntaking,turntaking,29,robot_end,,,,,,7350,False,0,0,0,0,0,0,,,,,
+1764864871758,Peb6aeb84,Peb6aeb84_turntaking,turntaking,30,user_final,it will be better that we meet the teams and talk about issues and yeah this kind of thing,,,,16692,,False,0,0,0,0,0,0,13572,,,,
+1764864872766,Peb6aeb84,Peb6aeb84_turntaking,turntaking,30,llm_ready,,,,,,,False,0,0,0,0,0,0,,1032,,,
+1764864873203,Peb6aeb84,Peb6aeb84_turntaking,turntaking,31,robot_start,,"Okay, How do you ensure effective communication within your team?",15040,15040,,,False,0,0,0,0,0,0,,,436,1764864858162,1764864873202
+1764864877285,Peb6aeb84,Peb6aeb84_turntaking,turntaking,31,robot_end,,,,,,4083,False,0,0,0,0,0,0,,,,,
+1764864887012,Peb6aeb84,Peb6aeb84_turntaking,turntaking,31,llm_ready,,,,,,,False,0,0,0,0,0,0,,15278,,,
+1764864887410,Peb6aeb84,Peb6aeb84_turntaking,turntaking,32,robot_start,,"Alright, effective communication involves regular team meetings What tools do you use for communication?",1319,1319,,,False,0,0,0,0,0,0,,,396,1764864886090,1764864887409
+1764864893213,Peb6aeb84,Peb6aeb84_turntaking,turntaking,32,robot_end,,,,,,5804,False,0,0,0,0,0,0,,,,,
+1764864893613,Peb6aeb84,Peb6aeb84_turntaking,turntaking,33,user_final,effective communication,,,,8412,,False,0,0,0,0,0,0,7507,,,,
+1764864895174,Peb6aeb84,Peb6aeb84_turntaking,turntaking,33,llm_ready,,,,,,,False,0,0,0,0,0,0,,1577,,,
+1764864895637,Peb6aeb84,Peb6aeb84_turntaking,turntaking,34,robot_start,,"Okay, what tools do you use for communication?",9545,9545,,,False,0,0,0,0,0,0,,,461,1764864886090,1764864895635
+1764864898839,Peb6aeb84,Peb6aeb84_turntaking,turntaking,34,robot_end,,,,,,3204,False,0,0,0,0,0,0,,,,,
+1764864906520,Peb6aeb84,Peb6aeb84_turntaking,turntaking,35,user_final,what do you mean what tools for communication meeting it can be online or offline,,,,4933,,False,0,0,0,0,0,0,,,,,
+1764864908182,Peb6aeb84,Peb6aeb84_turntaking,turntaking,35,llm_ready,,,,,,,False,0,0,0,0,0,0,,1681,,,
+1764864908714,Peb6aeb84,Peb6aeb84_turntaking,turntaking,36,robot_start,,I mean platforms like Slack or Zoom. How do you prefer to report progress on projects?,2004,2004,,,False,0,0,0,0,0,0,,,532,1764864906710,1764864908714
+1764864911914,Peb6aeb84,Peb6aeb84_turntaking,turntaking,36,barge_in_cut,,,,,,,True,1,0,0,0,0,0,,,,,
+1764864911914,Peb6aeb84,Peb6aeb84_turntaking,turntaking,36,barge_in_success,,,,,,,False,0,0,1,0,0,0,,,,,
+1764864914148,Peb6aeb84,Peb6aeb84_turntaking,turntaking,37,user_final,okay it doesn't matter,,,,608,,False,0,0,0,0,0,0,,,,,
+1764864915769,Peb6aeb84,Peb6aeb84_turntaking,turntaking,38,user_final,zoom or slack,,,,743,,False,0,0,0,0,0,0,1406,,,,
+1764864917458,Peb6aeb84,Peb6aeb84_turntaking,turntaking,38,llm_ready,,,,,,,False,0,0,0,0,0,0,,1707,,,
+1764864917886,Peb6aeb84,Peb6aeb84_turntaking,turntaking,39,robot_start,,"Thanks for sharing, How do you prefer to report progress on projects?",3541,3541,,,False,0,0,0,0,0,0,,,428,1764864914345,1764864917886
+1764864922154,Peb6aeb84,Peb6aeb84_turntaking,turntaking,39,robot_end,,,,,,4268,False,0,0,0,0,0,0,,,,,
+1764864926451,Peb6aeb84,Peb6aeb84_turntaking,turntaking,40,user_final,report progress means,,,,1339,,False,0,0,0,0,0,0,12085,,,,
+1764864927483,Peb6aeb84,Peb6aeb84_turntaking,turntaking,40,llm_ready,,,,,,,False,0,0,0,0,0,0,,1053,,,
+1764864931386,Peb6aeb84,Peb6aeb84_turntaking,turntaking,40,llm_ready,,,,,,,False,0,0,0,0,0,0,,4956,,,
+1764864933248,Peb6aeb84,Peb6aeb84_turntaking,turntaking,41,user_final,meeting with stakeholders talking with a stakeholders,,,,1985,,False,0,0,0,0,0,0,,,,,
+1764864934364,Peb6aeb84,Peb6aeb84_turntaking,turntaking,41,llm_ready,,,,,,,False,0,0,0,0,0,0,,1148,,,
+1764864934755,Peb6aeb84,Peb6aeb84_turntaking,turntaking,42,robot_start,,Reporting progress means updating stakeholders on status How do you usually do that?,1295,1295,,,False,0,0,0,0,0,0,,,391,1764864933460,1764864934755
+1764864939931,Peb6aeb84,Peb6aeb84_turntaking,turntaking,42,robot_end,,,,,,5176,False,0,0,0,0,0,0,,,,,
+1764864944790,Peb6aeb84,Peb6aeb84_turntaking,turntaking,43,user_final,exactly with regular meeting,,,,773,,False,0,0,0,0,0,0,37,,,,
+1764864946488,Peb6aeb84,Peb6aeb84_turntaking,turntaking,43,llm_ready,,,,,,,False,0,0,0,0,0,0,,1723,,,
+1764864946872,Peb6aeb84,Peb6aeb84_turntaking,turntaking,44,robot_start,,"Alright, How do you handle project milestones effectively?",2143,2143,,,False,0,0,0,0,0,0,,,383,1764864944728,1764864946871
+1764864950569,Peb6aeb84,Peb6aeb84_turntaking,turntaking,44,robot_end,,,,,,3698,False,0,0,0,0,0,0,,,,,
+1764864955351,Peb6aeb84,Peb6aeb84_turntaking,turntaking,44,llm_ready,,,,,,,False,0,0,0,0,0,0,,10586,,,
+1764864955859,Peb6aeb84,Peb6aeb84_turntaking,turntaking,45,user_final,if you reach the goals on time,,,,3131,,False,0,0,0,0,0,0,-23,,,,
+1764864957201,Peb6aeb84,Peb6aeb84_turntaking,turntaking,45,llm_ready,,,,,,,False,0,0,0,0,0,0,,1365,,,
+1764864957742,Peb6aeb84,Peb6aeb84_turntaking,turntaking,46,robot_start,,"Okay, How do you ensure milestones are achieved on time?",1882,1882,,,False,0,0,0,0,0,0,,,540,1764864955859,1764864957741
+1764864961318,Peb6aeb84,Peb6aeb84_turntaking,turntaking,46,robot_end,,,,,,3577,False,0,0,0,0,0,0,,,,,
+1764864967971,Peb6aeb84,Peb6aeb84_turntaking,turntaking,46,llm_ready,,,,,,,False,0,0,0,0,0,0,,12135,,,
+1764864969969,Peb6aeb84,Peb6aeb84_turntaking,turntaking,46,llm_ready,,,,,,,False,0,0,0,0,0,0,,14133,,,
+1764864970213,Peb6aeb84,Peb6aeb84_turntaking,turntaking,47,user_final,if they are finished based on the scheduling you have done already,,,,5535,,False,0,0,0,0,0,0,1293,,,,
+1764864974193,Peb6aeb84,Peb6aeb84_turntaking,turntaking,47,llm_ready,,,,,,,False,0,0,0,0,0,0,,3996,,,
+1764864974603,Peb6aeb84,Peb6aeb84_turntaking,turntaking,48,robot_start,,"I see, How do you create and manage project schedules?",5699,5699,,,False,0,0,0,0,0,0,,,410,1764864968904,1764864974603
+1764864978248,Peb6aeb84,Peb6aeb84_turntaking,turntaking,48,robot_end,,,,,,3645,False,0,0,0,0,0,0,,,,,
+1764864987003,Peb6aeb84,Peb6aeb84_turntaking,turntaking,48,llm_ready,,,,,,,False,0,0,0,0,0,0,,16806,,,
+1764864988049,Peb6aeb84,Peb6aeb84_turntaking,turntaking,49,user_final,by using mylan installed by defining myeloma,,,,4481,,False,0,0,0,0,0,0,75,,,,
+1764864988638,Peb6aeb84,Peb6aeb84_turntaking,turntaking,49,llm_ready,,,,,,,False,0,0,0,0,0,0,,606,,,
+1764864989054,Peb6aeb84,Peb6aeb84_turntaking,turntaking,50,robot_start,,"Okay, How do you create and manage project schedules?",1097,1097,,,False,0,0,0,0,0,0,,,415,1764864987957,1764864989054
+1764864992738,Peb6aeb84,Peb6aeb84_turntaking,turntaking,50,robot_end,,,,,,3684,False,0,0,0,0,0,0,,,,,
+1764865001674,Peb6aeb84,Peb6aeb84_turntaking,turntaking,50,llm_ready,,,,,,,False,0,0,0,0,0,0,,13642,,,
+1764865001954,Peb6aeb84,Peb6aeb84_turntaking,turntaking,51,user_final,i consider a task on how long does it need to be implemented,,,,4325,,False,0,0,0,0,0,0,-17,,,,
+1764865005757,Peb6aeb84,Peb6aeb84_turntaking,turntaking,51,llm_ready,,,,,,,False,0,0,0,0,0,0,,3821,,,
+1764865006263,Peb6aeb84,Peb6aeb84_turntaking,turntaking,52,robot_start,,"Alright, How do you estimate the time required for tasks?",4310,4310,,,False,0,0,0,0,0,0,,,506,1764865001953,1764865006263
+1764865009695,Peb6aeb84,Peb6aeb84_turntaking,turntaking,52,robot_end,,,,,,3432,False,0,0,0,0,0,0,,,,,
+1764865017506,Peb6aeb84,Peb6aeb84_turntaking,turntaking,53,user_final,based on my experience,,,,1146,,False,0,0,0,0,0,0,7,,,,
+1764865019278,Peb6aeb84,Peb6aeb84_turntaking,turntaking,53,llm_ready,,,,,,,False,0,0,0,0,0,0,,1792,,,
+1764865020290,Peb6aeb84,Peb6aeb84_turntaking,turntaking,54,robot_start,,"Okay, What factors do you consider in your estimations?",2810,2810,,,False,0,0,0,0,0,0,,,1010,1764865017478,1764865020288
+1764865023728,Peb6aeb84,Peb6aeb84_turntaking,turntaking,54,robot_end,,,,,,3440,False,0,0,0,0,0,0,,,,,
+1764865029588,Peb6aeb84,Peb6aeb84_turntaking,turntaking,55,user_final,my resources the ability of the team,,,,2929,,False,0,0,0,0,0,0,1651,,,,
+1764865030213,Peb6aeb84,Peb6aeb84_turntaking,turntaking,55,llm_ready,,,,,,,False,0,0,0,0,0,0,,641,,,
+1764865035671,Peb6aeb84,Peb6aeb84_turntaking,turntaking,56,user_final,the time which stakeholders prefer,,,,3919,,False,0,0,0,0,0,0,684,,,,
+1764865036513,Peb6aeb84,Peb6aeb84_turntaking,turntaking,56,llm_ready,,,,,,,False,0,0,0,0,0,0,,859,,,
+1764865036978,Peb6aeb84,Peb6aeb84_turntaking,turntaking,57,robot_start,,"Sounds good, How do you ensure quality in your projects?",2007,2007,,,False,0,0,0,0,0,0,,,464,1764865034970,1764865036977
+1764865040610,Peb6aeb84,Peb6aeb84_turntaking,turntaking,57,robot_end,,,,,,3633,False,0,0,0,0,0,0,,,,,
+1764865044258,Peb6aeb84,Peb6aeb84_turntaking,turntaking,57,llm_ready,,,,,,,False,0,0,0,0,0,0,,8604,,,
+1764865047199,Peb6aeb84,Peb6aeb84_turntaking,turntaking,57,llm_ready,,,,,,,False,0,0,0,0,0,0,,11545,,,
+1764865049623,Peb6aeb84,Peb6aeb84_turntaking,turntaking,58,user_final,if a project meet its goals that means it reach its quality,,,,7270,,False,0,0,0,0,0,0,43,,,,
+1764865051063,Peb6aeb84,Peb6aeb84_turntaking,turntaking,58,llm_ready,,,,,,,False,0,0,0,0,0,0,,1457,,,
+1764865051667,Peb6aeb84,Peb6aeb84_turntaking,turntaking,59,robot_start,,"Okay, What metrics do you use to measure project success?",2102,2102,,,False,0,0,0,0,0,0,,,601,1764865049563,1764865051665
+1764865055293,Peb6aeb84,Peb6aeb84_turntaking,turntaking,59,robot_end,,,,,,3628,False,0,0,0,0,0,0,,,,,
+1764865060927,Peb6aeb84,Peb6aeb84_turntaking,turntaking,60,user_final,i cannot answer to this question,,,,1649,,False,0,0,0,0,0,0,1131,,,,
+1764865062303,Peb6aeb84,Peb6aeb84_turntaking,turntaking,60,llm_ready,,,,,,,False,0,0,0,0,0,0,,1400,,,
+1764865063039,Peb6aeb84,Peb6aeb84_turntaking,turntaking,61,robot_start,,"No problem, let's move on. What are your career goals in project management?",3266,3266,,,False,0,0,0,0,0,0,,,735,1764865059772,1764865063038
+1764865068173,Peb6aeb84,Peb6aeb84_turntaking,turntaking,61,robot_end,,,,,,5135,False,0,0,0,0,0,0,,,,,
+1764865075330,Peb6aeb84,Peb6aeb84_turntaking,turntaking,61,llm_ready,,,,,,,False,0,0,0,0,0,0,,14427,,,
+1764865077119,Peb6aeb84,Peb6aeb84_turntaking,turntaking,61,llm_ready,,,,,,,False,0,0,0,0,0,0,,16216,,,
+1764865079386,Peb6aeb84,Peb6aeb84_turntaking,turntaking,62,user_final,my career goals is to be more deep in project management skills,,,,7418,,False,0,0,0,0,0,0,17,,,,
+1764865083079,Peb6aeb84,Peb6aeb84_turntaking,turntaking,63,user_final,learning more new skills,,,,1456,,False,0,0,0,0,0,0,,,,,
+1764865084067,Peb6aeb84,Peb6aeb84_turntaking,turntaking,63,llm_ready,,,,,,,False,0,0,0,0,0,0,,1014,,,
+1764865087053,Peb6aeb84,Peb6aeb84_turntaking,turntaking,64,user_final,managing new projects,,,,883,,False,0,0,0,0,0,0,365,,,,
+1764865089006,Peb6aeb84,Peb6aeb84_turntaking,turntaking,64,llm_ready,,,,,,,False,0,0,0,0,0,0,,1974,,,
+1764865089493,Peb6aeb84,Peb6aeb84_turntaking,turntaking,65,robot_start,,"Alright, thank you for sharing your goals",2826,2826,,,False,0,0,0,0,0,0,,,487,1764865086667,1764865089493
+1764865089940,Peb6aeb84,Peb6aeb84_turntaking,turntaking,65,backchannel_overlap,,,,,,,False,0,0,0,0,1,0,,,,,
+1764865092120,Peb6aeb84,Peb6aeb84_turntaking,turntaking,65,robot_end,,,,,,2627,False,0,0,0,0,0,0,,,,,
+1764865093488,Peb6aeb84,Peb6aeb84_turntaking,turntaking,66,user_final,gaining a scale,,,,613,,False,0,0,0,0,0,0,423,,,,
+1764865095550,Peb6aeb84,Peb6aeb84_turntaking,turntaking,66,llm_ready,,,,,,,False,0,0,0,0,0,0,,2099,,,
+1764865095977,Peb6aeb84,Peb6aeb84_turntaking,turntaking,67,robot_start,,Thank you for sharing your goals.,2949,2949,,,False,0,0,0,0,0,0,,,427,1764865093028,1764865095977
+1764865097996,Peb6aeb84,Peb6aeb84_turntaking,turntaking,67,robot_end,,,,,,2019,False,0,0,0,0,0,0,,,,,
+1764865102802,Peb6aeb84,Peb6aeb84_turntaking,turntaking,68,user_final,you're welcome,,,,141,,False,0,0,0,0,0,0,,,,,
+1764865104979,Peb6aeb84,Peb6aeb84_turntaking,turntaking,68,llm_ready,,,,,,,False,0,0,0,0,0,0,,2194,,,
+1764865105546,Peb6aeb84,Peb6aeb84_turntaking,turntaking,69,robot_start,,Thank you for sharing your goals.,2584,2584,,,False,0,0,0,0,0,0,,,566,1764865102962,1764865105546
+1764865107227,Peb6aeb84,Peb6aeb84_turntaking,turntaking,69,robot_end,,,,,,1681,False,0,0,0,0,0,0,,,,,
+1764865110567,Peb6aeb84,Peb6aeb84_turntaking,turntaking,70,user_final,okay you're welcome,,,,370,,False,0,0,0,0,0,0,,,,,
+1764865111360,Peb6aeb84,Peb6aeb84_turntaking,turntaking,71,user_final,go ahead,,,,211,,False,0,0,0,0,0,0,,,,,
+1764865113955,Peb6aeb84,Peb6aeb84_turntaking,turntaking,71,llm_ready,,,,,,,False,0,0,0,0,0,0,,2615,,,
+1764865114359,Peb6aeb84,Peb6aeb84_turntaking,turntaking,72,robot_start,,It seems we've covered all the topics. Thank you for your time today!,2830,2830,,,False,0,0,0,0,0,0,,,403,1764865111528,1764865114358
+1764865118592,Peb6aeb84,Peb6aeb84_turntaking,turntaking,72,robot_end,,,,,,4234,False,0,0,0,0,0,0,,,,,

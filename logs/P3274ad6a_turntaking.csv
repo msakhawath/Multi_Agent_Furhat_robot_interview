@@ -1,0 +1,26 @@
+timestamp_ms,participant_id,session_id,run_mode,turn_id,event_type,user_text,bot_text,response_time_ms,fto_ms,user_turn_len_ms,robot_turn_len_ms,interrupt_flag,barge_in_stop,false_cutin_flag,barge_in_success_flag,overlap_prev_turn,backchannel_overlap_flag,fallback_flag,asr_final_latency_ms,llm_latency_ms,tts_latency_ms,user_stop_speech,robot_start_speech
+1765797216876,P3274ad6a,P3274ad6a_turntaking,turntaking,1,robot_start,,"Hi, I am Furhat, your interviewer for this position you applied. Are you ready to begin?",526,526,,,False,0,0,0,0,0,0,,,510,1765797216346,1765797216872
+1765797222051,P3274ad6a,P3274ad6a_turntaking,turntaking,1,robot_end,,,,,,5179,False,0,0,0,0,0,0,,,,,
+1765797230700,P3274ad6a,P3274ad6a_turntaking,turntaking,2,user_final,yes i'm ready to begin,,,,1030,,False,0,0,0,0,0,0,,,,,
+1765797232252,P3274ad6a,P3274ad6a_turntaking,turntaking,2,llm_ready,,,,,,,False,0,0,0,0,0,0,,1583,,,
+1765797232844,P3274ad6a,P3274ad6a_turntaking,turntaking,3,robot_start,,"Alright, Can you tell me about your education background?",1841,1841,,,False,0,0,0,0,0,0,,,590,1765797231001,1765797232842
+1765797233762,P3274ad6a,P3274ad6a_turntaking,turntaking,3,backchannel_overlap,,,,,,,False,0,0,0,0,1,0,,,,,
+1765797235834,P3274ad6a,P3274ad6a_turntaking,turntaking,3,robot_end,,,,,,2992,False,0,0,0,0,0,0,,,,,
+1765797242622,P3274ad6a,P3274ad6a_turntaking,turntaking,4,user_final,yes i have already studied data science,,,,3836,,False,0,0,0,0,0,0,11569,,,,
+1765797244114,P3274ad6a,P3274ad6a_turntaking,turntaking,4,llm_ready,,,,,,,False,0,0,0,0,0,0,,1544,,,
+1765797244622,P3274ad6a,P3274ad6a_turntaking,turntaking,5,robot_start,,"Sounds good, What specific skills did you gain from it?",13618,13618,,,False,0,0,0,0,0,0,,,503,1765797231001,1765797244619
+1765797248264,P3274ad6a,P3274ad6a_turntaking,turntaking,5,robot_end,,,,,,3645,False,0,0,0,0,0,0,,,,,
+1765797255073,P3274ad6a,P3274ad6a_turntaking,turntaking,6,user_final,i had a course about project management what do you want to know,,,,3918,,False,0,0,0,0,0,0,,,,,
+1765797256249,P3274ad6a,P3274ad6a_turntaking,turntaking,6,llm_ready,,,,,,,False,0,0,0,0,0,0,,1231,,,
+1765797256905,P3274ad6a,P3274ad6a_turntaking,turntaking,7,robot_start,,"Okay, What project management tools are you familiar with?",1459,1459,,,False,0,0,0,0,0,0,,,654,1765797255444,1765797256903
+1765797258580,P3274ad6a,P3274ad6a_turntaking,turntaking,7,backchannel_overlap,,,,,,,False,0,0,0,0,1,0,,,,,
+1765797259220,P3274ad6a,P3274ad6a_turntaking,turntaking,7,backchannel_overlap,,,,,,,False,0,0,0,0,1,0,,,,,
+1765797259475,P3274ad6a,P3274ad6a_turntaking,turntaking,7,backchannel_overlap,,,,,,,False,0,0,0,0,1,0,,,,,
+1765797260540,P3274ad6a,P3274ad6a_turntaking,turntaking,7,robot_end,,,,,,3637,False,0,0,0,0,0,0,,,,,
+1765797265422,P3274ad6a,P3274ad6a_turntaking,turntaking,7,llm_ready,,,,,,,False,0,0,0,0,0,0,,10404,,,
+1765797268138,P3274ad6a,P3274ad6a_turntaking,turntaking,8,user_final,i'm familiar with jira and project microsoft project tools,,,,5276,,False,0,0,0,0,0,0,,,,,
+1765797268486,P3274ad6a,P3274ad6a_turntaking,turntaking,8,llm_ready,,,,,,,False,0,0,0,0,0,0,,388,,,
+1765797272315,P3274ad6a,P3274ad6a_turntaking,turntaking,8,llm_ready,,,,,,,False,0,0,0,0,0,0,,4217,,,
+1765797272785,P3274ad6a,P3274ad6a_turntaking,turntaking,9,robot_start,,"That’s great, How have you applied these tools?",4248,4248,,,False,0,0,0,0,0,0,,,467,1765797268534,1765797272782
+1765797275218,P3274ad6a,P3274ad6a_turntaking,turntaking,9,backchannel_overlap,,,,,,,False,0,0,0,0,1,0,,,,,
+1765797275471,P3274ad6a,P3274ad6a_turntaking,turntaking,9,robot_end,,,,,,2689,False,0,0,0,0,0,0,,,,,

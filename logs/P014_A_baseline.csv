@@ -1,0 +1,149 @@
+timestamp_ms,participant_id,session_id,run_mode,turn_id,event_type,user_text,bot_text,response_time_ms,fto_ms,user_turn_len_ms,robot_turn_len_ms,interrupt_flag,barge_in_stop,false_cutin_flag,barge_in_success_flag,overlap_prev_turn,backchannel_overlap_flag,fallback_flag,asr_final_latency_ms,llm_latency_ms,tts_latency_ms,user_stop_speech,robot_start_speech
+1764944909904,Pcfb97b9f,Pcfb97b9f_baseline,baseline,0,session_start,,,,,,,False,0,0,0,0,0,0,,,,,
+1764944912090,Pcfb97b9f,Pcfb97b9f_baseline,baseline,1,robot_start,,,,,,,False,0,0,0,0,0,0,,,1216,,1764944912090
+1764944917601,Pcfb97b9f,Pcfb97b9f_baseline,baseline,1,robot_end,,"Hi, I am Furhat, your interviewer for this position you applied. Are you ready to begin?",,,,5506,False,0,0,0,0,0,0,,,,,
+1764944922465,Pcfb97b9f,Pcfb97b9f_baseline,baseline,1,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1764944922466,Pcfb97b9f,Pcfb97b9f_baseline,baseline,2,user_final,let's go,,,,1663,,False,0,0,0,0,0,0,408,,,,
+1764944923414,Pcfb97b9f,Pcfb97b9f_baseline,baseline,2,llm_ready,,,,,,,False,0,0,0,0,0,0,,1545,,,
+1764944923914,Pcfb97b9f,Pcfb97b9f_baseline,baseline,3,robot_start,,,2453,2453,,,False,0,0,0,0,0,0,,,494,1764944921461,1764944923914
+1764944927869,Pcfb97b9f,Pcfb97b9f_baseline,baseline,3,robot_end,,"Alright, What is your educational background in project management?",,,,3942,False,0,0,0,0,0,0,,,,,
+1764944935334,Pcfb97b9f,Pcfb97b9f_baseline,baseline,3,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1764944935334,Pcfb97b9f,Pcfb97b9f_baseline,baseline,4,user_final,i studied computer engineering,,,,1066,,False,0,0,0,0,0,0,0,,,,
+1764944937106,Pcfb97b9f,Pcfb97b9f_baseline,baseline,4,llm_ready,,,,,,,False,0,0,0,0,0,0,,2924,,,
+1764944937500,Pcfb97b9f,Pcfb97b9f_baseline,baseline,5,robot_start,,,3174,3174,,,False,0,0,0,0,0,0,,,387,1764944934326,1764944937500
+1764944941190,Pcfb97b9f,Pcfb97b9f_baseline,baseline,5,robot_end,,"Sounds good, How does your degree relate to project management?",,,,3684,False,0,0,0,0,0,0,,,,,
+1764944947384,Pcfb97b9f,Pcfb97b9f_baseline,baseline,5,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1764944947385,Pcfb97b9f,Pcfb97b9f_baseline,baseline,6,user_final,yeah i'm familiar with project management,,,,1252,,False,0,0,0,0,0,0,0,,,,
+1764944948505,Pcfb97b9f,Pcfb97b9f_baseline,baseline,6,llm_ready,,,,,,,False,0,0,0,0,0,0,,2167,,,
+1764944948994,Pcfb97b9f,Pcfb97b9f_baseline,baseline,7,robot_start,,,2615,2615,,,False,0,0,0,0,0,0,,,483,1764944946379,1764944948994
+1764944952120,Pcfb97b9f,Pcfb97b9f_baseline,baseline,7,robot_end,,"Okay, What related work experience do you have?",,,,3123,False,0,0,0,0,0,0,,,,,
+1764944960717,Pcfb97b9f,Pcfb97b9f_baseline,baseline,7,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1764944960717,Pcfb97b9f,Pcfb97b9f_baseline,baseline,8,user_final,i used a lot of project management concepts in different kind of project,,,,3817,,False,0,0,0,0,0,0,186,,,,
+1764944962218,Pcfb97b9f,Pcfb97b9f_baseline,baseline,8,llm_ready,,,,,,,False,0,0,0,0,0,0,,2322,,,
+1764944962675,Pcfb97b9f,Pcfb97b9f_baseline,baseline,9,robot_start,,,2965,2965,,,False,0,0,0,0,0,0,,,452,1764944959710,1764944962675
+1764944965926,Pcfb97b9f,Pcfb97b9f_baseline,baseline,9,robot_end,,"Interesting, Can you describe one specific project?",,,,3248,False,0,0,0,0,0,0,,,,,
+1764944967524,Pcfb97b9f,Pcfb97b9f_baseline,baseline,9,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1764944967524,Pcfb97b9f,Pcfb97b9f_baseline,baseline,10,user_final,i have already done,,,,227,,False,0,0,0,0,0,0,736,,,,
+1764944968429,Pcfb97b9f,Pcfb97b9f_baseline,baseline,10,llm_ready,,,,,,,False,0,0,0,0,0,0,,1172,,,
+1764944968843,Pcfb97b9f,Pcfb97b9f_baseline,baseline,11,robot_start,,,2322,2322,,,False,0,0,0,0,0,0,,,409,1764944966521,1764944968843
+1764944971663,Pcfb97b9f,Pcfb97b9f_baseline,baseline,11,robot_end,,"I see, Can you share the project goals?",,,,2816,False,0,0,0,0,0,0,,,,,
+1764944982009,Pcfb97b9f,Pcfb97b9f_baseline,baseline,11,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1764944982009,Pcfb97b9f,Pcfb97b9f_baseline,baseline,12,user_final,a web website,,,,802,,False,0,0,0,0,0,0,0,,,,
+1764944982858,Pcfb97b9f,Pcfb97b9f_baseline,baseline,12,llm_ready,,,,,,,False,0,0,0,0,0,0,,1954,,,
+1764944983789,Pcfb97b9f,Pcfb97b9f_baseline,baseline,13,robot_start,,,2783,2783,,,False,0,0,0,0,0,0,,,927,1764944981006,1764944983789
+1764944987804,Pcfb97b9f,Pcfb97b9f_baseline,baseline,13,robot_end,,"Alright, What project management methodologies did you use?",,,,4011,False,0,0,0,0,0,0,,,,,
+1764944991823,Pcfb97b9f,Pcfb97b9f_baseline,baseline,13,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1764944991823,Pcfb97b9f,Pcfb97b9f_baseline,baseline,14,user_final,and waterfall,,,,512,,False,0,0,0,0,0,0,0,,,,
+1764944992903,Pcfb97b9f,Pcfb97b9f_baseline,baseline,14,llm_ready,,,,,,,False,0,0,0,0,0,0,,2208,,,
+1764944993348,Pcfb97b9f,Pcfb97b9f_baseline,baseline,15,robot_start,,,2530,2530,,,False,0,0,0,0,0,0,,,438,1764944990818,1764944993348
+1764944997352,Pcfb97b9f,Pcfb97b9f_baseline,baseline,15,robot_end,,"Okay, What aspects of the Waterfall model did you find effective?",,,,3997,False,0,0,0,0,0,0,,,,,
+1764945003656,Pcfb97b9f,Pcfb97b9f_baseline,baseline,15,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1764945003656,Pcfb97b9f,Pcfb97b9f_baseline,baseline,16,user_final,it's linear and easy,,,,1233,,False,0,0,0,0,0,0,0,,,,
+1764945005020,Pcfb97b9f,Pcfb97b9f_baseline,baseline,16,llm_ready,,,,,,,False,0,0,0,0,0,0,,2410,,,
+1764945005538,Pcfb97b9f,Pcfb97b9f_baseline,baseline,17,robot_start,,,2887,2887,,,False,0,0,0,0,0,0,,,512,1764945002651,1764945005538
+1764945009171,Pcfb97b9f,Pcfb97b9f_baseline,baseline,17,robot_end,,"That’s great, How do you handle changes in project scope?",,,,3626,False,0,0,0,0,0,0,,,,,
+1764945015244,Pcfb97b9f,Pcfb97b9f_baseline,baseline,17,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1764945015244,Pcfb97b9f,Pcfb97b9f_baseline,baseline,18,user_final,when something happened we have to change,,,,1354,,False,0,0,0,0,0,0,0,,,,
+1764945016206,Pcfb97b9f,Pcfb97b9f_baseline,baseline,18,llm_ready,,,,,,,False,0,0,0,0,0,0,,2048,,,
+1764945017047,Pcfb97b9f,Pcfb97b9f_baseline,baseline,19,robot_start,,,2807,2807,,,False,0,0,0,0,0,0,,,829,1764945014240,1764945017047
+1764945020606,Pcfb97b9f,Pcfb97b9f_baseline,baseline,19,robot_end,,"Okay, How do you ensure team members adapt to changes?",,,,3555,False,0,0,0,0,0,0,,,,,
+1764945027743,Pcfb97b9f,Pcfb97b9f_baseline,baseline,19,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1764945027743,Pcfb97b9f,Pcfb97b9f_baseline,baseline,20,user_final,by talking with them and considering,,,,1640,,False,0,0,0,0,0,0,0,,,,
+1764945028834,Pcfb97b9f,Pcfb97b9f_baseline,baseline,20,llm_ready,,,,,,,False,0,0,0,0,0,0,,2095,,,
+1764945029233,Pcfb97b9f,Pcfb97b9f_baseline,baseline,21,robot_start,,,2494,2494,,,False,0,0,0,0,0,0,,,393,1764945026739,1764945029233
+1764945032369,Pcfb97b9f,Pcfb97b9f_baseline,baseline,21,robot_end,,"Sounds good, How do you monitor risks and issues?",,,,3127,False,0,0,0,0,0,0,,,,,
+1764945034687,Pcfb97b9f,Pcfb97b9f_baseline,baseline,21,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1764945034687,Pcfb97b9f,Pcfb97b9f_baseline,baseline,22,user_final,their ability,,,,368,,False,0,0,0,0,0,0,20,,,,
+1764945035890,Pcfb97b9f,Pcfb97b9f_baseline,baseline,22,llm_ready,,,,,,,False,0,0,0,0,0,0,,2188,,,
+1764945036341,Pcfb97b9f,Pcfb97b9f_baseline,baseline,23,robot_start,,,2659,2659,,,False,0,0,0,0,0,0,,,444,1764945033682,1764945036341
+1764945040033,Pcfb97b9f,Pcfb97b9f_baseline,baseline,23,robot_end,,"Alright, How do you identify potential risks in a project?",,,,3689,False,0,0,0,0,0,0,,,,,
+1764945045141,Pcfb97b9f,Pcfb97b9f_baseline,baseline,23,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1764945045141,Pcfb97b9f,Pcfb97b9f_baseline,baseline,24,user_final,i don't know,,,,390,,False,0,0,0,0,0,0,40,,,,
+1764945048626,Pcfb97b9f,Pcfb97b9f_baseline,baseline,24,llm_ready,,,,,,,False,0,0,0,0,0,0,,4450,,,
+1764945049096,Pcfb97b9f,Pcfb97b9f_baseline,baseline,25,robot_start,,,4960,4960,,,False,0,0,0,0,0,0,,,465,1764945044136,1764945049096
+1764945052788,Pcfb97b9f,Pcfb97b9f_baseline,baseline,25,robot_end,,"That's okay, How do you prioritize tasks in a project?",,,,3689,False,0,0,0,0,0,0,,,,,
+1764945058324,Pcfb97b9f,Pcfb97b9f_baseline,baseline,25,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1764945058325,Pcfb97b9f,Pcfb97b9f_baseline,baseline,26,user_final,i don't know,,,,289,,False,0,0,0,0,0,0,20,,,,
+1764945059334,Pcfb97b9f,Pcfb97b9f_baseline,baseline,26,llm_ready,,,,,,,False,0,0,0,0,0,0,,1993,,,
+1764945059802,Pcfb97b9f,Pcfb97b9f_baseline,baseline,27,robot_start,,,2481,2481,,,False,0,0,0,0,0,0,,,458,1764945057321,1764945059802
+1764945063807,Pcfb97b9f,Pcfb97b9f_baseline,baseline,27,robot_end,,"That's fine, What project management tools are you familiar with?",,,,4001,False,0,0,0,0,0,0,,,,,
+1764945083534,Pcfb97b9f,Pcfb97b9f_baseline,baseline,27,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1764945083534,Pcfb97b9f,Pcfb97b9f_baseline,baseline,28,user_final,do you hear me i said nothing,,,,1026,,False,0,0,0,0,0,0,0,,,,
+1764945084720,Pcfb97b9f,Pcfb97b9f_baseline,baseline,28,llm_ready,,,,,,,False,0,0,0,0,0,0,,2336,,,
+1764945085224,Pcfb97b9f,Pcfb97b9f_baseline,baseline,29,robot_start,,,2697,2697,,,False,0,0,0,0,0,0,,,498,1764945082527,1764945085224
+1764945089356,Pcfb97b9f,Pcfb97b9f_baseline,baseline,29,robot_end,,"I understand, Thank you for your patience. Shall we continue?",,,,4122,False,0,0,0,0,0,0,,,,,
+1764945093439,Pcfb97b9f,Pcfb97b9f_baseline,baseline,29,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1764945093439,Pcfb97b9f,Pcfb97b9f_baseline,baseline,30,user_final,yes continue,,,,184,,False,0,0,0,0,0,0,820,,,,
+1764945094356,Pcfb97b9f,Pcfb97b9f_baseline,baseline,30,llm_ready,,,,,,,False,0,0,0,0,0,0,,1101,,,
+1764945094800,Pcfb97b9f,Pcfb97b9f_baseline,baseline,31,robot_start,,,2365,2365,,,False,0,0,0,0,0,0,,,435,1764945092435,1764945094800
+1764945097612,Pcfb97b9f,Pcfb97b9f_baseline,baseline,31,robot_end,,"Okay, How do you measure project success?",,,,2807,False,0,0,0,0,0,0,,,,,
+1764945105250,Pcfb97b9f,Pcfb97b9f_baseline,baseline,31,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1764945105250,Pcfb97b9f,Pcfb97b9f_baseline,baseline,32,user_final,if the project is delivered on time,,,,1395,,False,0,0,0,0,0,0,0,,,,
+1764945106210,Pcfb97b9f,Pcfb97b9f_baseline,baseline,32,llm_ready,,,,,,,False,0,0,0,0,0,0,,2048,,,
+1764945106678,Pcfb97b9f,Pcfb97b9f_baseline,baseline,33,robot_start,,,2434,2434,,,False,0,0,0,0,0,0,,,463,1764945104244,1764945106678
+1764945110198,Pcfb97b9f,Pcfb97b9f_baseline,baseline,33,robot_end,,"Alright, What other criteria do you consider for success?",,,,3510,False,0,0,0,0,0,0,,,,,
+1764945115592,Pcfb97b9f,Pcfb97b9f_baseline,baseline,33,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1764945115593,Pcfb97b9f,Pcfb97b9f_baseline,baseline,34,user_final,i don't know,,,,307,,False,0,0,0,0,0,0,0,,,,
+1764945116891,Pcfb97b9f,Pcfb97b9f_baseline,baseline,34,llm_ready,,,,,,,False,0,0,0,0,0,0,,2343,,,
+1764945117513,Pcfb97b9f,Pcfb97b9f_baseline,baseline,35,robot_start,,,2925,2925,,,False,0,0,0,0,0,0,,,611,1764945114588,1764945117513
+1764945121197,Pcfb97b9f,Pcfb97b9f_baseline,baseline,35,robot_end,,"That's okay, How do you report progress to stakeholders?",,,,3678,False,0,0,0,0,0,0,,,,,
+1764945128398,Pcfb97b9f,Pcfb97b9f_baseline,baseline,35,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1764945128398,Pcfb97b9f,Pcfb97b9f_baseline,baseline,36,user_final,yeah when a task is finished,,,,719,,False,0,0,0,0,0,0,0,,,,
+1764945129583,Pcfb97b9f,Pcfb97b9f_baseline,baseline,36,llm_ready,,,,,,,False,0,0,0,0,0,0,,2211,,,
+1764945130175,Pcfb97b9f,Pcfb97b9f_baseline,baseline,37,robot_start,,,2782,2782,,,False,0,0,0,0,0,0,,,583,1764945127393,1764945130175
+1764945133680,Pcfb97b9f,Pcfb97b9f_baseline,baseline,37,robot_end,,"I see, What information do you include in your reports?",,,,3497,False,0,0,0,0,0,0,,,,,
+1764945141314,Pcfb97b9f,Pcfb97b9f_baseline,baseline,37,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1764945141315,Pcfb97b9f,Pcfb97b9f_baseline,baseline,38,user_final,whatever the stakeholders won,,,,1336,,False,0,0,0,0,0,0,0,,,,
+1764945142735,Pcfb97b9f,Pcfb97b9f_baseline,baseline,38,llm_ready,,,,,,,False,0,0,0,0,0,0,,2571,,,
+1764945143232,Pcfb97b9f,Pcfb97b9f_baseline,baseline,39,robot_start,,,2924,2924,,,False,0,0,0,0,0,0,,,491,1764945140308,1764945143232
+1764945147190,Pcfb97b9f,Pcfb97b9f_baseline,baseline,39,robot_end,,"Okay, How do you ensure clear communication with stakeholders?",,,,3955,False,0,0,0,0,0,0,,,,,
+1764945151870,Pcfb97b9f,Pcfb97b9f_baseline,baseline,39,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1764945151870,Pcfb97b9f,Pcfb97b9f_baseline,baseline,40,user_final,i don't know,,,,350,,False,0,0,0,0,0,0,0,,,,
+1764945152842,Pcfb97b9f,Pcfb97b9f_baseline,baseline,40,llm_ready,,,,,,,False,0,0,0,0,0,0,,2021,,,
+1764945153387,Pcfb97b9f,Pcfb97b9f_baseline,baseline,41,robot_start,,,2524,2524,,,False,0,0,0,0,0,0,,,536,1764945150863,1764945153387
+1764945156767,Pcfb97b9f,Pcfb97b9f_baseline,baseline,41,robot_end,,"That's fine, How do you handle conflicts within a team?",,,,3375,False,0,0,0,0,0,0,,,,,
+1764945163994,Pcfb97b9f,Pcfb97b9f_baseline,baseline,41,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1764945163994,Pcfb97b9f,Pcfb97b9f_baseline,baseline,42,user_final,it's communicating,,,,290,,False,0,0,0,0,0,0,738,,,,
+1764945164906,Pcfb97b9f,Pcfb97b9f_baseline,baseline,42,llm_ready,,,,,,,False,0,0,0,0,0,0,,1179,,,
+1764945165389,Pcfb97b9f,Pcfb97b9f_baseline,baseline,43,robot_start,,,2400,2400,,,False,0,0,0,0,0,0,,,476,1764945162989,1764945165389
+1764945169031,Pcfb97b9f,Pcfb97b9f_baseline,baseline,43,robot_end,,"Alright, How do you encourage collaboration among team members?",,,,3636,False,0,0,0,0,0,0,,,,,
+1764945170549,Pcfb97b9f,Pcfb97b9f_baseline,baseline,43,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1764945170549,Pcfb97b9f,Pcfb97b9f_baseline,baseline,44,user_final,and finding,,,,185,,False,0,0,0,0,0,0,842,,,,
+1764945171648,Pcfb97b9f,Pcfb97b9f_baseline,baseline,44,llm_ready,,,,,,,False,0,0,0,0,0,0,,1263,,,
+1764945172011,Pcfb97b9f,Pcfb97b9f_baseline,baseline,45,robot_start,,,2468,2468,,,False,0,0,0,0,0,0,,,360,1764945169543,1764945172011
+1764945174952,Pcfb97b9f,Pcfb97b9f_baseline,baseline,45,robot_end,,"I understand, How do you find common goals?",,,,2934,False,0,0,0,0,0,0,,,,,
+1764945188460,Pcfb97b9f,Pcfb97b9f_baseline,baseline,45,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1764945188460,Pcfb97b9f,Pcfb97b9f_baseline,baseline,46,user_final,i don't know,,,,286,,False,0,0,0,0,0,0,20,,,,
+1764945189515,Pcfb97b9f,Pcfb97b9f_baseline,baseline,46,llm_ready,,,,,,,False,0,0,0,0,0,0,,2041,,,
+1764945189996,Pcfb97b9f,Pcfb97b9f_baseline,baseline,47,robot_start,,,2542,2542,,,False,0,0,0,0,0,0,,,474,1764945187454,1764945189996
+1764945193196,Pcfb97b9f,Pcfb97b9f_baseline,baseline,47,robot_end,,"That's okay, How do you manage your time effectively?",,,,3190,False,0,0,0,0,0,0,,,,,
+1764945198185,Pcfb97b9f,Pcfb97b9f_baseline,baseline,47,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1764945198186,Pcfb97b9f,Pcfb97b9f_baseline,baseline,48,user_final,i don't know,,,,328,,False,0,0,0,0,0,0,0,,,,
+1764945199411,Pcfb97b9f,Pcfb97b9f_baseline,baseline,48,llm_ready,,,,,,,False,0,0,0,0,0,0,,2254,,,
+1764945199801,Pcfb97b9f,Pcfb97b9f_baseline,baseline,49,robot_start,,,2623,2623,,,False,0,0,0,0,0,0,,,379,1764945197178,1764945199801
+1764945203309,Pcfb97b9f,Pcfb97b9f_baseline,baseline,49,robot_end,,"That's fine, How do you stay organized during projects?",,,,3505,False,0,0,0,0,0,0,,,,,
+1764945209378,Pcfb97b9f,Pcfb97b9f_baseline,baseline,49,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1764945209378,Pcfb97b9f,Pcfb97b9f_baseline,baseline,50,user_final,would you please tell me,,,,1253,,False,0,0,0,0,0,0,0,,,,
+1764945210826,Pcfb97b9f,Pcfb97b9f_baseline,baseline,50,llm_ready,,,,,,,False,0,0,0,0,0,0,,2534,,,
+1764945211348,Pcfb97b9f,Pcfb97b9f_baseline,baseline,51,robot_start,,,2974,2974,,,False,0,0,0,0,0,0,,,515,1764945208374,1764945211348
+1764945216919,Pcfb97b9f,Pcfb97b9f_baseline,baseline,51,robot_end,,I can't provide specifics on that topic. How do you keep track of project tasks?,,,,5557,False,0,0,0,0,0,0,,,,,
+1764945220939,Pcfb97b9f,Pcfb97b9f_baseline,baseline,51,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1764945220939,Pcfb97b9f,Pcfb97b9f_baseline,baseline,52,user_final,i don't know,,,,267,,False,0,0,0,0,0,0,0,,,,
+1764945222084,Pcfb97b9f,Pcfb97b9f_baseline,baseline,52,llm_ready,,,,,,,False,0,0,0,0,0,0,,2233,,,
+1764945222886,Pcfb97b9f,Pcfb97b9f_baseline,baseline,53,robot_start,,,2952,2952,,,False,0,0,0,0,0,0,,,794,1764945219934,1764945222886
+1764945226331,Pcfb97b9f,Pcfb97b9f_baseline,baseline,53,robot_end,,"That's okay, How do you handle tight project deadlines?",,,,3442,False,0,0,0,0,0,0,,,,,
+1764945229923,Pcfb97b9f,Pcfb97b9f_baseline,baseline,53,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1764945229923,Pcfb97b9f,Pcfb97b9f_baseline,baseline,54,user_final,i don't know,,,,228,,False,0,0,0,0,0,0,0,,,,
+1764945232031,Pcfb97b9f,Pcfb97b9f_baseline,baseline,54,llm_ready,,,,,,,False,0,0,0,0,0,0,,3194,,,
+1764945232699,Pcfb97b9f,Pcfb97b9f_baseline,baseline,55,robot_start,,,3779,3779,,,False,0,0,0,0,0,0,,,656,1764945228920,1764945232699
+1764945236765,Pcfb97b9f,Pcfb97b9f_baseline,baseline,55,robot_end,,"That's fine, How do you stay motivated during challenging projects?",,,,4064,False,0,0,0,0,0,0,,,,,
+1764945240295,Pcfb97b9f,Pcfb97b9f_baseline,baseline,55,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1764945240295,Pcfb97b9f,Pcfb97b9f_baseline,baseline,56,user_final,i don't know,,,,287,,False,0,0,0,0,0,0,21,,,,
+1764945242224,Pcfb97b9f,Pcfb97b9f_baseline,baseline,56,llm_ready,,,,,,,False,0,0,0,0,0,0,,2915,,,
+1764945242879,Pcfb97b9f,Pcfb97b9f_baseline,baseline,57,robot_start,,,3589,3589,,,False,0,0,0,0,0,0,,,643,1764945239288,1764945242877
+1764945245578,Pcfb97b9f,Pcfb97b9f_baseline,baseline,57,robot_end,,"That's okay, Thank you for your time today.",,,,2696,False,0,0,0,0,0,0,,,,,
+1764945249930,Pcfb97b9f,Pcfb97b9f_baseline,baseline,57,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1764945249930,Pcfb97b9f,Pcfb97b9f_baseline,baseline,58,user_final,you're welcome goodbye,,,,1107,,False,0,0,0,0,0,0,0,,,,
+1764945251317,Pcfb97b9f,Pcfb97b9f_baseline,baseline,58,llm_ready,,,,,,,False,0,0,0,0,0,0,,2497,,,
+1764945251781,Pcfb97b9f,Pcfb97b9f_baseline,baseline,59,robot_start,,,2859,2859,,,False,0,0,0,0,0,0,,,443,1764945248922,1764945251781
+1764945256552,Pcfb97b9f,Pcfb97b9f_baseline,baseline,59,robot_end,,"Goodbye, and thank you for the interview. Best of luck with your job search!",,,,4765,False,0,0,0,0,0,0,,,,,

@@ -1,0 +1,72 @@
+timestamp_ms,participant_id,session_id,run_mode,turn_id,event_type,user_text,bot_text,response_time_ms,fto_ms,user_turn_len_ms,robot_turn_len_ms,interrupt_flag,barge_in_stop,false_cutin_flag,barge_in_success_flag,overlap_prev_turn,backchannel_overlap_flag,fallback_flag,asr_final_latency_ms,llm_latency_ms,tts_latency_ms,user_stop_speech,robot_start_speech
+1765797532090,P289cf267,P289cf267_turntaking,turntaking,1,robot_start,,"Hi, I am Furhat, your interviewer for this position you applied. Are you ready to begin?",558,558,,,False,0,0,0,0,0,0,,,535,1765797531531,1765797532089
+1765797537269,P289cf267,P289cf267_turntaking,turntaking,1,robot_end,,,,,,5180,False,0,0,0,0,0,0,,,,,
+1765797542942,P289cf267,P289cf267_turntaking,turntaking,2,user_final,hi yes let's go i'm ready to begin,,,,3231,,False,0,0,0,0,0,0,10810,,,,
+1765797544522,P289cf267,P289cf267_turntaking,turntaking,2,llm_ready,,,,,,,False,0,0,0,0,0,0,,1621,,,
+1765797545167,P289cf267,P289cf267_turntaking,turntaking,3,robot_start,,"Alright, Can you tell me about your education background?",13074,13074,,,False,0,0,0,0,0,0,,,643,1765797532091,1765797545165
+1765797546301,P289cf267,P289cf267_turntaking,turntaking,3,backchannel_overlap,,,,,,,False,0,0,0,0,1,0,,,,,
+1765797548106,P289cf267,P289cf267_turntaking,turntaking,3,robot_end,,,,,,2941,False,0,0,0,0,0,0,,,,,
+1765797555485,P289cf267,P289cf267_turntaking,turntaking,4,user_final,yes i have a bachelor in computer science and master in data science,,,,5161,,False,0,0,0,0,0,0,705,,,,
+1765797557083,P289cf267,P289cf267_turntaking,turntaking,4,llm_ready,,,,,,,False,0,0,0,0,0,0,,1634,,,
+1765797557657,P289cf267,P289cf267_turntaking,turntaking,5,robot_start,,"Okay, What was your focus in your master's program?",2912,2912,,,False,0,0,0,0,0,0,,,572,1765797554744,1765797557656
+1765797561305,P289cf267,P289cf267_turntaking,turntaking,5,robot_end,,,,,,3649,False,0,0,0,0,0,0,,,,,
+1765797567292,P289cf267,P289cf267_turntaking,turntaking,6,user_final,it was focused on data science,,,,2131,,False,0,0,0,0,0,0,1087,,,,
+1765797568935,P289cf267,P289cf267_turntaking,turntaking,6,llm_ready,,,,,,,False,0,0,0,0,0,0,,1675,,,
+1765797569439,P289cf267,P289cf267_turntaking,turntaking,7,robot_start,,"Sounds good, Did you have any related work experience?",3265,3265,,,False,0,0,0,0,0,0,,,503,1765797566173,1765797569438
+1765797572512,P289cf267,P289cf267_turntaking,turntaking,7,robot_end,,,,,,3074,False,0,0,0,0,0,0,,,,,
+1765797577058,P289cf267,P289cf267_turntaking,turntaking,8,user_final,yes i already worked for a company,,,,2194,,False,0,0,0,0,0,0,10804,,,,
+1765797578899,P289cf267,P289cf267_turntaking,turntaking,8,llm_ready,,,,,,,False,0,0,0,0,0,0,,1922,,,
+1765797579558,P289cf267,P289cf267_turntaking,turntaking,9,robot_start,,"I see, Can you elaborate on that experience?",13370,13370,,,False,0,0,0,0,0,0,,,643,1765797566173,1765797579543
+1765797582044,P289cf267,P289cf267_turntaking,turntaking,9,backchannel_overlap,,,,,,,False,0,0,0,0,1,0,,,,,
+1765797582719,P289cf267,P289cf267_turntaking,turntaking,9,robot_end,,,,,,3176,False,0,0,0,0,0,0,,,,,
+1765797586401,P289cf267,P289cf267_turntaking,turntaking,10,user_final,no i cannot,,,,869,,False,0,0,0,0,0,0,6,,,,
+1765797588291,P289cf267,P289cf267_turntaking,turntaking,10,llm_ready,,,,,,,False,0,0,0,0,0,0,,1919,,,
+1765797588686,P289cf267,P289cf267_turntaking,turntaking,11,robot_start,,"Okay, What hard skills do you possess for this role?",2319,2319,,,False,0,0,0,0,0,0,,,394,1765797586366,1765797588685
+1765797592273,P289cf267,P289cf267_turntaking,turntaking,11,robot_end,,,,,,3588,False,0,0,0,0,0,0,,,,,
+1765797598091,P289cf267,P289cf267_turntaking,turntaking,11,llm_ready,,,,,,,False,0,0,0,0,0,0,,11719,,,
+1765797598924,P289cf267,P289cf267_turntaking,turntaking,12,user_final,i have programming skills i have project management skills,,,,3523,,False,0,0,0,0,0,0,14,,,,
+1765797601684,P289cf267,P289cf267_turntaking,turntaking,12,llm_ready,,,,,,,False,0,0,0,0,0,0,,2776,,,
+1765797602306,P289cf267,P289cf267_turntaking,turntaking,13,robot_start,,"Interesting, Can you specify the project management skills?",3412,3412,,,False,0,0,0,0,0,0,,,622,1765797598894,1765797602306
+1765797606234,P289cf267,P289cf267_turntaking,turntaking,13,robot_end,,,,,,3928,False,0,0,0,0,0,0,,,,,
+1765797610392,P289cf267,P289cf267_turntaking,turntaking,14,user_final,which kind of skills do you mean,,,,1505,,False,0,0,0,0,0,0,11471,,,,
+1765797611891,P289cf267,P289cf267_turntaking,turntaking,14,llm_ready,,,,,,,False,0,0,0,0,0,0,,1526,,,
+1765797612339,P289cf267,P289cf267_turntaking,turntaking,15,robot_start,,"Okay, What specific project management skills do you have? For example, are you familiar with scheduling or risk management?",13444,13444,,,False,0,0,0,0,0,0,,,447,1765797598894,1765797612338
+1765797620053,P289cf267,P289cf267_turntaking,turntaking,15,robot_end,,,,,,7715,False,0,0,0,0,0,0,,,,,
+1765797623926,P289cf267,P289cf267_turntaking,turntaking,16,user_final,yes i am familiar,,,,907,,False,0,0,0,0,0,0,,,,,
+1765797625805,P289cf267,P289cf267_turntaking,turntaking,17,user_final,with this kind of skills,,,,928,,False,0,0,0,0,0,0,,,,,
+1765797627337,P289cf267,P289cf267_turntaking,turntaking,17,llm_ready,,,,,,,False,0,0,0,0,0,0,,1562,,,
+1765797627802,P289cf267,P289cf267_turntaking,turntaking,18,robot_start,,"Thanks for sharing, Can you describe your teamwork experience?",1736,1736,,,False,0,0,0,0,0,0,,,464,1765797626065,1765797627801
+1765797631193,P289cf267,P289cf267_turntaking,turntaking,18,robot_end,,,,,,3392,False,0,0,0,0,0,0,,,,,
+1765797635663,P289cf267,P289cf267_turntaking,turntaking,19,user_final,yes during my job,,,,1630,,False,0,0,0,0,0,0,9576,,,,
+1765797637105,P289cf267,P289cf267_turntaking,turntaking,19,llm_ready,,,,,,,False,0,0,0,0,0,0,,1464,,,
+1765797639791,P289cf267,P289cf267_turntaking,turntaking,20,user_final,i have gained some experience in teamwork,,,,3703,,False,0,0,0,0,0,0,197,,,,
+1765797641324,P289cf267,P289cf267_turntaking,turntaking,20,llm_ready,,,,,,,False,0,0,0,0,0,0,,1550,,,
+1765797641831,P289cf267,P289cf267_turntaking,turntaking,21,robot_start,,"Okay, How did you contribute to your team's success?",2254,2254,,,False,0,0,0,0,0,0,,,507,1765797639577,1765797641831
+1765797645009,P289cf267,P289cf267_turntaking,turntaking,21,barge_in_cut,,,,,,,True,1,0,0,0,0,0,,,,,
+1765797645010,P289cf267,P289cf267_turntaking,turntaking,21,barge_in_success,,,,,,,False,0,0,1,0,0,0,,,,,
+1765797647911,P289cf267,P289cf267_turntaking,turntaking,22,user_final,sorry you may ask you a question,,,,1348,,False,0,0,0,0,0,0,,,,,
+1765797649452,P289cf267,P289cf267_turntaking,turntaking,22,llm_ready,,,,,,,False,0,0,0,0,0,0,,1568,,,
+1765797650144,P289cf267,P289cf267_turntaking,turntaking,23,robot_start,,"I understand, but please confirm if you are ready to continue. Shall we continue?",1929,1929,,,False,0,0,0,0,0,0,,,690,1765797648213,1765797650142
+1765797655218,P289cf267,P289cf267_turntaking,turntaking,23,robot_end,,,,,,5076,False,0,0,0,0,0,0,,,,,
+1765797661304,P289cf267,P289cf267_turntaking,turntaking,24,user_final,i have a question could you please tell me about the company,,,,3131,,False,0,0,0,0,0,0,,,,,
+1765797663290,P289cf267,P289cf267_turntaking,turntaking,24,llm_ready,,,,,,,False,0,0,0,0,0,0,,2010,,,
+1765797663759,P289cf267,P289cf267_turntaking,turntaking,25,robot_start,,"I appreciate your interest, but let's focus on your qualifications. Are you ready to continue with the interview? Shall we continue?",2234,2234,,,False,0,0,0,0,0,0,,,467,1765797661523,1765797663757
+1765797671751,P289cf267,P289cf267_turntaking,turntaking,25,robot_end,,,,,,7994,False,0,0,0,0,0,0,,,,,
+1765797676943,P289cf267,P289cf267_turntaking,turntaking,26,user_final,i want to know i have a question about the company,,,,2285,,False,0,0,0,0,0,0,,,,,
+1765797678373,P289cf267,P289cf267_turntaking,turntaking,26,llm_ready,,,,,,,False,0,0,0,0,0,0,,1456,,,
+1765797679005,P289cf267,P289cf267_turntaking,turntaking,27,robot_start,,"I understand your interest, but let's focus on your qualifications first. Are you ready to continue with the interview? Shall we continue?",1815,1815,,,False,0,0,0,0,0,0,,,631,1765797677189,1765797679004
+1765797682325,P289cf267,P289cf267_turntaking,turntaking,27,barge_in_cut,,,,,,,True,1,0,0,0,0,0,,,,,
+1765797682326,P289cf267,P289cf267_turntaking,turntaking,27,barge_in_success,,,,,,,False,0,0,1,0,0,0,,,,,
+1765797684476,P289cf267,P289cf267_turntaking,turntaking,28,user_final,how the company,,,,844,,False,0,0,0,0,0,0,7265,,,,
+1765797686624,P289cf267,P289cf267_turntaking,turntaking,28,llm_ready,,,,,,,False,0,0,0,0,0,0,,2170,,,
+1765797687298,P289cf267,P289cf267_turntaking,turntaking,29,robot_start,,"I appreciate your curiosity about the company. However, let's focus on your qualifications for now. Are you ready to continue with the interview? Shall we continue?",10108,10108,,,False,0,0,0,0,0,0,,,673,1765797677189,1765797687297
+1765797693157,P289cf267,P289cf267_turntaking,turntaking,29,barge_in_cut,,,,,,,True,1,0,0,0,0,0,,,,,
+1765797693158,P289cf267,P289cf267_turntaking,turntaking,29,barge_in_success,,,,,,,False,0,0,1,0,0,0,,,,,
+1765797695032,P289cf267,P289cf267_turntaking,turntaking,30,user_final,tell me about the company,,,,972,,False,0,0,0,0,0,0,17817,,,,
+1765797697167,P289cf267,P289cf267_turntaking,turntaking,30,llm_ready,,,,,,,False,0,0,0,0,0,0,,2160,,,
+1765797697644,P289cf267,P289cf267_turntaking,turntaking,31,robot_start,,"Agile Co is a technology and consulting company based in Hamburg, Germany. We focus on delivering innovative solutions and improving business processes across various industries.",20453,20453,,,False,0,0,0,0,0,0,,,475,1765797677189,1765797697642
+1765797708648,P289cf267,P289cf267_turntaking,turntaking,31,robot_end,,,,,,11006,False,0,0,0,0,0,0,,,,,
+1765797713498,P289cf267,P289cf267_turntaking,turntaking,32,user_final,okay thank you,,,,530,,False,0,0,0,0,0,0,,,,,
+1765797714655,P289cf267,P289cf267_turntaking,turntaking,32,llm_ready,,,,,,,False,0,0,0,0,0,0,,1182,,,
+1765797715064,P289cf267,P289cf267_turntaking,turntaking,33,robot_start,,"Alright, Can you tell me about your problem-solving skills?",1334,1334,,,False,0,0,0,0,0,0,,,405,1765797713726,1765797715060
+1765797718503,P289cf267,P289cf267_turntaking,turntaking,33,robot_end,,,,,,3443,False,0,0,0,0,0,0,,,,,

@@ -1,0 +1,169 @@
+timestamp_ms,participant_id,session_id,run_mode,turn_id,event_type,user_text,bot_text,response_time_ms,fto_ms,user_turn_len_ms,robot_turn_len_ms,interrupt_flag,barge_in_stop,false_cutin_flag,barge_in_success_flag,overlap_prev_turn,backchannel_overlap_flag,fallback_flag,asr_final_latency_ms,llm_latency_ms,tts_latency_ms,user_stop_speech,robot_start_speech
+1764943125081,P744fe7ee,P744fe7ee_baseline,baseline,0,session_start,,,,,,,False,0,0,0,0,0,0,,,,,
+1764943128143,P744fe7ee,P744fe7ee_baseline,baseline,1,robot_start,,,,,,,False,0,0,0,0,0,0,,,2051,,1764943128143
+1764943133773,P744fe7ee,P744fe7ee_baseline,baseline,1,robot_end,,"Hi, I am Furhat, your interviewer for this position you applied. Are you ready to begin?",,,,5621,False,0,0,0,0,0,0,,,,,
+1764943138783,P744fe7ee,P744fe7ee_baseline,baseline,1,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1764943138783,P744fe7ee,P744fe7ee_baseline,baseline,2,user_final,yes i'm ready to begin,,,,963,,False,0,0,0,0,0,0,0,,,,
+1764943141035,P744fe7ee,P744fe7ee_baseline,baseline,2,llm_ready,,,,,,,False,0,0,0,0,0,0,,3320,,,
+1764943142175,P744fe7ee,P744fe7ee_baseline,baseline,3,robot_start,,,4399,4399,,,False,0,0,0,0,0,0,,,1130,1764943137776,1764943142175
+1764943145250,P744fe7ee,P744fe7ee_baseline,baseline,3,robot_end,,"Alright, Can you tell me about your education background?",,,,3071,False,0,0,0,0,0,0,,,,,
+1764943150505,P744fe7ee,P744fe7ee_baseline,baseline,3,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1764943150506,P744fe7ee,P744fe7ee_baseline,baseline,4,user_final,yes i have studied electronics,,,,1704,,False,0,0,0,0,0,0,0,,,,
+1764943152724,P744fe7ee,P744fe7ee_baseline,baseline,4,llm_ready,,,,,,,False,0,0,0,0,0,0,,3345,,,
+1764943153536,P744fe7ee,P744fe7ee_baseline,baseline,5,robot_start,,,4034,4034,,,False,0,0,0,0,0,0,,,785,1764943149502,1764943153536
+1764943158121,P744fe7ee,P744fe7ee_baseline,baseline,5,robot_end,,"Sounds good, What specific project management courses did you take?",,,,4577,False,0,0,0,0,0,0,,,,,
+1764943165589,P744fe7ee,P744fe7ee_baseline,baseline,5,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1764943165589,P744fe7ee,P744fe7ee_baseline,baseline,6,user_final,at general project management course,,,,1662,,False,0,0,0,0,0,0,0,,,,
+1764943166818,P744fe7ee,P744fe7ee_baseline,baseline,6,llm_ready,,,,,,,False,0,0,0,0,0,0,,2296,,,
+1764943168261,P744fe7ee,P744fe7ee_baseline,baseline,7,robot_start,,,3677,3677,,,False,0,0,0,0,0,0,,,1430,1764943164584,1764943168261
+1764943171274,P744fe7ee,P744fe7ee_baseline,baseline,7,robot_end,,"Okay, What skills did you gain from that course?",,,,2997,False,0,0,0,0,0,0,,,,,
+1764943183888,P744fe7ee,P744fe7ee_baseline,baseline,7,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1764943183889,P744fe7ee,P744fe7ee_baseline,baseline,8,user_final,many skills i get familiar with agile waterfall project lifecycle project pipelines,,,,6984,,False,0,0,0,0,0,0,0,,,,
+1764943184746,P744fe7ee,P744fe7ee_baseline,baseline,8,llm_ready,,,,,,,False,0,0,0,0,0,0,,1967,,,
+1764943185150,P744fe7ee,P744fe7ee_baseline,baseline,9,robot_start,,,2269,2269,,,False,0,0,0,0,0,0,,,395,1764943182881,1764943185150
+1764943188705,P744fe7ee,P744fe7ee_baseline,baseline,9,robot_end,,"I see, Can you elaborate on your related work experience?",,,,3550,False,0,0,0,0,0,0,,,,,
+1764943190738,P744fe7ee,P744fe7ee_baseline,baseline,9,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1764943190739,P744fe7ee,P744fe7ee_baseline,baseline,10,user_final,project triangle,,,,595,,False,0,0,0,0,0,0,205,,,,
+1764943192433,P744fe7ee,P744fe7ee_baseline,baseline,10,llm_ready,,,,,,,False,0,0,0,0,0,0,,2497,,,
+1764943192904,P744fe7ee,P744fe7ee_baseline,baseline,11,robot_start,,,3173,3173,,,False,0,0,0,0,0,0,,,465,1764943189731,1764943192904
+1764943196293,P744fe7ee,P744fe7ee_baseline,baseline,11,robot_end,,"Alright, Can you share any specific projects you worked on?",,,,3380,False,0,0,0,0,0,0,,,,,
+1764943200790,P744fe7ee,P744fe7ee_baseline,baseline,11,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1764943200790,P744fe7ee,P744fe7ee_baseline,baseline,12,user_final,yes i have done,,,,596,,False,0,0,0,0,0,0,841,,,,
+1764943201729,P744fe7ee,P744fe7ee_baseline,baseline,12,llm_ready,,,,,,,False,0,0,0,0,0,0,,1104,,,
+1764943202194,P744fe7ee,P744fe7ee_baseline,baseline,13,robot_start,,,2410,2410,,,False,0,0,0,0,0,0,,,458,1764943199784,1764943202194
+1764943205083,P744fe7ee,P744fe7ee_baseline,baseline,13,robot_end,,"Okay, Can you describe one project in detail?",,,,2884,False,0,0,0,0,0,0,,,,,
+1764943215989,P744fe7ee,P744fe7ee_baseline,baseline,13,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1764943221324,P744fe7ee,P744fe7ee_baseline,baseline,14,user_final,yes i have worked in a project which was electronics board and we had to implement some kind of electronics and we were a team,,,,10368,,False,0,0,0,0,0,0,1867,,,,
+1764943222842,P744fe7ee,P744fe7ee_baseline,baseline,14,llm_ready,,,,,,,False,0,0,0,0,0,0,,1518,,,
+1764943224019,P744fe7ee,P744fe7ee_baseline,baseline,15,robot_start,,,4562,4562,,,False,0,0,0,0,0,0,,,1169,1764943219457,1764943224019
+1764943226584,P744fe7ee,P744fe7ee_baseline,baseline,15,robot_end,,"Interesting, What was your role in that project?",,,,2560,False,0,0,0,0,0,0,,,,,
+1764943234952,P744fe7ee,P744fe7ee_baseline,baseline,15,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1764943234952,P744fe7ee,P744fe7ee_baseline,baseline,16,user_final,i was project management and electronics engineer,,,,2587,,False,0,0,0,0,0,0,596,,,,
+1764943237434,P744fe7ee,P744fe7ee_baseline,baseline,16,llm_ready,,,,,,,False,0,0,0,0,0,0,,2893,,,
+1764943237902,P744fe7ee,P744fe7ee_baseline,baseline,17,robot_start,,,3957,3957,,,False,0,0,0,0,0,0,,,460,1764943233945,1764943237902
+1764943242482,P744fe7ee,P744fe7ee_baseline,baseline,17,robot_end,,"Sounds good, What specific project management techniques did you use?",,,,4573,False,0,0,0,0,0,0,,,,,
+1764943248085,P744fe7ee,P744fe7ee_baseline,baseline,17,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1764943248085,P744fe7ee,P744fe7ee_baseline,baseline,18,user_final,i use waterfall,,,,818,,False,0,0,0,0,0,0,0,,,,
+1764943249466,P744fe7ee,P744fe7ee_baseline,baseline,18,llm_ready,,,,,,,False,0,0,0,0,0,0,,2487,,,
+1764943249984,P744fe7ee,P744fe7ee_baseline,baseline,19,robot_start,,,2903,2903,,,False,0,0,0,0,0,0,,,506,1764943247081,1764943249984
+1764943253859,P744fe7ee,P744fe7ee_baseline,baseline,19,robot_end,,"Okay, What challenges did you face using the Waterfall model?",,,,3866,False,0,0,0,0,0,0,,,,,
+1764943264732,P744fe7ee,P744fe7ee_baseline,baseline,19,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1764943265494,P744fe7ee,P744fe7ee_baseline,baseline,20,user_final,following the linear,,,,760,,False,0,0,0,0,0,0,1769,,,,
+1764943267455,P744fe7ee,P744fe7ee_baseline,baseline,20,llm_ready,,,,,,,False,0,0,0,0,0,0,,1962,,,
+1764943268123,P744fe7ee,P744fe7ee_baseline,baseline,21,robot_start,,,4399,4399,,,False,0,0,0,0,0,0,,,657,1764943263724,1764943268123
+1764943271070,P744fe7ee,P744fe7ee_baseline,baseline,21,robot_end,,"Alright, How did you overcome those challenges?",,,,2942,False,0,0,0,0,0,0,,,,,
+1764943282058,P744fe7ee,P744fe7ee_baseline,baseline,21,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1764943283517,P744fe7ee,P744fe7ee_baseline,baseline,22,user_final,i had a meeting with i had a lot of meeting with stakeholders and team members,,,,5365,,False,0,0,0,0,0,0,205,,,,
+1764943284690,P744fe7ee,P744fe7ee_baseline,baseline,22,llm_ready,,,,,,,False,0,0,0,0,0,0,,1173,,,
+1764943285139,P744fe7ee,P744fe7ee_baseline,baseline,23,robot_start,,,1827,1827,,,False,0,0,0,0,0,0,,,438,1764943283312,1764943285139
+1764943288634,P744fe7ee,P744fe7ee_baseline,baseline,23,robot_end,,"I see, How do you prioritize tasks during a project?",,,,3489,False,0,0,0,0,0,0,,,,,
+1764943295011,P744fe7ee,P744fe7ee_baseline,baseline,23,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1764943295279,P744fe7ee,P744fe7ee_baseline,baseline,24,user_final,based on,,,,184,,False,0,0,0,0,0,0,1273,,,,
+1764943296195,P744fe7ee,P744fe7ee_baseline,baseline,24,llm_ready,,,,,,,False,0,0,0,0,0,0,,916,,,
+1764943296638,P744fe7ee,P744fe7ee_baseline,baseline,25,robot_start,,,2632,2632,,,False,0,0,0,0,0,0,,,436,1764943294006,1764943296638
+1764943300963,P744fe7ee,P744fe7ee_baseline,baseline,25,robot_end,,based on urgency and importance Can you explain your approach to risk management?,,,,4319,False,0,0,0,0,0,0,,,,,
+1764943312730,P744fe7ee,P744fe7ee_baseline,baseline,25,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1764943312730,P744fe7ee,P744fe7ee_baseline,baseline,26,user_final,let's when something happened we have to analyze the risk can happen,,,,4585,,False,0,0,0,0,0,0,0,,,,
+1764943314563,P744fe7ee,P744fe7ee_baseline,baseline,26,llm_ready,,,,,,,False,0,0,0,0,0,0,,2898,,,
+1764943314984,P744fe7ee,P744fe7ee_baseline,baseline,27,robot_start,,,3257,3257,,,False,0,0,0,0,0,0,,,415,1764943311727,1764943314984
+1764943318364,P744fe7ee,P744fe7ee_baseline,baseline,27,robot_end,,"Okay, How do you monitor risks and issues during a project?",,,,3376,False,0,0,0,0,0,0,,,,,
+1764943332813,P744fe7ee,P744fe7ee_baseline,baseline,27,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1764943332813,P744fe7ee,P744fe7ee_baseline,baseline,28,user_final,i cannot answer to this question,,,,1272,,False,0,0,0,0,0,0,0,,,,
+1764943333706,P744fe7ee,P744fe7ee_baseline,baseline,28,llm_ready,,,,,,,False,0,0,0,0,0,0,,2002,,,
+1764943334760,P744fe7ee,P744fe7ee_baseline,baseline,29,robot_start,,,2953,2953,,,False,0,0,0,0,0,0,,,1046,1764943331807,1764943334760
+1764943339560,P744fe7ee,P744fe7ee_baseline,baseline,29,robot_end,,"No problem, What soft skills do you consider essential for project management?",,,,4796,False,0,0,0,0,0,0,,,,,
+1764943345739,P744fe7ee,P744fe7ee_baseline,baseline,29,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1764943346745,P744fe7ee,P744fe7ee_baseline,baseline,30,user_final,i subtle skills consist of team,,,,2731,,False,0,0,0,0,0,0,330,,,,
+1764943347616,P744fe7ee,P744fe7ee_baseline,baseline,30,llm_ready,,,,,,,False,0,0,0,0,0,0,,871,,,
+1764943348234,P744fe7ee,P744fe7ee_baseline,baseline,31,robot_start,,,1819,1819,,,False,0,0,0,0,0,0,,,613,1764943346415,1764943348234
+1764943351724,P744fe7ee,P744fe7ee_baseline,baseline,31,robot_end,,"Alright, Can you specify which team skills are important?",,,,3486,False,0,0,0,0,0,0,,,,,
+1764943358287,P744fe7ee,P744fe7ee_baseline,baseline,31,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1764943358288,P744fe7ee,P744fe7ee_baseline,baseline,32,user_final,i meant teamworks,,,,2008,,False,0,0,0,0,0,0,471,,,,
+1764943359471,P744fe7ee,P744fe7ee_baseline,baseline,32,llm_ready,,,,,,,False,0,0,0,0,0,0,,1719,,,
+1764943360396,P744fe7ee,P744fe7ee_baseline,baseline,33,robot_start,,,3115,3115,,,False,0,0,0,0,0,0,,,912,1764943357281,1764943360396
+1764943363415,P744fe7ee,P744fe7ee_baseline,baseline,33,robot_end,,"Okay, How do you handle conflicts within a team?",,,,3010,False,0,0,0,0,0,0,,,,,
+1764943370926,P744fe7ee,P744fe7ee_baseline,baseline,33,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1764943370926,P744fe7ee,P744fe7ee_baseline,baseline,34,user_final,when something happened it will be better that we talk with each other,,,,3449,,False,0,0,0,0,0,0,0,,,,
+1764943372090,P744fe7ee,P744fe7ee_baseline,baseline,34,llm_ready,,,,,,,False,0,0,0,0,0,0,,2171,,,
+1764943372450,P744fe7ee,P744fe7ee_baseline,baseline,35,robot_start,,,2531,2531,,,False,0,0,0,0,0,0,,,354,1764943369919,1764943372450
+1764943376732,P744fe7ee,P744fe7ee_baseline,baseline,35,robot_end,,"Sounds good, What methods do you use to encourage team collaboration?",,,,4278,False,0,0,0,0,0,0,,,,,
+1764943386656,P744fe7ee,P744fe7ee_baseline,baseline,35,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1764943386656,P744fe7ee,P744fe7ee_baseline,baseline,36,user_final,i don't know could you please tell me one method,,,,2319,,False,0,0,0,0,0,0,881,,,,
+1764943387776,P744fe7ee,P744fe7ee_baseline,baseline,36,llm_ready,,,,,,,False,0,0,0,0,0,0,,1242,,,
+1764943388239,P744fe7ee,P744fe7ee_baseline,baseline,37,robot_start,,,2586,2586,,,False,0,0,0,0,0,0,,,449,1764943385653,1764943388239
+1764943391441,P744fe7ee,P744fe7ee_baseline,baseline,37,robot_end,,I can share a method later. Shall we continue?,,,,3193,False,0,0,0,0,0,0,,,,,
+1764943411411,P744fe7ee,P744fe7ee_baseline,baseline,37,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1764943411412,P744fe7ee,P744fe7ee_baseline,baseline,38,user_final,yes do you hear me,,,,616,,False,0,0,0,0,0,0,40,,,,
+1764943412559,P744fe7ee,P744fe7ee_baseline,baseline,38,llm_ready,,,,,,,False,0,0,0,0,0,0,,2112,,,
+1764943412923,P744fe7ee,P744fe7ee_baseline,baseline,39,robot_start,,,2516,2516,,,False,0,0,0,0,0,0,,,360,1764943410407,1764943412923
+1764943416114,P744fe7ee,P744fe7ee_baseline,baseline,39,robot_end,,"Yes, I hear you clearly. Shall we continue?",,,,3181,False,0,0,0,0,0,0,,,,,
+1764943419751,P744fe7ee,P744fe7ee_baseline,baseline,39,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1764943419751,P744fe7ee,P744fe7ee_baseline,baseline,40,user_final,yes let's go,,,,369,,False,0,0,0,0,0,0,207,,,,
+1764943420655,P744fe7ee,P744fe7ee_baseline,baseline,40,llm_ready,,,,,,,False,0,0,0,0,0,0,,1707,,,
+1764943421194,P744fe7ee,P744fe7ee_baseline,baseline,41,robot_start,,,2453,2453,,,False,0,0,0,0,0,0,,,535,1764943418741,1764943421194
+1764943424452,P744fe7ee,P744fe7ee_baseline,baseline,41,robot_end,,"Okay, How do you report progress to stakeholders?",,,,3255,False,0,0,0,0,0,0,,,,,
+1764943431173,P744fe7ee,P744fe7ee_baseline,baseline,41,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1764943431173,P744fe7ee,P744fe7ee_baseline,baseline,42,user_final,with regular meeting,,,,597,,False,0,0,0,0,0,0,0,,,,
+1764943432080,P744fe7ee,P744fe7ee_baseline,baseline,42,llm_ready,,,,,,,False,0,0,0,0,0,0,,2059,,,
+1764943432605,P744fe7ee,P744fe7ee_baseline,baseline,43,robot_start,,,2440,2440,,,False,0,0,0,0,0,0,,,517,1764943430165,1764943432605
+1764943436154,P744fe7ee,P744fe7ee_baseline,baseline,43,robot_end,,"Alright, What metrics do you use to measure project success?",,,,3543,False,0,0,0,0,0,0,,,,,
+1764943447054,P744fe7ee,P744fe7ee_baseline,baseline,43,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1764943447054,P744fe7ee,P744fe7ee_baseline,baseline,44,user_final,i don't know,,,,370,,False,0,0,0,0,0,0,20,,,,
+1764943447984,P744fe7ee,P744fe7ee_baseline,baseline,44,llm_ready,,,,,,,False,0,0,0,0,0,0,,1915,,,
+1764943448388,P744fe7ee,P744fe7ee_baseline,baseline,45,robot_start,,,2339,2339,,,False,0,0,0,0,0,0,,,397,1764943446049,1764943448388
+1764943452202,P744fe7ee,P744fe7ee_baseline,baseline,45,robot_end,,"No problem, What are your career goals in project management?",,,,3810,False,0,0,0,0,0,0,,,,,
+1764943462280,P744fe7ee,P744fe7ee_baseline,baseline,45,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1764943462280,P744fe7ee,P744fe7ee_baseline,baseline,46,user_final,to improve my skills,,,,1171,,False,0,0,0,0,0,0,0,,,,
+1764943463172,P744fe7ee,P744fe7ee_baseline,baseline,46,llm_ready,,,,,,,False,0,0,0,0,0,0,,2000,,,
+1764943463633,P744fe7ee,P744fe7ee_baseline,baseline,47,robot_start,,,2359,2359,,,False,0,0,0,0,0,0,,,455,1764943461274,1764943463633
+1764943466635,P744fe7ee,P744fe7ee_baseline,baseline,47,robot_end,,"That’s great, How do you plan to achieve that?",,,,2996,False,0,0,0,0,0,0,,,,,
+1764943472430,P744fe7ee,P744fe7ee_baseline,baseline,47,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1764943476462,P744fe7ee,P744fe7ee_baseline,baseline,48,user_final,actually i plan to achieve this by learning and gaining experience,,,,,,False,0,0,0,0,0,0,,,,,
+1764943477540,P744fe7ee,P744fe7ee_baseline,baseline,48,llm_ready,,,,,,,False,0,0,0,0,0,0,,1078,,,
+1764943477913,P744fe7ee,P744fe7ee_baseline,baseline,49,robot_start,,,,,,,False,0,0,0,0,0,0,,,361,,1764943477913
+1764943481226,P744fe7ee,P744fe7ee_baseline,baseline,49,robot_end,,"Okay, What specific areas do you want to improve?",,,,3310,False,0,0,0,0,0,0,,,,,
+1764943491171,P744fe7ee,P744fe7ee_baseline,baseline,49,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1764943491171,P744fe7ee,P744fe7ee_baseline,baseline,50,user_final,being a successful project management and had a chance to work in your company,,,,4375,,False,0,0,0,0,0,0,0,,,,
+1764943492067,P744fe7ee,P744fe7ee_baseline,baseline,50,llm_ready,,,,,,,False,0,0,0,0,0,0,,1903,,,
+1764943492556,P744fe7ee,P744fe7ee_baseline,baseline,51,robot_start,,,2392,2392,,,False,0,0,0,0,0,0,,,481,1764943490164,1764943492556
+1764943496009,P744fe7ee,P744fe7ee_baseline,baseline,51,robot_end,,"Alright, What attracts you to Agile Co specifically?",,,,3448,False,0,0,0,0,0,0,,,,,
+1764943505476,P744fe7ee,P744fe7ee_baseline,baseline,51,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1764943505476,P744fe7ee,P744fe7ee_baseline,baseline,52,user_final,actually your internationality your international company,,,,2856,,False,0,0,0,0,0,0,780,,,,
+1764943506638,P744fe7ee,P744fe7ee_baseline,baseline,52,llm_ready,,,,,,,False,0,0,0,0,0,0,,1388,,,
+1764943507649,P744fe7ee,P744fe7ee_baseline,baseline,53,robot_start,,,3179,3179,,,False,0,0,0,0,0,0,,,663,1764943504470,1764943507649
+1764943514598,P744fe7ee,P744fe7ee_baseline,baseline,53,robot_end,,"Okay, Thank you for your interest in Agile Co. It looks like we've covered all topics. Do you have any questions for me?",,,,6941,False,0,0,0,0,0,0,,,,,
+1764943521893,P744fe7ee,P744fe7ee_baseline,baseline,53,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1764943521894,P744fe7ee,P744fe7ee_baseline,baseline,54,user_final,yes could you please tell me a little bit about the company,,,,3473,,False,0,0,0,0,0,0,0,,,,
+1764943523242,P744fe7ee,P744fe7ee_baseline,baseline,54,llm_ready,,,,,,,False,0,0,0,0,0,0,,2436,,,
+1764943523720,P744fe7ee,P744fe7ee_baseline,baseline,55,robot_start,,,2832,2832,,,False,0,0,0,0,0,0,,,471,1764943520888,1764943523720
+1764943534309,P744fe7ee,P744fe7ee_baseline,baseline,55,robot_end,,"Agile Co is a technology and consulting company based in Hamburg, Germany We focus on delivering innovative solutions and improving business processes across various industries",,,,10580,False,0,0,0,0,0,0,,,,,
+1764943541161,P744fe7ee,P744fe7ee_baseline,baseline,55,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1764943542702,P744fe7ee,P744fe7ee_baseline,baseline,56,user_final,thank you for your answer could you please tell me a little bit about,,,,3015,,False,0,0,0,0,0,0,2546,,,,
+1764943543935,P744fe7ee,P744fe7ee_baseline,baseline,56,llm_ready,,,,,,,False,0,0,0,0,0,0,,1233,,,
+1764943544326,P744fe7ee,P744fe7ee_baseline,baseline,57,robot_start,,,4170,4170,,,False,0,0,0,0,0,0,,,384,1764943540156,1764943544326
+1764943555287,P744fe7ee,P744fe7ee_baseline,baseline,57,robot_end,,"Agile Co is a technology and consulting company based in Hamburg, Germany. We focus on delivering innovative solutions and improving business processes across various industries.",,,,10953,False,0,0,0,0,0,0,,,,,
+1764943561790,P744fe7ee,P744fe7ee_baseline,baseline,57,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1764943561790,P744fe7ee,P744fe7ee_baseline,baseline,58,user_final,could you please tell me about the job,,,,1825,,False,0,0,0,0,0,0,185,,,,
+1764943563249,P744fe7ee,P744fe7ee_baseline,baseline,58,llm_ready,,,,,,,False,0,0,0,0,0,0,,2278,,,
+1764943563935,P744fe7ee,P744fe7ee_baseline,baseline,59,robot_start,,,3149,3149,,,False,0,0,0,0,0,0,,,588,1764943560786,1764943563935
+1764943576023,P744fe7ee,P744fe7ee_baseline,baseline,59,robot_end,,"The entry-level Project Management role involves supporting project planning and execution across various domains You will manage the project triangle, track milestones, and coordinate stakeholders Shall we continue?",,,,12079,False,0,0,0,0,0,0,,,,,
+1764943580766,P744fe7ee,P744fe7ee_baseline,baseline,59,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1764943580766,P744fe7ee,P744fe7ee_baseline,baseline,60,user_final,yes let's go continue,,,,1396,,False,0,0,0,0,0,0,616,,,,
+1764943581651,P744fe7ee,P744fe7ee_baseline,baseline,60,llm_ready,,,,,,,False,0,0,0,0,0,0,,1274,,,
+1764943582074,P744fe7ee,P744fe7ee_baseline,baseline,61,robot_start,,,2313,2313,,,False,0,0,0,0,0,0,,,414,1764943579761,1764943582074
+1764943585136,P744fe7ee,P744fe7ee_baseline,baseline,61,robot_end,,"Alright, Do you have any other questions about the role?",,,,3058,False,0,0,0,0,0,0,,,,,
+1764943590918,P744fe7ee,P744fe7ee_baseline,baseline,61,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1764943590919,P744fe7ee,P744fe7ee_baseline,baseline,62,user_final,no i don't have any question about the role,,,,1990,,False,0,0,0,0,0,0,123,,,,
+1764943592569,P744fe7ee,P744fe7ee_baseline,baseline,62,llm_ready,,,,,,,False,0,0,0,0,0,0,,2533,,,
+1764943593148,P744fe7ee,P744fe7ee_baseline,baseline,63,robot_start,,,3235,3235,,,False,0,0,0,0,0,0,,,553,1764943589913,1764943593148
+1764943600222,P744fe7ee,P744fe7ee_baseline,baseline,63,robot_end,,Thank you for your time today. I appreciate your interest in the position. We will be in touch soon regarding the next steps.,,,,7067,False,0,0,0,0,0,0,,,,,
+1764943605065,P744fe7ee,P744fe7ee_baseline,baseline,63,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1764943605065,P744fe7ee,P744fe7ee_baseline,baseline,64,user_final,okay thank you for your time also,,,,1355,,False,0,0,0,0,0,0,327,,,,
+1764943605956,P744fe7ee,P744fe7ee_baseline,baseline,64,llm_ready,,,,,,,False,0,0,0,0,0,0,,1568,,,
+1764943606321,P744fe7ee,P744fe7ee_baseline,baseline,65,robot_start,,,2260,2260,,,False,0,0,0,0,0,0,,,357,1764943604061,1764943606321
+1764943610022,P744fe7ee,P744fe7ee_baseline,baseline,65,robot_end,,You're welcome! Have a great day ahead! Goodbye!,,,,3694,False,0,0,0,0,0,0,,,,,
+1764943612218,P744fe7ee,P744fe7ee_baseline,baseline,65,user_end,,,,,,,False,0,0,0,0,0,0,,,,,
+1764943612219,P744fe7ee,P744fe7ee_baseline,baseline,66,user_final,that was really,,,,184,,False,0,0,0,0,0,0,143,,,,
+1764943613223,P744fe7ee,P744fe7ee_baseline,baseline,66,llm_ready,,,,,,,False,0,0,0,0,0,0,,1868,,,
+1764943613998,P744fe7ee,P744fe7ee_baseline,baseline,67,robot_start,,,2786,2786,,,False,0,0,0,0,0,0,,,762,1764943611212,1764943613998
+1764943617570,P744fe7ee,P744fe7ee_baseline,baseline,67,robot_end,,You're welcome! Have a great day ahead! Goodbye!,,,,3568,False,0,0,0,0,0,0,,,,,
